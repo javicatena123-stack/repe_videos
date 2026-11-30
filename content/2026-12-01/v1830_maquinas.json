@@ -1,0 +1,150 @@
+{
+ "id": "2026-12-01-maquinas",
+ "publish": "2026-12-01T18:30:00",
+ "documental": true,
+ "formato": "divulgacion",
+ "ref": "Haugen, Vårvik, Larsen, Haugen, van den Tillaar y Bjørnsen (2023) BMC Sports Sci Med Rehabil 15:103; 13 estudios, 1016 participantes, ≥6 semanas",
+ "scenes": [
+  {
+   "say": "¿Las máquinas del gimnasio son para flojos? Alguien lo puso a prueba.",
+   "sub": "¿Las máquinas del gimnasio son *para flojos*? Alguien lo puso *a prueba*.",
+   "kind": "toni",
+   "action": "nope",
+   "o": {},
+   "bg": "gym2",
+   "title": "¿MÁQUINAS = *FLOJOS*?",
+   "titleSize": 110
+  },
+  {
+   "say": "Y la respuesta depende de algo que casi nadie tiene en cuenta.",
+   "sub": "Y la respuesta depende de algo que *casi nadie* tiene en cuenta.",
+   "kind": "toni",
+   "action": "think",
+   "o": {},
+   "bg": "gym3",
+   "title": "EL *DETALLE*",
+   "titleSize": 130
+  },
+  {
+   "say": "Un equipo noruego juntó trece estudios que comparaban las dos cosas.",
+   "sub": "Un equipo noruego juntó *13 estudios* que comparaban las dos cosas.",
+   "kind": "paper",
+   "title": "METAANÁLISIS",
+   "source": "Haugen y cols. · BMC Sports Sci Med Rehabil, 2023",
+   "rows": [
+    {
+     "v": "13",
+     "l": "ESTUDIOS"
+    }
+   ],
+   "stamp": "¿Y?"
+  },
+  {
+   "say": "Más de mil personas, entrenando al menos seis semanas con máquinas o con peso libre.",
+   "sub": "Más de *1.000 personas*, entrenando al menos *6 semanas* con máquinas o con peso libre.",
+   "kind": "num",
+   "icon": "crowd",
+   "label": "PERSONAS",
+   "value": 1016,
+   "sep": true,
+   "unit": ""
+  },
+  {
+   "say": "Primera pregunta: ¿quién ganó más músculo?",
+   "sub": "Primera pregunta: ¿quién ganó *más músculo*?",
+   "kind": "stamp",
+   "text": "MÚSCULO",
+   "size": 140,
+   "bg": "speedlines",
+   "trans": "punch"
+  },
+  {
+   "say": "Empate. Ninguna diferencia.",
+   "sub": "*Empate*. Ninguna diferencia.",
+   "kind": "toni",
+   "action": "flexDouble",
+   "o": {},
+   "bg": "gym",
+   "title": "MÚSCULO: *EMPATE*",
+   "titleSize": 110
+  },
+  {
+   "say": "¿Y saltando? Otro empate.",
+   "sub": "¿Y saltando? *Otro empate*.",
+   "kind": "toni",
+   "action": "run",
+   "o": {},
+   "bg": "gym2",
+   "title": "SALTO: *EMPATE*",
+   "titleSize": 120
+  },
+  {
+   "say": "Pero con la fuerza pasa algo curioso.",
+   "sub": "Pero con la *fuerza* pasa algo *curioso*.",
+   "kind": "toni",
+   "action": "think",
+   "o": {},
+   "bg": "gym3",
+   "title": "¿Y LA *FUERZA*?",
+   "titleSize": 120
+  },
+  {
+   "say": "Los de peso libre mejoraron más… cuando los medían con peso libre.",
+   "sub": "Los de peso libre mejoraron más… cuando los medían *con peso libre*.",
+   "kind": "toni",
+   "action": "deadlift",
+   "o": {},
+   "bg": "gym",
+   "title": "MIDES CON *BARRA*",
+   "titleSize": 110
+  },
+  {
+   "say": "Y los de máquinas tendían a ganar cuando los medían en máquina.",
+   "sub": "Y los de máquinas tendían a ganar cuando los medían *en máquina*.",
+   "kind": "toni",
+   "action": "flexOne",
+   "o": {},
+   "bg": "gym2",
+   "title": "MIDES EN *MÁQUINA*",
+   "titleSize": 104
+  },
+  {
+   "say": "O sea: te vuelves fuerte justo en lo que entrenas.",
+   "sub": "O sea: te vuelves fuerte *justo en lo que entrenas*.",
+   "kind": "stamp",
+   "text": "ESPECIFICIDAD",
+   "size": 100,
+   "bg": "speedlines",
+   "trans": "punch"
+  },
+  {
+   "say": "Si quieres subir tu sentadilla, haz sentadilla. Si buscas músculo, usa lo que te deje entrenar duro.",
+   "sub": "Si quieres subir tu sentadilla, *haz sentadilla*. Si buscas músculo, usa lo que te deje *entrenar duro*.",
+   "kind": "toni",
+   "action": "squat",
+   "o": {},
+   "bg": "gym3",
+   "title": "ELIGE *TU HERRAMIENTA*",
+   "titleSize": 96
+  },
+  {
+   "say": "Las máquinas no son para flojos. Son una herramienta más.",
+   "sub": "Las máquinas *no son para flojos*. Son *una herramienta más*.",
+   "kind": "toni",
+   "action": "thumbsUp",
+   "o": {},
+   "bg": "gym",
+   "title": "NO SON PARA *FLOJOS*",
+   "titleSize": 100
+  },
+  {
+   "say": "¿Tú eres más de máquinas o de peso libre? Te leo.",
+   "sub": "¿Tú eres más de máquinas o de peso libre? *Te leo*.",
+   "kind": "cta",
+   "l1": "TE LEO",
+   "l2": "¿MÁQUINAS O PESO LIBRE?",
+   "size1": 150,
+   "size2": 62
+  }
+ ]
+}
