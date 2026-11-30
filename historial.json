@@ -1550,5 +1550,91 @@
   "pregunta": "¿Dónde no harías peso muerto tú? Las mejores ideas salen en el próximo 👇",
   "pregunta_tipo": "pedir_tema",
   "prueba_hora": "20:30"
+ },
+ {
+  "fecha": "2026-11-30",
+  "hora": "14:00",
+  "tipo": "video (divulgación documental)",
+  "tema": "Dosis-respuesta de series: más series, más músculo con rendimientos decrecientes; la fuerza se aplana antes; frecuencia casi sin efecto en músculo con el mismo volumen (Pelland y cols., Sports Medicine; 67 estudios, 2.058 personas)",
+  "titulo": "Hacer el doble de series no te da el doble de músculo",
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-11-30-series.mp4",
+  "metricool": {
+   "instagram": 447360304,
+   "tiktok": 447360720,
+   "youtube": 447360832,
+   "threads": 447360897,
+   "facebook": 447360938
+  },
+  "modelo_voz": "gemini-3.8-flash-tts/Achird",
+  "acento": "ES (2.ª toma; la 1.ª salió LATAM en 3 pasadas)",
+  "ref": "filón 3 (mitos de variables con muchos estudios)",
+  "categoria": "mito / variables de entrenamiento",
+  "formato": "mito vs realidad",
+  "documental": true,
+  "gancho_tipo": "contradicción",
+  "duracion_s": 58.83,
+  "visuales": [
+   "toni shock",
+   "toni think",
+   "paper",
+   "num crowd 2.058",
+   "stamp BUENA NOTICIA",
+   "toni bench",
+   "vs",
+   "toni hips (kitchen)",
+   "toni nope",
+   "toni deadlift",
+   "num calendar 3",
+   "stamp EMPATE",
+   "toni flexOne",
+   "toni talk",
+   "toni bench",
+   "stamp QUÉ HACER",
+   "toni thumbsUp",
+   "toni sleepy",
+   "cta"
+  ],
+  "estrenos": [],
+  "pregunta": "¿Cuántas series de pecho haces tú a la semana? 👇",
+  "pregunta_tipo": "habito"
+ },
+ {
+  "fecha": "2026-11-30",
+  "hora": "18:30",
+  "tipo": "video (ida de olla)",
+  "tema": "Por qué no deberías hacer press de banca en la fosa de las Marianas (NOAA 10.935 m, 1.086 bar, 1-4 °C, Trieste 4 h 48 min)",
+  "titulo": "Por qué no deberías hacer press de banca en la fosa de las Marianas",
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-11-30-marianas.mp4",
+  "metricool": {
+   "instagram": 447374693,
+   "tiktok": 447376322,
+   "youtube": 447375240,
+   "threads": 447377181,
+   "facebook": 447375749
+  },
+  "modelo_voz": "gemini-3.8-flash-tts/Achird",
+  "acento": "ES",
+  "ref": "banco 4.6 de ganchos y formatos",
+  "categoria": "humor",
+  "formato": "ida de olla",
+  "variante": "epica",
+  "gancho_tipo": "absurdo",
+  "duracion_s": 21.73,
+  "visuales": [
+   "ollaAbyss fish",
+   "ollaAbyss gauge",
+   "ollaAbyss crush",
+   "ollaAbyss temp",
+   "ollaAbyss bathy",
+   "ollaAbyss fishStay",
+   "ollaCta"
+  ],
+  "estrenos": [
+   "bg abyss",
+   "ollaAbyss"
+  ],
+  "pregunta": "¿Dónde no harías press de banca tú? Las mejores ideas salen en el próximo 👇",
+  "pregunta_tipo": "absurda",
+  "prueba_hora": "18:30"
  }
 ]
