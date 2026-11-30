@@ -1552,6 +1552,86 @@
   "prueba_hora": "20:30"
  },
  {
+  "modelo_voz": "gemini-3.8-flash-tts/Achird",
+  "fecha": "2026-11-26",
+  "hora": "14:00",
+  "tipo": "video",
+  "tema": "Entrenar con compañero algo mejor: aguantas el doble (Irwin y cols. 2012, 58 chicas, efecto Köhler)",
+  "titulo": "Si entrenas solo, aguantas la mitad",
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-11-26-companero.mp4",
+  "metricool": {
+   "instagram": 442817002,
+   "tiktok": 442817022,
+   "youtube": 442817089,
+   "threads": 442817113,
+   "facebook": 442817165
+  },
+  "categoria": "cultura gym",
+  "pregunta": "¿Entrenas solo o con compañero? 👇",
+  "nota": "registrado a posteriori el 29 nov"
+ },
+ {
+  "modelo_voz": "gemini-3.8-flash-tts/Achird",
+  "fecha": "2026-11-26",
+  "hora": "18:30",
+  "tipo": "video",
+  "tema": "Sudar a chorros no hace perder grasa (Int J Sports Med 2003: sauna, -1,8 % de peso, agua)",
+  "titulo": "Sudar a chorros no te hace perder grasa",
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-11-26-sudor.mp4",
+  "metricool": {
+   "instagram": 442817233,
+   "tiktok": 442817271,
+   "youtube": 442817309,
+   "threads": 442817341,
+   "facebook": 442817386
+  },
+  "categoria": "nutrición / mito",
+  "prueba_hora": "18:30",
+  "pregunta": "Confiesa: ¿has entrenado alguna vez con chubasquero o bolsa de plástico? 👇",
+  "visuales": [
+   "toni run (bg gym2)",
+   "num (drop 2 %)",
+   "stamp ES AGUA (speedlines)",
+   "neq",
+   "toni thumbsUp (bg kitchen)",
+   "cta"
+  ],
+  "nota": "registrado a posteriori el 29 nov"
+ },
+ {
+  "modelo_voz": "gemini-3.8-flash-tts/Achird",
+  "acento": "ES (accentcheck 29 nov)",
+  "fecha": "2026-11-29",
+  "hora": "18:30",
+  "tipo": "video",
+  "tema": "La fuerza de agarre predice mortalidad: -5 kg de agarre = +16 % de riesgo (estudio PURE, Leong y cols. 2015, The Lancet: ~140.000 personas, 17 países)",
+  "titulo": "Tu agarre dice cuánto vas a vivir",
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-11-27-agarre.mp4",
+  "metricool": {
+   "instagram": 446247721,
+   "tiktok": 446247736,
+   "youtube": 446247747,
+   "threads": 446247761,
+   "facebook": 446247770
+  },
+  "ref": "curiosidad de salud, estudio PURE",
+  "categoria": "salud / fuerza",
+  "formato": "dato curioso",
+  "duracion_s": 19.81,
+  "visuales": [
+   "toni pullup (bg gym2)",
+   "num (crowd 140.000)",
+   "stamp -5 KG = +16 % (speedlines)",
+   "toni think (bg gym3)",
+   "toni flexDouble (bg gym)",
+   "cta"
+  ],
+  "estrenos": [],
+  "prueba_hora": "18:30",
+  "pregunta": "¿Cuántos segundos aguantas colgado de la barra? 👇",
+  "nota": "hecho para el viernes 27 a las 07:30, no se llegó a programar; sale el domingo 29 a las 18:30 tras fallar la parte 2 de la tanda del jueves"
+ },
+ {
   "fecha": "2026-11-30",
   "hora": "14:00",
   "tipo": "video (divulgación documental)",
