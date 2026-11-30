@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-01-f1",
+ "publish": "2026-12-01T14:00:00",
+ "formato": "curiosidad",
+ "ref": "curiosidad del deporte (banco sección 4 de formatos y duración); ESPN, Formula1.com, Straits Times; ACSM/IJERPH (1,25-1,5 L por kg)",
+ "scenes": [
+  {
+   "say": "Un piloto de Fórmula 1 pierde hasta tres kilos sentado.",
+   "sub": "Un piloto de Fórmula 1 pierde hasta *3 kilos* sentado.",
+   "kind": "curF1",
+   "bg": "sky",
+   "title": "*−3 KG* SENTADO",
+   "titleSize": 110,
+   "sweat": true,
+   "kgloss": {
+    "at": 0.2
+   },
+   "action": "shock",
+   "trans": "punch"
+  },
+  {
+   "say": "En Singapur, el cockpit llega a unos sesenta grados. Una sauna con volante.",
+   "sub": "En Singapur, el cockpit llega a unos *60 grados*. Una *sauna con volante*.",
+   "kind": "curF1",
+   "bg": "sky",
+   "sweat": true,
+   "temp": {
+    "at": 0.2
+   },
+   "tx": 400
+  },
+  {
+   "say": "Y frena a unos cinco G: su cabeza con el casco pesa unos treinta y cinco kilos.",
+   "sub": "Y frena a unos *5 G*: su cabeza con el casco pesa unos *35 kilos*.",
+   "kind": "curF1",
+   "bg": "sky",
+   "g": {
+    "at": 0.5
+   },
+   "tx": 400,
+   "shake": true
+  },
+  {
+   "say": "Con el corazón a unas ciento sesenta pulsaciones. Casi dos horas.",
+   "sub": "Con el corazón a unas *160 pulsaciones*. Casi *dos horas*.",
+   "kind": "curF1",
+   "bg": "sky",
+   "hr": {
+    "at": 0.2
+   },
+   "tx": 400,
+   "sweat": true
+  },
+  {
+   "say": "Truco para ti: pésate antes y después de entrenar.",
+   "sub": "Truco para ti: *pésate* antes y después de entrenar.",
+   "kind": "toni",
+   "action": "thumbsUp",
+   "o": {},
+   "bg": "gym",
+   "title": "*PÉSATE*",
+   "titleSize": 150
+  },
+  {
+   "say": "Por cada kilo que pierdas, bebe litro y medio.",
+   "sub": "Por cada *kilo* que pierdas, bebe *litro y medio*.",
+   "kind": "stamp",
+   "text": "1 KG = 1,5 L",
+   "size": 120,
+   "bg": "speedlines",
+   "trans": "punch"
+  },
+  {
+   "say": "¿Te has pesado alguna vez después de entrenar? Te leo.",
+   "sub": "¿Te has pesado alguna vez después de entrenar? *Te leo*.",
+   "kind": "cta",
+   "l1": "TE LEO",
+   "l2": "¿TE PESAS DESPUÉS DE ENTRENAR?",
+   "size1": 150,
+   "size2": 58
+  }
+ ]
+}
