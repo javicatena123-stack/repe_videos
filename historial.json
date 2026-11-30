@@ -1716,5 +1716,54 @@
   "pregunta": "¿Dónde no harías press de banca tú? Las mejores ideas salen en el próximo 👇",
   "pregunta_tipo": "absurda",
   "prueba_hora": "18:30"
+ },
+ {
+  "fecha": "2026-12-01",
+  "hora": "14:00",
+  "tipo": "video (curiosidad)",
+  "tema": "Un piloto de F1 pierde hasta 3 kg sentado (cockpit ~60 °C, 5 G = cabeza+casco ~35 kg, ~160 ppm); truco: pésate y bebe 1,5 L por kg",
+  "titulo": "Un piloto de F1 pierde 3 kg… sentado",
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-01-f1.mp4",
+  "metricool": {
+   "instagram": 447920124,
+   "tiktok": 447919699,
+   "youtube": 447919787,
+   "threads": 447919819,
+   "facebook": 447919858
+  },
+  "modelo_voz": "gemini-3.8-flash-tts/Achird",
+  "acento": "ES (1 pasada; 2.ª sin cuota)",
+  "timbre": 0.963,
+  "pregunta": {
+   "tipo": "experiencia",
+   "texto": "¿Te has pesado alguna vez después de entrenar?"
+  },
+  "ref": "ESPN, Formula1.com; ACSM (1,25-1,5 L/kg)",
+  "set_nuevo": "curF1"
+ },
+ {
+  "fecha": "2026-12-01",
+  "hora": "18:30",
+  "tipo": "video (divulgación)",
+  "documental": true,
+  "prueba_hora": true,
+  "tema": "Máquinas vs peso libre: 13 estudios, 1.016 personas; músculo y salto empate, fuerza específica de la modalidad",
+  "titulo": "¿Las máquinas son para flojos?",
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-01-maquinas.mp4",
+  "metricool": {
+   "instagram": 447935194,
+   "tiktok": 447935237,
+   "youtube": 447935351,
+   "threads": 447935429,
+   "facebook": 447935471
+  },
+  "modelo_voz": "gemini-3.8-flash-tts/Achird",
+  "acento": "sin comprobar (Gemini 429)",
+  "timbre": 0.956,
+  "pregunta": {
+   "tipo": "eleccion",
+   "texto": "¿Tú eres más de máquinas o de peso libre?"
+  },
+  "ref": "Haugen y cols. 2023, BMC Sports Sci Med Rehabil 15:103"
  }
 ]
