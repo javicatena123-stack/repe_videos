@@ -1723,23 +1723,24 @@
   "tipo": "video (curiosidad)",
   "tema": "Un piloto de F1 pierde hasta 3 kg sentado (cockpit ~60 °C, 5 G = cabeza+casco ~35 kg, ~160 ppm); truco: pésate y bebe 1,5 L por kg",
   "titulo": "Un piloto de F1 pierde 3 kg… sentado",
-  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-01-f1.mp4",
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-01-f1b.mp4",
   "metricool": {
-   "instagram": 447920124,
-   "tiktok": 447919699,
-   "youtube": 447919787,
-   "threads": 447919819,
-   "facebook": 447919858
+   "instagram": 449007701,
+   "tiktok": 449007745,
+   "youtube": 449007815,
+   "threads": 449007882,
+   "facebook": 449007929
   },
   "modelo_voz": "gemini-3.8-flash-tts/Achird",
-  "acento": "ES (1 pasada; 2.ª sin cuota)",
+  "acento": "ES (2 pasadas)",
   "timbre": 0.963,
   "pregunta": {
    "tipo": "experiencia",
    "texto": "¿Te has pesado alguna vez después de entrenar?"
   },
   "ref": "ESPN, Formula1.com; ACSM (1,25-1,5 L/kg)",
-  "set_nuevo": "curF1"
+  "set_nuevo": "curF1",
+  "nota": "1 dic: corte de subtítulos 2/3 corregido tras verify_pc; vídeo re-subido como f1b y posts actualizados"
  },
  {
   "fecha": "2026-12-01",
@@ -1758,12 +1759,65 @@
    "facebook": 447935471
   },
   "modelo_voz": "gemini-3.8-flash-tts/Achird",
-  "acento": "sin comprobar (Gemini 429)",
+  "acento": "ES (2 pasadas)",
   "timbre": 0.956,
   "pregunta": {
    "tipo": "eleccion",
    "texto": "¿Tú eres más de máquinas o de peso libre?"
   },
-  "ref": "Haugen y cols. 2023, BMC Sports Sci Med Rehabil 15:103"
+  "ref": "Haugen y cols. 2023, BMC Sports Sci Med Rehabil 15:103",
+  "verify": "todo bien (1 dic)"
+ },
+ {
+  "fecha": "2026-12-02",
+  "hora": "14:00",
+  "tipo": "video (ida de olla)",
+  "tema": "El Camino de Santiago entero a zancadas: 780 km ≈ 780.000 zancadas, día 1 +1.200 m (25.000 zancadas), 27 días sin parar a 20/min, mochila 10 %",
+  "titulo": "El Camino de Santiago entero… a zancadas",
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-02-camino.mp4",
+  "metricool": {
+   "instagram": 449023845,
+   "tiktok": 449023866,
+   "youtube": 449023960,
+   "threads": 449024320,
+   "facebook": 449024612
+  },
+  "modelo_voz": "gemini-3.8-flash-tts/Achird",
+  "acento": "ES (1 pasada; la otra 429)",
+  "timbre": 0.962,
+  "pregunta": {
+   "tipo": "reto",
+   "texto": "¿Cuántas zancadas seguidas aguantas tú?"
+  },
+  "ref": "Camino Francés ≈780 km; etapa 1 ≈24,7 km y +1.200 m; mochila ≈10 % (guías del Camino)",
+  "set_nuevo": "camino"
+ },
+ {
+  "fecha": "2026-12-02",
+  "hora": "18:30",
+  "tipo": "video (calorías de ficción)",
+  "formato": "friki",
+  "gancho_tipo": "cifra",
+  "obra": "El Señor de los Anillos",
+  "prueba_hora": true,
+  "tema": "Frodo quemó ≈200.000 kcal: ≈2.500 km × ≈80 kcal/km (45 kg supuesto, MET 7, 4 km/h); giro: Sam y los acarreos",
+  "titulo": "Frodo quemó 200.000 calorías por tirar un anillo",
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-02-frodo.mp4",
+  "metricool": {
+   "instagram": 449024721,
+   "tiktok": 449025042,
+   "youtube": 449025065,
+   "threads": 449025269,
+   "facebook": 449025340
+  },
+  "modelo_voz": "gemini-3.8-flash-tts/Achird",
+  "acento": "ES (2 pasadas)",
+  "timbre": 0.951,
+  "pregunta": {
+   "tipo": "peticion",
+   "texto": "¿Qué personaje calculo ahora?"
+  },
+  "ref": "Distancia: estimaciones 1.350-1.800 millas; ≈1.560 millas atribuidas al Atlas of Middle-earth (Fonstad)",
+  "set_nuevo": "volcan + curFrodo"
  }
 ]
