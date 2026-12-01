@@ -576,7 +576,7 @@ KINDS.toni=(p)=>{const T=window.RepeToni;if(!T)return KINDS.head({lines:[p.title
      ${seq[0].a==="legpress"?"":`<ellipse cx="${(seq[0].o&&seq[0].o.x)||0}" cy="4" rx="190" ry="22" fill="#000" opacity=".45"/>`}${p.props==="bench"?T.props.bench((seq[0].o&&seq[0].o.x)||-60,(seq[0].o&&seq[0].o.y)||0,400):""}<g data-r="sled"></g><g data-r="tn"></g><g data-r="sled2"></g></g></svg>`,"left:0;top:0;width:1080px;height:880px;transform-origin:50% 90%");
   const tn=box.querySelector('[data-r=tn]');const inst={};
   const get=v=>{if(!inst[v]){inst[v]=T.create({view:v,standalone:false});}return inst[v];};
-  const ttl=p.title?el(`<div class="anton" style="font-size:${p.titleSize||100}px;text-align:center;width:1000px">${(p.title||"").split("*").map((s,i)=>i%2?`<span class="coral">${chars(s)}</span>`:chars(s)).join("")}</div>`,"left:40px;top:-10px;width:1000px;transform-origin:50% 50%"):null;
+  const ttl=p.title?el(`<div class="anton" style="font-size:${p.titleSize||100}px;text-align:center;width:1000px${p.tshadow?";text-shadow:0 5px 0 rgba(17,16,19,.85),0 0 22px rgba(17,16,19,.6)":""}">${(p.title||"").split("*").map((s,i)=>i%2?`<span class="coral">${chars(s)}</span>`:chars(s)).join("")}</div>`,"left:40px;top:-10px;width:1000px;transform-origin:50% 50%"):null;
   const tc=ttl?[...ttl.querySelectorAll(".ch")]:[];
   const lb=p.label?el(`<div class="anton" style="background:#C8F135;color:#111013;border-radius:40px;padding:6px 34px 10px;font-size:64px;white-space:nowrap">${esc(p.label)}</div>`,`left:${p.labelLeft??78}%;top:${p.labelTop??300}px;transform-origin:50% 50%`):null;
   let cur=null;
@@ -1074,6 +1074,22 @@ BGS.park=()=>({far:`<defs><linearGradient id="bgskyp" x1="0" y1="0" x2="0" y2="1
   floor:`<path d="M-60 ${BGHZ} H1140 V1980 H-60 Z" fill="#161816"/><path d="M470 ${BGHZ} L610 ${BGHZ} L900 1920 L180 1920 Z" fill="#221f25"/>
    <path d="M470 ${BGHZ} L180 1920 M610 ${BGHZ} L900 1920" stroke="#3a3540" stroke-width="6"/>`});
 
+/* ---------- camino: senda de peregrinos de día (flechas amarillas, mojón genérico) ---------- */
+BGS.camino=()=>{const Y="#f2c230";
+  const arrow=(x,y,s,r)=>`<g transform="translate(${x} ${y}) rotate(${r||0}) scale(${s})"><path d="M-40 -10 H10 V-30 L44 0 L10 30 V10 H-40 Z" fill="${Y}"/></g>`;
+  const cl=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})" opacity=".9"><circle cx="-50" cy="8" r="38" fill="#fff"/><circle cx="0" cy="-10" r="52" fill="#fff"/><circle cx="54" cy="6" r="40" fill="#fff"/><rect x="-88" y="8" width="182" height="40" rx="20" fill="#fff"/></g>`;
+  return {far:`<defs><linearGradient id="cmsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fb4e8"/><stop offset="1" stop-color="#cfe8f7"/></linearGradient></defs>
+     ${bR(-60,-60,1200,BGHZ+60,"url(#cmsky)")}${bC(880,230,62,"#fff3c4",'opacity=".95"')}${cl(220,300,1)}${cl(700,420,.7)}
+     <path d="M-80 820 Q120 640 320 760 T720 700 T1160 760 V1010 H-80 Z" fill="#8fb86a"/>`,
+   mid:`<path d="M-80 900 Q200 790 460 880 T1160 850 V1010 H-80 Z" fill="#6f9e4f"/>
+     ${[[120,880,.55],[960,860,.5],[820,905,.4]].map(([x,y,k])=>bgTree(x,y,k,"#4f7a3a")).join("")}
+     <g transform="translate(860 840)"><rect x="-38" y="0" width="76" height="170" rx="10" fill="#c9bfa8"/><rect x="-38" y="0" width="76" height="26" rx="10" fill="#b2a78e"/>${arrow(0,70,.62)}<circle cx="0" cy="124" r="18" fill="none" stroke="${Y}" stroke-width="7"/></g>`,
+   near:"",
+   floor:`<path d="M-60 ${BGHZ} H1140 V1980 H-60 Z" fill="#7fa95b"/><path d="M450 ${BGHZ} L630 ${BGHZ} L980 1980 L100 1980 Z" fill="#cdb48a"/>
+     <path d="M450 ${BGHZ} L100 1980 M630 ${BGHZ} L980 1980" stroke="#b39a70" stroke-width="6"/>
+     ${[[540,1120,.5],[540,1300,.8]].map(([x,y,k])=>arrow(x,y,k,-90)).join("")}
+     ${[...Array(14)].map((_,i)=>bC(200+(i*173)%700,1060+(i*97)%700,4+(i%3)*2,"#a8906a",'opacity=".7"')).join("")}`};};
+
 /* ---------- parque 2: calistenia de noche con la ciudad detrás ---------- */
 BGS.park2=()=>({far:`${bR(-60,-60,1200,BGHZ+60,"#121219")}${bC(880,380,40,"#f3efe6",'opacity=".6"')}
    ${[[0,700,120],[110,620,90],[190,740,110],[300,580,80],[390,690,130],[520,640,100],[630,560,90],[720,700,120],[840,600,100],[940,680,140]].map(([x,y,w])=>bR(x,y,w,BGHZ-y,"#1b1a22")+
@@ -1467,5 +1483,31 @@ KINDS.curF1=(p)=>{const tx=p.tx??540,ty=p.ty??860,S=p.scale||1.0;const vis=$("#v
     if(p.g){const k=easeOut((t-(p.g.at??.4))/.6);const gv=Math.max(1,Math.round(5*k));q("gt").textContent=gv+" G";q("hk").textContent="CABEZA: "+(7*gv)+" KG";q("hk").setAttribute("fill",gv>=5?"#C8F135":"#bfc5cf");}
     if(p.hr){const k=easeOut((t-(p.hr.at??.3))/1.0);q("ht").textContent=Math.round(70+90*k);const b=1+.15*Math.max(0,Math.sin(t*16));q("hh").setAttribute("transform",`scale(${b.toFixed(3)})`);}
     if(p.kgloss){const k=easeOut((t-(p.kgloss.at??.3))/1.0);q("kt").textContent=(k<.02?"0":"−"+(3*k).toFixed(1).replace(".",","))+" KG";q("kt").setAttribute("fill",k>.98?CORAL:"#fff");}
+  };};
+
+/* ---------- volcan: volcán genérico de noche con lava ---------- */
+BGS.volcan=()=>({far:`<defs><linearGradient id="vosky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#140c10"/><stop offset=".6" stop-color="#3a1612"/><stop offset="1" stop-color="#7a2a14"/></linearGradient></defs>
+   ${bR(-60,-60,1200,BGHZ+60,"url(#vosky)")}${[...Array(18)].map((_,i)=>bC((i*211)%1080,60+(i*97)%380,2+(i%3),"#ffb38a",`opacity=".35"`)).join("")}
+   <g data-a="smoke">${[0,1,2].map(i=>bC(800+(i-1)*50,300-i*60,60+i*18,"#2b2224",'opacity=".75"')).join("")}</g>
+   <path d="M260 1010 L720 400 Q800 370 880 400 L1240 1010 Z" fill="#2a1a1a"/><ellipse cx="800" cy="398" rx="80" ry="16" fill="#ff7a2e"/><ellipse cx="800" cy="390" rx="120" ry="40" fill="#ff7a2e" opacity=".18"/>
+   <path d="M790 410 L770 520 L795 600 L760 720 L780 820" stroke="#ff5a1f" stroke-width="10" fill="none" stroke-linecap="round" opacity=".8"/>
+   <path d="M820 410 L850 540 L830 640 L870 760" stroke="#ff5a1f" stroke-width="7" fill="none" stroke-linecap="round" opacity=".6"/>`,
+  mid:`<path d="M-80 1010 L-80 820 Q120 760 300 900 L-80 1010 Z" fill="#1d1415"/>`,
+  near:"",
+  floor:`<path d="M-60 ${BGHZ} H1140 V1980 H-60 Z" fill="#241718"/>${[...Array(7)].map((_,k)=>{const y=BGHZ+50+k*k*24;return `<path d="M-60 ${y} C300 ${y-12} 700 ${y+12} 1140 ${y-6}" stroke="#3a2324" stroke-width="5" fill="none"/>`}).join("")}`});
+
+/* ---------- curFrodo: Toni con capa genérica, anillo de oro liso y contador de kcal ---------- */
+KINDS.curFrodo=(p)=>{const tx=p.tx??540,ty=p.ty??860,S=p.scale||1.0;
+  const back=el(`<svg width="1080" height="1300" viewBox="0 0 1080 1300" overflow="visible"><g data-r="cape" transform="translate(${tx} ${ty-440})"><path d="M-95 0 Q0 -24 95 0 L150 280 Q0 310 -150 280 Z" fill="#5d4a36" stroke="#2a2018" stroke-width="8"/></g></svg>`,"left:0;top:0;width:1080px;height:1300px;pointer-events:none");
+  const tn=KINDS.toni(Object.assign({},p,{action:p.action||"thumbsUp",o:p.o||{},scale:S,tx,ty,seq:undefined}));
+  const rx=p.ringX??(tx+210),ry=p.ringY??(ty-560);
+  const front=el(`<svg width="1080" height="1300" viewBox="0 0 1080 1300" overflow="visible">
+    ${p.ring!==false?`<g data-r="ring" transform="translate(${rx} ${ry})"><circle r="90" fill="#ffd34a" opacity=".18" data-r="glow"/><circle r="38" fill="none" stroke="#c9961a" stroke-width="20"/><circle r="38" fill="none" stroke="#ffd34a" stroke-width="12"/><path d="M-22 -26 A34 34 0 0 1 10 -36" stroke="#fff6c8" stroke-width="6" fill="none"/></g>`:""}
+    ${p.kcal?`<g transform="translate(540 ${p.kcal.y??250})"><rect x="-330" y="-95" width="660" height="190" rx="28" fill="#2a2730" stroke="#fff" stroke-width="6"/><text data-r="kc" x="0" y="45" text-anchor="middle" font-family="Anton" font-size="130" fill="#fff">0</text><text x="0" y="-50" text-anchor="middle" font-family="Anton" font-size="36" fill="#bfc5cf">${p.kcal.label||"KCAL"}</text></g>`:""}
+  </svg>`,"left:0;top:0;width:1080px;height:1300px;pointer-events:none");
+  const q=s=>front.querySelector(`[data-r=${s}]`);
+  return (t,D)=>{tn(t,D);const sw=Math.sin(t*3);back.querySelector('[data-r=cape]').setAttribute("transform",`translate(${tx} ${ty-440}) skewX(${(sw*3).toFixed(2)})`);
+    if(q("ring")){q("ring").setAttribute("transform",`translate(${rx} ${(ry+8*Math.sin(t*2.4)).toFixed(1)}) rotate(${(6*Math.sin(t*1.7)).toFixed(1)})`);q("glow").setAttribute("r",(90+18*Math.sin(t*5)).toFixed(1));}
+    if(p.kcal){const k=easeOut((t-(p.kcal.at??.2))/(p.kcal.dur??1.2));const v=Math.round((p.kcal.to||0)*k);q("kc").textContent=v.toLocaleString("de-DE");q("kc").setAttribute("fill",k>.98?CORAL:"#fff");}
   };};
 </script></body></html>

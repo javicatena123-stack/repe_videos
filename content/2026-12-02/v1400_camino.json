@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-02-camino",
+ "publish": "2026-12-02T14:00:00",
+ "formato": "ida de olla",
+ "ref": "Camino Francés Saint-Jean–Santiago ≈780 km; etapa 1 ≈24,7 km y +1.200 m; mochila ≈10 % del peso (guías del Camino). Cálculo: zancada 1 m, 20/min",
+ "scenes": [
+  {
+   "say": "¿Y si haces el Camino de Santiago entero… a zancadas?",
+   "sub": "¿Y si haces el Camino de Santiago entero… *a zancadas*?",
+   "kind": "toni",
+   "action": "squat",
+   "o": {},
+   "bg": "camino",
+   "title": "EL CAMINO *A ZANCADAS*",
+   "titleSize": 90,
+   "tshadow": true
+  },
+  {
+   "say": "Desde Saint-Jean hasta Santiago: unos setecientos ochenta kilómetros.",
+   "sub": "Desde Saint-Jean hasta Santiago: unos *780 kilómetros*.",
+   "kind": "stamp",
+   "text": "780 KM",
+   "size": 170,
+   "bg": "camino",
+   "trans": "punch"
+  },
+  {
+   "say": "Con zancadas de un metro: setecientas ochenta mil. Trescientas noventa mil por pierna.",
+   "sub": "Con zancadas de un metro: *780.000*. *390.000 por pierna*.",
+   "kind": "num",
+   "icon": "dumbbell",
+   "label": "ZANCADAS",
+   "value": 780000,
+   "sep": true,
+   "unit": "",
+   "nsize": 150,
+   "bg": "camino"
+  },
+  {
+   "say": "El primer día cruzas el Pirineo: veinticinco mil zancadas subiendo mil doscientos metros.",
+   "sub": "El primer día cruzas el Pirineo: *25.000 zancadas* subiendo *1.200 metros*.",
+   "kind": "toni",
+   "action": "shock",
+   "o": {},
+   "bg": "camino",
+   "title": "DÍA 1: *+1.200 M*",
+   "titleSize": 100,
+   "ty": 880,
+   "tshadow": true
+  },
+  {
+   "say": "A veinte por minuto y sin parar: veintisiete días seguidos.",
+   "sub": "A 20 por minuto y sin parar: *27 días seguidos*.",
+   "kind": "num",
+   "icon": "calendar",
+   "label": "DÍAS SIN PARAR",
+   "value": 27,
+   "unit": "",
+   "bg": "camino"
+  },
+  {
+   "say": "Y con mochila: el diez por ciento de tu peso. Si pesas setenta, siete kilos más.",
+   "sub": "Y con mochila: el *10 % de tu peso*. Si pesas 70, *7 kilos más*.",
+   "kind": "toni",
+   "action": "sleepy",
+   "o": {},
+   "bg": "camino",
+   "title": "MOCHILA *+7 KG*",
+   "titleSize": 100,
+   "tshadow": true,
+   "ty": 880
+  },
+  {
+   "say": "¿Cuántas zancadas seguidas aguantas tú? Te leo.",
+   "sub": "¿Cuántas zancadas seguidas aguantas tú? *Te leo*.",
+   "kind": "cta",
+   "l1": "TE LEO",
+   "l2": "¿CUÁNTAS ZANCADAS AGUANTAS?",
+   "size1": 150,
+   "size2": 58
+  }
+ ]
+}

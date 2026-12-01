@@ -1,0 +1,72 @@
+{
+ "id": "2026-12-02-frodo",
+ "publish": "2026-12-02T18:30:00",
+ "formato": "friki",
+ "gancho_tipo": "cifra",
+ "obra": "El Señor de los Anillos",
+ "ref": "Distancia Bolsón Cerrado–Monte del Destino: estimaciones 1.350-1.800 millas; ~1.560 millas (≈2.500 km) atribuidas al Atlas of Middle-earth de K. W. Fonstad. Cálculo: MET 7 (senderismo con mochila, Compendio de Actividades Físicas), 45 kg (supuesto), 4 km/h → 78,75 kcal/km → ≈197.000 kcal",
+ "scenes": [
+  {
+   "say": "Frodo quemó unas doscientas mil calorías por tirar un anillo.",
+   "sub": "Frodo quemó unas *200.000 calorías* por tirar un anillo.",
+   "kind": "curFrodo",
+   "bg": "volcan",
+   "action": "talk",
+   "kcal": {
+    "to": 200000,
+    "at": 0.1,
+    "y": 110
+   },
+   "trans": "punch"
+  },
+  {
+   "say": "Son unos dos mil quinientos kilómetros a pie hasta el volcán.",
+   "sub": "Son unos *2.500 kilómetros* a pie hasta el volcán.",
+   "kind": "curFrodo",
+   "bg": "volcan",
+   "action": "thumbsUp",
+   "title": "*2.500 KM* A PIE",
+   "titleSize": 110,
+   "tshadow": true
+  },
+  {
+   "say": "Con un hobbit de cuarenta y cinco kilos y mochila, unas ochenta calorías por kilómetro.",
+   "sub": "Con un hobbit de *45 kilos* y mochila, unas *80 calorías por kilómetro*.",
+   "kind": "curFrodo",
+   "bg": "volcan",
+   "action": "think",
+   "title": "*45 KG* · *80 KCAL/KM*",
+   "titleSize": 96,
+   "tshadow": true
+  },
+  {
+   "say": "Pero el atleta de verdad fue Sam: subió el volcán con Frodo a cuestas.",
+   "sub": "Pero el atleta de verdad fue *Sam*: subió el volcán con Frodo *a cuestas*.",
+   "kind": "curFrodo",
+   "bg": "volcan",
+   "action": "deadlift",
+   "ring": false,
+   "title": "EL ATLETA: *SAM*",
+   "titleSize": 110,
+   "tshadow": true
+  },
+  {
+   "say": "Haz acarreos: carga peso y camina.",
+   "sub": "Haz *acarreos*: carga peso y *camina*.",
+   "kind": "stamp",
+   "text": "ACARREOS",
+   "size": 150,
+   "bg": "speedlines",
+   "trans": "punch"
+  },
+  {
+   "say": "¿Qué personaje calculo ahora? Te leo.",
+   "sub": "¿Qué personaje calculo ahora? *Te leo*.",
+   "kind": "cta",
+   "l1": "TE LEO",
+   "l2": "¿QUÉ PERSONAJE CALCULO AHORA?",
+   "size1": 150,
+   "size2": 56
+  }
+ ]
+}
