@@ -1510,4 +1510,39 @@ KINDS.curFrodo=(p)=>{const tx=p.tx??540,ty=p.ty??860,S=p.scale||1.0;
     if(q("ring")){q("ring").setAttribute("transform",`translate(${rx} ${(ry+8*Math.sin(t*2.4)).toFixed(1)}) rotate(${(6*Math.sin(t*1.7)).toFixed(1)})`);q("glow").setAttribute("r",(90+18*Math.sin(t*5)).toFixed(1));}
     if(p.kcal){const k=easeOut((t-(p.kcal.at??.2))/(p.kcal.dur??1.2));const v=Math.round((p.kcal.to||0)*k);q("kc").textContent=v.toLocaleString("de-DE");q("kc").setAttribute("fill",k>.98?CORAL:"#fff");}
   };};
+
+/* ---------- IDAS DE OLLA · luna: superficie lunar con la Tierra (genérica, sin banderas) ---------- */
+BGS.luna=()=>({far:`${bR(-60,-60,1200,BGHZ+60,"#07070c")}${[...Array(60)].map((_,i)=>bC((i*137)%1080,(i*89)%(BGHZ-60),1+(i%3),"#fff",`opacity="${.3+(i%5)*.12}"`)).join("")}
+   <g transform="translate(820 250)"><circle r="95" fill="#2f6fd0"/><path d="M-60 -40 Q-20 -70 10 -40 T40 0 Q10 30 -30 10 Z" fill="#4fae5b"/><path d="M20 30 Q50 20 60 50 Q30 70 10 55 Z" fill="#4fae5b"/><circle r="95" fill="none" stroke="#9fd0ff" stroke-width="6" opacity=".6"/><path d="M95 0 A95 95 0 0 1 -60 74 A110 110 0 0 0 95 0Z" fill="#000" opacity=".35"/></g>
+   <path d="M-80 1010 Q200 900 420 960 T1160 930 V1010 Z" fill="#5d5b63"/>`,
+  mid:`${[[160,975,60],[700,985,90],[980,965,40]].map(([x,y,r])=>`<ellipse cx="${x}" cy="${y}" rx="${r}" ry="${r*.22}" fill="#47454c"/><ellipse cx="${x}" cy="${y-4}" rx="${r*.8}" ry="${r*.16}" fill="#3a383f"/>`).join("")}`,
+  near:"",
+  floor:`<path d="M-60 ${BGHZ} H1140 V1980 H-60 Z" fill="#8a8890"/>${[[220,1150,120],[820,1300,170],[420,1600,90],[900,1750,110]].map(([x,y,r])=>`<ellipse cx="${x}" cy="${y}" rx="${r}" ry="${r*.28}" fill="#76747c"/><ellipse cx="${x}" cy="${y-6}" rx="${r*.78}" ry="${r*.2}" fill="#6a6870"/>`).join("")}
+   ${[...Array(8)].map((_,i)=>`<ellipse cx="${300+i*60}" cy="${1080+i*90}" rx="16" ry="9" fill="#6a6870"/>`).join("")}`});
+
+KINDS.ollaLuna=(p)=>{const tx=p.tx??540,ty=p.ty??(p.title?900:880),S=p.scale||1.0;const vis=$("#vis");const before=new Set([...vis.children]);
+  const T=window.RepeToni;const act=p.action||"squat";const o=Object.assign({period:2.8},p.o||{});
+  const tn=KINDS.toni(Object.assign({},p,{action:act,o,scale:S,tx,ty,seq:undefined}));
+  const box=[...vis.children].filter(c=>!before.has(c))[0];
+  const bar=act==="squat"&&p.bar!==false?el(`<svg width="1080" height="1300" viewBox="0 0 1080 1300" overflow="visible"><g transform="translate(${tx} ${ty}) scale(${S})"><g data-r="bb"><rect x="-14" y="-14" width="28" height="28" rx="6" fill="#bfc5cf" stroke="#1A1419" stroke-width="5"/><circle r="66" fill="#2a2730" stroke="#1A1419" stroke-width="8"/><circle r="50" fill="none" stroke="${CORAL}" stroke-width="8"/><circle r="14" fill="#bfc5cf" stroke="#1A1419" stroke-width="5"/></g></g></svg>`,"left:0;top:0;width:1080px;height:1300px;pointer-events:none"):null;
+  const panel=(x,y,w,h,inner)=>`<g transform="translate(${x} ${y})"><rect x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx="24" fill="#2a2730" stroke="#fff" stroke-width="6"/>${inner}</g>`;
+  const front=el(`<svg width="1080" height="1300" viewBox="0 0 1080 1300" overflow="visible">
+    <g data-r="dust">${[...Array(14)].map((_,i)=>`<circle data-d="${i}" r="${5+(i%3)*3}" fill="#bdbbc3" opacity=".7"/>`).join("")}</g>
+    ${p.kg?panel(p.kgX??300,p.kgY??330,380,190,`<text x="0" y="-38" text-anchor="middle" font-family="Anton" font-size="38" fill="#bfc5cf">TU BARRA PESA</text><text data-r="kt" x="0" y="55" text-anchor="middle" font-family="Anton" font-size="110" fill="#fff">100 KG</text>`):""}
+    ${p.temp?panel(540,p.py??330,640,200,`<rect x="-310" y="-90" width="310" height="180" rx="20" fill="#f2c230" opacity=".25" data-r="sun"/><text x="-155" y="-30" text-anchor="middle" font-family="Anton" font-size="38" fill="#ffd34a">AL SOL</text><text data-r="th" x="-155" y="60" text-anchor="middle" font-family="Anton" font-size="96" fill="#fff">0 °C</text><text x="155" y="-30" text-anchor="middle" font-family="Anton" font-size="38" fill="#9fd0ff">A LA SOMBRA</text><text data-r="tc" x="155" y="60" text-anchor="middle" font-family="Anton" font-size="96" fill="#fff">0 °C</text><path d="M0 -80 V80" stroke="#fff" stroke-width="4" opacity=".5"/>`):""}
+    ${p.suit?panel(540,p.py??330,620,210,`<text x="0" y="-48" text-anchor="middle" font-family="Anton" font-size="40" fill="#bfc5cf">TRAJE DEL APOLO + MOCHILA</text><text data-r="st" x="0" y="60" text-anchor="middle" font-family="Anton" font-size="110" fill="#fff">82 KG</text>`):""}
+    ${p.trip?`<g data-r="trip" opacity="0">${panel(540,300,560,190,`<text x="0" y="-40" text-anchor="middle" font-family="Anton" font-size="40" fill="#bfc5cf">VUELTA A CASA</text><text x="0" y="60" text-anchor="middle" font-family="Anton" font-size="110" fill="${CORAL}">3 DÍAS</text>`)}</g>`:""}
+  </svg>`,"left:0;top:0;width:1080px;height:1300px;pointer-events:none");
+  const q=s=>front.querySelector(`[data-r=${s}]`);const dr=[...front.querySelectorAll('[data-d]')];
+  return (t,D)=>{tn(t,D);
+    let up=-18*Math.sin(t*1.6);
+    if(p.jump){const k=Math.max(0,t-(p.jump.at??.6));up=-Math.min(900,k*k*260+k*120);}
+    if(box){box.style.transform=`translateY(${up.toFixed(1)}px)`;}
+    if(bar){const ps=T.pose("squat",t,o);const A=T.worldPoint("side",ps,"deltNear",[0,0]),B=T.worldPoint("side",ps,"deltFar",[0,0]);bar.style.transform=`translateY(${up.toFixed(1)}px)`;bar.querySelector('[data-r=bb]').setAttribute("transform",`translate(${((A[0]+B[0])/2-10).toFixed(1)} ${(Math.min(A[1],B[1])-10).toFixed(1)})`);}
+    dr.forEach((d,i)=>{const ph=((t*.25+i/14)%1);const x=tx+(i%2?1:-1)*(60+(i*37)%260)*ph,y=ty+40-ph*140*(1-ph)*2.2;d.setAttribute("transform",`translate(${x.toFixed(1)} ${y.toFixed(1)})`);d.setAttribute("opacity",(.7*(1-ph)).toFixed(2));});
+    if(p.kg){const k=easeOut((t-(p.kg.at??.4))/.9);const v=Math.round(100-(100-(p.kg.to??17))*k);q("kt").textContent=v+" KG";q("kt").setAttribute("fill",k>.98?"#C8F135":"#fff");}
+    if(p.temp){const k=easeOut((t-(p.temp.at??.3))/1.0);q("th").textContent="+"+Math.round(120*k)+" °C";q("th").setAttribute("fill",k>.98?CORAL:"#fff");const k2=easeOut((t-(p.temp.at??.3)-.6)/1.0);q("tc").textContent=(k2<.02?"0":"−"+Math.round(120*k2))+" °C";q("tc").setAttribute("fill",k2>.98?"#9fd0ff":"#fff");}
+    if(p.suit){const k=easeOut((t-(p.suit.at??1.2))/.8);q("st").textContent=Math.round(82-(82-14)*k)+" KG"+(k>.98?" ALLÍ":"");}
+    if(p.trip){const k=easeOut((t-(p.trip.at??1.0))/.4);q("trip").setAttribute("opacity",k.toFixed(2));q("trip").setAttribute("transform",`translate(0 ${(30*(1-k)).toFixed(1)})`);}
+  };};
 </script></body></html>

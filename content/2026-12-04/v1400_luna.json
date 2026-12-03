@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-04-luna",
+ "publish": "2026-12-04T14:00:00",
+ "familia": "olla",
+ "formato": "ida de olla",
+ "variante": "epica",
+ "gancho_tipo": "absurdo",
+ "direction_extra": "Tono de documental serio, solemne y muy seguro, como un experto explicando algo importantísimo. Medio segundo de silencio antes de «Pero lo peor».\n",
+ "ref": "NASA: gravedad lunar un sexto de la terrestre; superficie +250 °F al sol / −250 °F a la sombra (≈ ±121 °C); traje A7L + mochila ≈ 81,6 kg en la Tierra y 13,6 kg en la Luna (NASA/Smithsonian)",
+ "scenes": [
+  {
+   "say": "Por qué no deberías hacer sentadillas en la Luna.",
+   "sub": "Por qué no deberías hacer *sentadillas en la Luna*.",
+   "kind": "ollaLuna",
+   "bg": "luna",
+   "title": "SENTADILLAS *EN LA LUNA*",
+   "titleSize": 100,
+   "tshadow": true
+  },
+  {
+   "say": "Primero: allí la gravedad es un sexto. Tus cien kilos pesan diecisiete.",
+   "sub": "Primero: allí la gravedad es *un sexto*. Tus 100 kilos pesan *17*.",
+   "kind": "ollaLuna",
+   "bg": "luna",
+   "kg": {
+    "at": 0.9,
+    "to": 17
+   },
+   "kgX": 270,
+   "kgY": 300
+  },
+  {
+   "say": "Segundo: al sol, ciento veinte grados. A la sombra, ciento veinte bajo cero.",
+   "sub": "Segundo: al sol, *120 grados*. A la sombra, *120 bajo cero*.",
+   "kind": "ollaLuna",
+   "bg": "luna",
+   "temp": {
+    "at": 0.3
+   },
+   "action": "nope",
+   "py": 240,
+   "scale": 0.8
+  },
+  {
+   "say": "Tercero: el traje del Apolo pesaba ochenta y dos kilos. Calentamiento incluido.",
+   "sub": "Tercero: el traje del Apolo pesaba *82 kilos*. *Calentamiento incluido*.",
+   "kind": "ollaLuna",
+   "bg": "luna",
+   "suit": {
+    "at": 99
+   },
+   "action": "sleepy",
+   "py": 240,
+   "scale": 0.8
+  },
+  {
+   "say": "Pero lo peor: las agujetas llegan antes que tú. La vuelta dura tres días.",
+   "sub": "Pero lo peor: las agujetas llegan *antes que tú*. La vuelta dura *tres días*.",
+   "kind": "ollaLuna",
+   "bg": "luna",
+   "jump": {
+    "at": 0.2
+   },
+   "trip": {
+    "at": 1.6
+   }
+  },
+  {
+   "say": "¿En qué planeta entrenarías tú? Te leo.",
+   "sub": "¿En qué planeta entrenarías tú? *Te leo*.",
+   "kind": "ollaCta",
+   "l1": "TE LEO",
+   "l2": "¿QUÉ PLANETA ELIGES?",
+   "size2": 64
+  }
+ ]
+}

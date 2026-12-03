@@ -1819,5 +1819,82 @@
   },
   "ref": "Distancia: estimaciones 1.350-1.800 millas; ≈1.560 millas atribuidas al Atlas of Middle-earth (Fonstad)",
   "set_nuevo": "volcan + curFrodo"
+ },
+ {
+  "fecha": "2026-12-03",
+  "hora": "14:00",
+  "tipo": "video (divulgación)",
+  "familia": "divulgacion",
+  "documental": true,
+  "categoria": "suplementos",
+  "formato": "mito vs realidad",
+  "gancho_tipo": "contradiccion",
+  "tema": "Cafeína: tu café es un preentreno (21 metaanálisis; +3 % sentadilla; 3-6 mg/kg 60 min antes; más no es mejor)",
+  "titulo": "Tu café de antes del gym es un PREENTRENO",
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-03-cafeina.mp4",
+  "metricool": {
+   "instagram": 452377352,
+   "tiktok": 452377398,
+   "youtube": 452377490,
+   "threads": 452377565,
+   "facebook": 452377643
+  },
+  "modelo_voz": "gemini-3.8-flash-tts/Achird",
+  "acento": "ES (1 pasada; 2.ª 503)",
+  "timbre": 0.959,
+  "verify": "pendiente (Gemini 503/429)",
+  "duracion_s": 36.3,
+  "visuales": [
+   "toni flexDouble (bg gym2)",
+   "paper",
+   "chips con título",
+   "toni think (bg gym3)",
+   "num dumbbell",
+   "invert",
+   "toni nope (bg gym)",
+   "stamp",
+   "vs coffee",
+   "num stopwatch",
+   "toni sleepy (bg bedroom2)",
+   "split",
+   "cta"
+  ],
+  "estrenos": [],
+  "pregunta": "¿Tú entrenas con café o vas a pelo? ☕👇",
+  "pregunta_tipo": "habito",
+  "ref": "Grgic y cols. 2019 BJSM; Grgic y cols. 2018 JISSN; Grgic y Mikulic 2017; ISSN Guest y cols. 2021. Viral: @victrol3.0 TikTok 770K"
+ },
+ {
+  "fecha": "2026-12-03",
+  "hora": "20:30",
+  "tipo": "video (curiosidad)",
+  "familia": "curiosidad",
+  "formato": "curiosidad",
+  "prueba_hora": "20:30",
+  "gancho_tipo": "cifra",
+  "tema": "Futbolista: 9-14 km por partido, <300 m con balón, 10-15 esprints; giro intervalos",
+  "titulo": "Un futbolista corre 11 km… y con balón, menos de 300 m",
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-03-futbolista.mp4",
+  "metricool": {},
+  "estado": "PENDIENTE de acento y de programar (parte 2)",
+  "modelo_voz": "gemini-3.8-flash-tts/Achird",
+  "acento": "sin comprobar (Gemini 429/503)",
+  "timbre": 0.969,
+  "duracion_s": 23.3,
+  "visuales": [
+   "toni run (bg park2)",
+   "num stopwatch",
+   "stamp",
+   "bars",
+   "toni shock (bg park2)",
+   "toni thumbsUp (bg gym)",
+   "cta"
+  ],
+  "estrenos": [
+   "park2"
+  ],
+  "pregunta": "¿Cuántos kilómetros crees que corres en una pachanga? ⚽👇",
+  "pregunta_tipo": "nota",
+  "ref": "Bangsbo, Mohr y Krustrup 2006; Drust y cols. (97,5 % sin balón); esprints >24 km/h"
  }
 ]
