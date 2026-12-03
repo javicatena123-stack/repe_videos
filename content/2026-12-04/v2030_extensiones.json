@@ -1,0 +1,148 @@
+{
+ "id": "2026-12-04-extensiones",
+ "publish": "2026-12-04T20:30:00",
+ "documental": true,
+ "familia": "divulgacion",
+ "formato": "mito vs realidad",
+ "prueba_hora": "20:30",
+ "ref": "Zabaleta-Korta, Fernández-Peña, Torres-Unda, Garbisu-Hualde y Santos-Concejero (2021) J Sports Sci 39(20):2298-2304: 27 hombres entrenados, 5 semanas, sentadilla en multipower vs extensiones; recto femoral creció solo con extensiones; vasto lateral distal más con sentadilla; salto +3,9 % solo sentadilla",
+ "scenes": [
+  {
+   "say": "La sentadilla no te pone el cuádriceps entero.",
+   "sub": "La sentadilla *no te pone el cuádriceps entero*.",
+   "kind": "toni",
+   "action": "squat",
+   "o": {},
+   "bg": "gym",
+   "title": "TE FALTA *UN TROZO*",
+   "titleSize": 110,
+   "trans": "punch"
+  },
+  {
+   "say": "Hay una parte que casi no crece. Y lo midió un equipo vasco.",
+   "sub": "Hay una parte que *casi no crece*. Y lo midió un *equipo vasco*.",
+   "kind": "paper",
+   "title": "ESTUDIO",
+   "source": "Zabaleta-Korta y cols. · J Sports Sci, 2021",
+   "stamp": "2021",
+   "rows": [
+    {
+     "v": "27",
+     "l": "ENTRENADOS",
+     "at": 1.6
+    },
+    {
+     "v": "5",
+     "l": "SEMANAS",
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "say": "Unos hicieron sentadilla en multipower. Otros, extensiones de cuádriceps.",
+   "sub": "Unos hicieron *sentadilla en multipower*. Otros, *extensiones de cuádriceps*.",
+   "kind": "head",
+   "lines": [
+    "SENTADILLA",
+    "VS",
+    "EXTENSIONES"
+   ],
+   "coral": [
+    1
+   ],
+   "size": 120
+  },
+  {
+   "say": "Y aquí viene lo raro.",
+   "sub": "Y aquí viene *lo raro*.",
+   "kind": "toni",
+   "action": "think",
+   "o": {},
+   "bg": "gym2",
+   "title": "¿Y QUÉ *PASÓ*?",
+   "titleSize": 110
+  },
+  {
+   "say": "El recto femoral, el del centro del muslo, solo creció con las extensiones.",
+   "sub": "El *recto femoral*, el del centro del muslo, *solo creció con las extensiones*.",
+   "kind": "xray",
+   "mark": "quads",
+   "title": "RECTO *FEMORAL*",
+   "titleSize": 100
+  },
+  {
+   "say": "Con la sentadilla, nada.",
+   "sub": "Con la sentadilla, *nada*.",
+   "kind": "stamp",
+   "text": "NADA",
+   "size": 170,
+   "trans": "punch"
+  },
+  {
+   "say": "¿Por qué? Ese músculo cruza la cadera. Al subir, se acorta por un lado y se estira por el otro: casi no cambia de largo.",
+   "sub": "¿Por qué? Ese músculo *cruza la cadera*. Al subir, se acorta por un lado y se estira por el otro: *casi no cambia de largo*.",
+   "kind": "toni",
+   "action": "standSide",
+   "o": {},
+   "bg": "gym3",
+   "title": "CRUZA *LA CADERA*",
+   "titleSize": 110
+  },
+  {
+   "say": "Con la cadera quieta, en la máquina, sí trabaja a tope.",
+   "sub": "Con la cadera quieta, en la máquina, *sí trabaja a tope*.",
+   "kind": "toni",
+   "action": "flexOne",
+   "o": {},
+   "bg": "gym2",
+   "title": "CADERA *QUIETA*",
+   "titleSize": 110
+  },
+  {
+   "say": "Pero ojo: la sentadilla ganó en otras cosas. Más músculo cerca de la rodilla y más salto.",
+   "sub": "Pero ojo: la sentadilla *ganó en otras cosas*. Más músculo *cerca de la rodilla* y *más salto*.",
+   "kind": "chips",
+   "title": "LA SENTADILLA *GANA*",
+   "items": [
+    {
+     "icon": "legs",
+     "label": "VASTO, ABAJO",
+     "at": 2.2
+    },
+    {
+     "icon": "stairs",
+     "label": "SALTO +3,9 %",
+     "at": 3.4
+    }
+   ],
+   "top": 190,
+   "gap": 225
+  },
+  {
+   "say": "Así que no elijas. Haz las dos.",
+   "sub": "Así que *no elijas*. *Haz las dos*.",
+   "kind": "split",
+   "a": {
+    "label": "SOLO UNO",
+    "toni": "shrug",
+    "good": false
+   },
+   "b": {
+    "label": "LAS DOS",
+    "toni": "flexDouble",
+    "good": true
+   },
+   "bdelay": 0.6,
+   "verdict": 1.2
+  },
+  {
+   "say": "¿Tú haces extensiones o te parecen de flojos? Te leo.",
+   "sub": "¿Tú haces extensiones o te parecen *de flojos*? *Te leo*.",
+   "kind": "cta",
+   "l1": "TE LEO",
+   "l2": "¿EXTENSIONES SÍ O NO?",
+   "size1": 150,
+   "size2": 62
+  }
+ ]
+}

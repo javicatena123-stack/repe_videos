@@ -1,0 +1,142 @@
+{
+ "id": "2026-12-05-bulgara",
+ "publish": "2026-12-05T20:30:00",
+ "documental": true,
+ "familia": "divulgacion",
+ "formato": "mito vs realidad",
+ "prueba_hora": "20:30",
+ "ref": "Speirs, Bennett, Finn y Turner (2016) J Strength Cond Res 30(2):386-392: 18 jugadores de rugby de academia, 5 semanas, sentadilla trasera vs sentadilla búlgara (RFESS); mejoras parecidas en fuerza, 40 m y cambio de dirección",
+ "scenes": [
+  {
+   "say": "La búlgara te pone igual de fuerte que la sentadilla.",
+   "sub": "La búlgara te pone *igual de fuerte* que la sentadilla.",
+   "kind": "toni",
+   "action": "lunge",
+   "o": {},
+   "bg": "gym3",
+   "title": "LA BÚLGARA *TAMBIÉN VALE*",
+   "titleSize": 96,
+   "trans": "punch"
+  },
+  {
+   "say": "Lo probaron con jugadores de rugby: dieciocho chavales, cinco semanas.",
+   "sub": "Lo probaron con *jugadores de rugby*: 18 chavales, 5 semanas.",
+   "kind": "paper",
+   "title": "ESTUDIO",
+   "source": "Speirs y cols. · J Strength Cond Res, 2016",
+   "stamp": "2016",
+   "rows": [
+    {
+     "v": "18",
+     "l": "JUGADORES DE RUGBY",
+     "at": 1.4
+    },
+    {
+     "v": "5",
+     "l": "SEMANAS",
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "say": "Unos, solo sentadilla. Otros, solo búlgara.",
+   "sub": "Unos, *solo sentadilla*. Otros, *solo búlgara*.",
+   "kind": "vs",
+   "a": {
+    "icon": "legs",
+    "value": 2,
+    "unit": "PIERNAS",
+    "label": "SENTADILLA"
+   },
+   "b": {
+    "icon": "legs",
+    "value": 1,
+    "unit": "PIERNA",
+    "label": "BÚLGARA"
+   },
+   "bdelay": 1.1
+  },
+  {
+   "say": "¿Quién ganó? Ninguno.",
+   "sub": "¿Quién ganó? *Ninguno*.",
+   "kind": "stamp",
+   "text": "EMPATE",
+   "size": 160,
+   "trans": "punch"
+  },
+  {
+   "say": "Los dos grupos mejoraron igual la fuerza, el esprint de cuarenta metros y los cambios de dirección.",
+   "sub": "Los dos grupos mejoraron igual la *fuerza*, el *esprint de 40 metros* y los *cambios de dirección*.",
+   "kind": "chips",
+   "title": "MEJORARON *IGUAL*",
+   "items": [
+    {
+     "icon": "dumbbell",
+     "label": "FUERZA",
+     "at": 1.3
+    },
+    {
+     "icon": "stopwatch",
+     "label": "ESPRINT 40 M",
+     "at": 2.4
+    },
+    {
+     "icon": "switch",
+     "label": "AGILIDAD",
+     "at": 3.6
+    }
+   ],
+   "top": 190,
+   "gap": 225
+  },
+  {
+   "say": "Y lo que nadie te cuenta:",
+   "sub": "Y lo que *nadie te cuenta*:",
+   "kind": "toni",
+   "action": "point",
+   "o": {},
+   "bg": "gym2",
+   "title": "LO QUE *NADIE TE CUENTA*",
+   "titleSize": 96
+  },
+  {
+   "say": "con una pierna mueves bastante menos peso. Tu espalda lo agradece.",
+   "sub": "con una pierna mueves *bastante menos peso*. Tu espalda *lo agradece*.",
+   "kind": "toni",
+   "action": "lunge",
+   "o": {},
+   "bg": "gym",
+   "title": "MENOS KILOS *EN LA ESPALDA*",
+   "titleSize": 90
+  },
+  {
+   "say": "Ojo: eran deportistas jóvenes y solo cinco semanas.",
+   "sub": "Ojo: eran *deportistas jóvenes* y solo *5 semanas*.",
+   "kind": "toni",
+   "action": "shrug",
+   "o": {},
+   "bg": "gym3",
+   "title": "*OJO*",
+   "titleSize": 150
+  },
+  {
+   "say": "Así que si no hay rack libre, tira de búlgara.",
+   "sub": "Así que si *no hay rack libre*, *tira de búlgara*.",
+   "kind": "toni",
+   "action": "thumbsUp",
+   "o": {},
+   "bg": "gym2",
+   "title": "¿SIN RACK? *BÚLGARA*",
+   "titleSize": 110
+  },
+  {
+   "say": "La búlgara: ¿la amas o la odias? Te leo.",
+   "sub": "La búlgara: ¿la *amas* o la *odias*? *Te leo*.",
+   "kind": "cta",
+   "l1": "TE LEO",
+   "l2": "¿LA AMAS O LA ODIAS?",
+   "size1": 150,
+   "size2": 64
+  }
+ ]
+}
