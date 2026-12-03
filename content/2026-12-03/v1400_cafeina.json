@@ -1,0 +1,173 @@
+{
+ "id": "2026-12-03-cafeina",
+ "publish": "2026-12-03T14:00:00",
+ "documental": true,
+ "familia": "divulgacion",
+ "formato": "mito vs realidad",
+ "ref": "Grgic, Grgic, Pickering, Schoenfeld, Bishop y Pedisic (2019) Br J Sports Med (revisión paraguas: 11 revisiones, 21 metaanálisis); Grgic y cols. (2018) JISSN; Grgic y Mikulic (2017) sentadilla +3 %; ISSN (Guest y cols., 2021): 3-6 mg/kg ~60 min antes. Viral: @victrol3.0 TikTok «Mi pre entreno favorito» 770K",
+ "scenes": [
+  {
+   "say": "Tu café de antes del gym es un preentreno de verdad.",
+   "sub": "Tu café de antes del gym es un *preentreno de verdad*.",
+   "kind": "toni",
+   "action": "flexDouble",
+   "o": {},
+   "bg": "gym2",
+   "title": "TU CAFÉ = *PREENTRENO*",
+   "titleSize": 100,
+   "trans": "punch"
+  },
+  {
+   "say": "Y no lo digo yo: lo dicen veintiún metaanálisis.",
+   "sub": "Y no lo digo yo: lo dicen *21 metaanálisis*.",
+   "kind": "paper",
+   "title": "REVISIÓN PARAGUAS",
+   "source": "Grgic y cols. · Br J Sports Med, 2019",
+   "stamp": "2019",
+   "rows": [
+    {
+     "v": "21",
+     "l": "METAANÁLISIS",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "say": "Más fuerza, más potencia, más salto y más repeticiones.",
+   "sub": "Más *fuerza*, más *potencia*, más *salto* y más *repeticiones*.",
+   "kind": "chips",
+   "title": "CON *CAFEÍNA*",
+   "items": [
+    {
+     "icon": "dumbbell",
+     "label": "FUERZA",
+     "at": 0.2
+    },
+    {
+     "icon": "flame",
+     "label": "POTENCIA",
+     "at": 0.8
+    },
+    {
+     "icon": "battery",
+     "label": "REPETICIONES",
+     "at": 2.0
+    }
+   ],
+   "top": 190,
+   "gap": 225
+  },
+  {
+   "say": "Pero aquí viene lo bueno.",
+   "sub": "Pero aquí viene *lo bueno*.",
+   "kind": "toni",
+   "action": "think",
+   "o": {},
+   "bg": "gym3",
+   "title": "¿CUÁNTO *EXACTAMENTE*?",
+   "titleSize": 96
+  },
+  {
+   "say": "En sentadilla, alrededor de un tres por ciento más de peso.",
+   "sub": "En sentadilla, alrededor de un *3 % más de peso*.",
+   "kind": "num",
+   "icon": "dumbbell",
+   "label": "SENTADILLA",
+   "value": 3,
+   "prefix": "+",
+   "unit": "%"
+  },
+  {
+   "say": "Parece poco. Pero si sacas cien kilos, son tres kilos gratis.",
+   "sub": "Parece poco. Pero si sacas 100 kilos, son *3 kilos gratis*.",
+   "kind": "invert",
+   "lines": [
+    "100 KG",
+    "*+3 KG GRATIS*"
+   ],
+   "size": 150,
+   "step": 1.2
+  },
+  {
+   "say": "Y ahora, la dosis. Que aquí la lía todo el mundo.",
+   "sub": "Y ahora, la dosis. Que aquí *la lía todo el mundo*.",
+   "kind": "toni",
+   "action": "nope",
+   "o": {},
+   "bg": "gym",
+   "title": "LA *DOSIS*",
+   "titleSize": 130
+  },
+  {
+   "say": "Entre tres y seis miligramos por kilo de peso.",
+   "sub": "Entre *3 y 6 miligramos* por kilo de peso.",
+   "kind": "stamp",
+   "text": "3 A 6 MG/KG",
+   "size": 105,
+   "trans": "punch"
+  },
+  {
+   "say": "Si pesas setenta kilos, unos dos a cuatro cafés.",
+   "sub": "Si pesas 70 kilos, unos *2 a 4 cafés*.",
+   "kind": "vs",
+   "a": {
+    "icon": "coffee",
+    "value": 210,
+    "unit": "MG",
+    "label": "MÍNIMO"
+   },
+   "b": {
+    "icon": "coffee",
+    "value": 420,
+    "unit": "MG",
+    "label": "MÁXIMO"
+   },
+   "bdelay": 1.0
+  },
+  {
+   "say": "Y tómalo una hora antes de entrenar.",
+   "sub": "Y tómalo *una hora antes* de entrenar.",
+   "kind": "num",
+   "icon": "stopwatch",
+   "label": "ANTES DE ENTRENAR",
+   "value": 60,
+   "unit": "MIN"
+  },
+  {
+   "say": "Más no es mejor: con dosis altas, más nervios y peor sueño.",
+   "sub": "*Más no es mejor*: con dosis altas, más nervios y peor sueño.",
+   "kind": "toni",
+   "action": "sleepy",
+   "o": {},
+   "bg": "bedroom2",
+   "title": "MÁS NO ES *MEJOR*",
+   "titleSize": 110
+  },
+  {
+   "say": "Así que café antes del gym, sí. Tres latas de bebida energética, no.",
+   "sub": "Así que *café antes del gym, sí*. Tres latas de bebida energética, *no*.",
+   "kind": "split",
+   "a": {
+    "label": "3 LATAS",
+    "toni": "shock",
+    "good": false
+   },
+   "b": {
+    "label": "1 CAFÉ",
+    "toni": "flexDouble",
+    "good": true
+   },
+   "bdelay": 1.2,
+   "verdict": 2.6
+  },
+  {
+   "say": "¿Tú entrenas con café o sin café? Te leo.",
+   "sub": "¿Tú entrenas con café o sin café? *Te leo*.",
+   "kind": "cta",
+   "l1": "TE LEO",
+   "l2": "¿CON CAFÉ O SIN CAFÉ?",
+   "size1": 150,
+   "size2": 62
+  }
+ ]
+}
