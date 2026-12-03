@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-03-futbolista",
+ "publish": "2026-12-03T20:30:00",
+ "familia": "curiosidad",
+ "formato": "curiosidad",
+ "prueba_hora": "20:30",
+ "ref": "Bangsbo, Mohr y Krustrup (2006): élite 9-14 km por partido; Drust y cols.: ~97,5 % de la distancia sin balón (citado en Hinojosa y Castellano, Retos 2017); esprints >24 km/h ~10-14 por partido (PMC6458567)",
+ "scenes": [
+  {
+   "say": "Un futbolista de élite corre unos once kilómetros por partido.",
+   "sub": "Un futbolista de élite corre unos *11 kilómetros* por partido.",
+   "kind": "toni",
+   "action": "run",
+   "o": {},
+   "bg": "park2",
+   "title": "*11 KM* POR PARTIDO",
+   "titleSize": 110,
+   "tshadow": true,
+   "trans": "punch"
+  },
+  {
+   "say": "Entre nueve y catorce, según el jugador.",
+   "sub": "Entre *9 y 14*, según el jugador.",
+   "kind": "num",
+   "icon": "stopwatch",
+   "label": "KM POR PARTIDO",
+   "value": 14,
+   "prefix": "9-",
+   "unit": "KM"
+  },
+  {
+   "say": "¿Y con el balón en los pies? Menos de trescientos metros.",
+   "sub": "¿Y con el balón en los pies? *Menos de 300 metros*.",
+   "kind": "stamp",
+   "text": "MENOS DE 300 M",
+   "size": 92,
+   "trans": "punch"
+  },
+  {
+   "say": "El noventa y siete por ciento lo corre sin balón.",
+   "sub": "El *97 %* lo corre *sin balón*.",
+   "kind": "bars",
+   "items": [
+    {
+     "label": "SIN BALÓN",
+     "value": 97.5,
+     "top": "97,5%",
+     "coral": true,
+     "at": 0.4
+    },
+    {
+     "label": "CON BALÓN",
+     "value": 2.5,
+     "top": "2,5%",
+     "at": 1.2
+    }
+   ],
+   "caption": "EL PARTIDO, EN METROS"
+  },
+  {
+   "say": "Y mete unos diez o quince esprints a tope.",
+   "sub": "Y mete unos *10 o 15 esprints* a tope.",
+   "kind": "toni",
+   "action": "shock",
+   "o": {},
+   "bg": "park2",
+   "title": "*10-15* ESPRINTS",
+   "titleSize": 96,
+   "tshadow": true,
+   "ty": 865
+  },
+  {
+   "say": "Truco: haz tu cardio igual. Esprinta, frena y repite.",
+   "sub": "Truco: haz tu cardio igual. *Esprinta, frena y repite*.",
+   "kind": "toni",
+   "action": "thumbsUp",
+   "o": {},
+   "bg": "gym",
+   "title": "*INTERVALOS*",
+   "titleSize": 140
+  },
+  {
+   "say": "¿Cuántos kilómetros crees que corres en una pachanga? Te leo.",
+   "sub": "¿Cuántos kilómetros crees que corres en una pachanga? *Te leo*.",
+   "kind": "cta",
+   "l1": "TE LEO",
+   "l2": "¿CUÁNTO CORRES EN UNA PACHANGA?",
+   "size1": 150,
+   "size2": 54
+  }
+ ]
+}
