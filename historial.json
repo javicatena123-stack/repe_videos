@@ -2027,5 +2027,47 @@
   "pregunta": "La búlgara: ¿la amas o la odias? 👇",
   "pregunta_tipo": "eleccion",
   "ref": "Speirs, Bennett, Finn y Turner (2016) J Strength Cond Res 30(2):386-392"
+ },
+ {
+  "fecha": "2026-12-06",
+  "hora": "20:30",
+  "tipo": "video (ida de olla)",
+  "familia": "olla",
+  "formato": "ida de olla",
+  "variante": "epica",
+  "gancho_tipo": "absurdo",
+  "prueba_hora": "20:30",
+  "tema": "Por qué no deberías hacer peso muerto en el Sáhara en agosto: arena >77 °C, >40 °C a la sombra (si la hay), dunas >180 m; giro: el magnesio es arena",
+  "titulo": "Por qué NO deberías hacer peso muerto en el Sáhara",
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-06-sahara.mp4",
+  "metricool": {
+   "instagram": 453757603,
+   "tiktok": 453757629,
+   "youtube": 453757647,
+   "threads": 453757662,
+   "facebook": 453757678
+  },
+  "modelo_voz": "gemini-3.8-flash-tts/Achird",
+  "acento": "ES (2 pasadas)",
+  "timbre": 0.961,
+  "verify": "todo bien (1 REVISAR por cifras)",
+  "duracion_s": 23.6,
+  "nota": "pausas comprimidas (25,3 → 22,4 s de voz), 0,6 s antes del giro",
+  "visuales": [
+   "ollaSahara (bg sahara)",
+   "ollaSahara sand",
+   "ollaSahara shade",
+   "ollaSahara dune",
+   "stamp (bg speedlines)",
+   "ollaCta"
+  ],
+  "estrenos": [
+   "sahara",
+   "ollaSahara"
+  ],
+  "set_nuevo": "sahara + ollaSahara",
+  "pregunta": "¿Dónde harías tú el peso muerto más duro? 🏜️👇",
+  "pregunta_tipo": "absurda",
+  "ref": "Britannica: arena del Sáhara ≥77 °C; máxima media del mes más caluroso >38-40 °C; dunas >180 m"
  }
 ]
