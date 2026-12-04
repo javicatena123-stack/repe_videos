@@ -1,0 +1,71 @@
+{
+ "id": "2026-12-06-sahara",
+ "publish": "2026-12-06T20:30:00",
+ "familia": "olla",
+ "formato": "ida de olla",
+ "variante": "epica",
+ "gancho_tipo": "absurdo",
+ "prueba_hora": "20:30",
+ "direction_extra": "Tono de documental serio, solemne y muy seguro, como un experto explicando algo importantísimo. Medio segundo de silencio antes de «Pero lo peor».\n",
+ "ref": "Britannica: arena del Sáhara a 77 °C o más; máxima media del mes más caluroso >38-40 °C (Wikipedia/Britannica); dunas de más de 180 m",
+ "scenes": [
+  {
+   "say": "Por qué no deberías hacer peso muerto en el Sáhara en agosto.",
+   "sub": "Por qué no deberías hacer *peso muerto en el Sáhara* en agosto.",
+   "kind": "ollaSahara",
+   "bg": "sahara",
+   "title": "PESO MUERTO *EN EL SÁHARA*",
+   "titleSize": 82,
+   "tshadow": true
+  },
+  {
+   "say": "Primero: la arena puede pasar de setenta y siete grados. Descalzo, ni media repe.",
+   "sub": "Primero: la arena puede pasar de *77 grados*. Descalzo, *ni media repe*.",
+   "kind": "ollaSahara",
+   "bg": "sahara",
+   "sand": {
+    "at": 0.5
+   },
+   "scale": 0.8
+  },
+  {
+   "say": "Segundo: las máximas pasan de cuarenta grados a la sombra. Si encuentras sombra.",
+   "sub": "Segundo: las máximas pasan de *40 grados a la sombra*. *Si encuentras sombra*.",
+   "kind": "ollaSahara",
+   "bg": "sahara",
+   "shade": {
+    "at": 3.0
+   },
+   "action": "cry",
+   "scale": 0.8
+  },
+  {
+   "say": "Tercero: hay dunas de más de ciento ochenta metros. Y tú querías subir el peso.",
+   "sub": "Tercero: hay dunas de *más de 180 metros*. Y tú querías *subir el peso*.",
+   "kind": "ollaSahara",
+   "bg": "sahara",
+   "dune": {
+    "at": 0.4
+   },
+   "action": "sleepy",
+   "scale": 0.8
+  },
+  {
+   "say": "Pero lo peor: llenas el bote de magnesio… y es arena.",
+   "sub": "Pero lo peor: llenas el bote de magnesio… *y es arena*.",
+   "kind": "stamp",
+   "text": "ES ARENA",
+   "size": 150,
+   "bg": "speedlines",
+   "trans": "punch"
+  },
+  {
+   "say": "¿Dónde harías tú el peso muerto más duro? Te leo.",
+   "sub": "¿Dónde harías tú el peso muerto más duro? *Te leo*.",
+   "kind": "ollaCta",
+   "l1": "TE LEO",
+   "l2": "¿DÓNDE LO HARÍAS TÚ?",
+   "size2": 64
+  }
+ ]
+}
