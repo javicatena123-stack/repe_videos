@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-08-ventana",
+ "publish": "2026-12-08T14:00:00",
+ "familia": "divulgacion",
+ "formato": "mito vs realidad",
+ "documental": true,
+ "categoria": "nutrición",
+ "gancho_tipo": "pregunta",
+ "ref": "Schoenfeld, Aragon y Krieger (JISSN 2013): 23 estudios, 525 personas; sin diferencias al ajustar por proteína total; Aragon y Schoenfeld (JISSN 2013): la ventana no es tan estrecha. Pilar #27 🟢",
+ "direction_extra": "Tono de divulgador cercano y seguro, como desmontando un mito a un amigo del gimnasio, ritmo ágil.\n",
+ "scenes": [
+  {
+   "say": "Si no te tomas el batido en treinta minutos, ¿pierdes músculo? Spoiler: no.",
+   "sub": "Si no te tomas el batido en *30 minutos*, ¿pierdes músculo? Spoiler: *no*.",
+   "kind": "toni",
+   "action": "shock",
+   "o": {},
+   "bg": "gym2",
+   "title": "¿*30 MIN* O LO PIERDES?",
+   "titleSize": 92,
+   "tshadow": true,
+   "ty": 880,
+   "scale": 0.78,
+   "trans": "punch"
+  },
+  {
+   "say": "Te cuento lo que dice el análisis más citado sobre la ventana anabólica.",
+   "sub": "Te cuento lo que dice el análisis más citado sobre la *ventana anabólica*.",
+   "kind": "toni",
+   "action": "talk",
+   "o": {},
+   "bg": "kitchen2",
+   "title": "LA *VENTANA ANABÓLICA*",
+   "titleSize": 96
+  },
+  {
+   "say": "Schoenfeld, Aragon y Krieger juntaron veintitrés estudios y más de quinientas personas.",
+   "sub": "Schoenfeld, Aragon y Krieger juntaron *23 estudios* y *más de 500 personas*.",
+   "kind": "paper",
+   "title": "METAANÁLISIS",
+   "source": "Schoenfeld, Aragon y Krieger · JISSN, 2013",
+   "stamp": "2013",
+   "rows": [
+    {
+     "v": "23",
+     "l": "ESTUDIOS",
+     "at": 1.6
+    },
+    {
+     "v": "525",
+     "l": "PERSONAS",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "say": "Al principio, tomar proteína cerca del entreno parecía ayudar un poco.",
+   "sub": "Al principio, tomar proteína *cerca del entreno* parecía ayudar un poco.",
+   "kind": "bars",
+   "items": [
+    {
+     "label": "CERCA",
+     "value": 60,
+     "top": "+",
+     "coral": true,
+     "at": 0.3
+    },
+    {
+     "label": "LEJOS",
+     "value": 45,
+     "top": "−",
+     "at": 0.6
+    }
+   ],
+   "caption": "SIN AJUSTAR"
+  },
+  {
+   "say": "Pero al igualar la proteína total del día, la diferencia desaparecía.",
+   "sub": "Pero al igualar la *proteína total del día*, la diferencia *desaparecía*.",
+   "kind": "bars",
+   "items": [
+    {
+     "label": "CERCA",
+     "value": 55,
+     "top": "=",
+     "coral": true,
+     "at": 0.3
+    },
+    {
+     "label": "LEJOS",
+     "value": 55,
+     "top": "=",
+     "at": 0.6
+    }
+   ],
+   "caption": "MISMA PROTEÍNA"
+  },
+  {
+   "say": "Lo que más pesaba era cuánta proteína comías en total.",
+   "sub": "Lo que más pesaba era *cuánta proteína comías en total*.",
+   "kind": "neq",
+   "left": "HORA",
+   "right": "MÚSCULO",
+   "size": 140
+  },
+  {
+   "say": "Y la ventana no es de minutos: dura horas.",
+   "sub": "Y la ventana no es de minutos: *dura horas*.",
+   "kind": "clock",
+   "hours": 5,
+   "full": 24,
+   "text": "HORAS",
+   "label": "LA VENTANA REAL"
+  },
+  {
+   "say": "Qué hacer tú: llega a tu proteína del día y repártela en tres o cuatro comidas. El batido, cuando te venga bien.",
+   "sub": "Qué hacer tú: llega a tu proteína del día y *repártela en 3 o 4 comidas*. El batido, *cuando te venga bien*.",
+   "kind": "toni",
+   "action": "thumbsUp",
+   "o": {},
+   "bg": "kitchen2",
+   "title": "*TOTAL* > HORA",
+   "titleSize": 120
+  },
+  {
+   "say": "¿Tú te tomas el batido nada más acabar? Te leo.",
+   "sub": "¿Tú te tomas el batido nada más acabar? *Te leo*.",
+   "kind": "cta",
+   "l1": "TE LEO",
+   "l2": "¿BATIDO NADA MÁS ACABAR?",
+   "size1": 150,
+   "size2": 58
+  }
+ ]
+}

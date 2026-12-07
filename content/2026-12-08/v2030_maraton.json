@@ -1,0 +1,74 @@
+{
+ "id": "2026-12-08-maraton",
+ "publish": "2026-12-08T20:30:00",
+ "familia": "curiosidad",
+ "formato": "curiosidad",
+ "prueba_hora": "20:30",
+ "gancho_tipo": "cifra",
+ "ref": "World Athletics: 1:59:40.2, INEOS 1:59 Challenge, Viena, 12/10/2019; 41 liebres; no homologable. Cuentas: 42,195 km / 7.180 s = 21,15 km/h; 100 m en 17,0 s",
+ "direction_extra": "Tono de curiosidad sorprendida, ágil y cercano, como contando un dato increíble a un amigo del gimnasio.\n",
+ "scenes": [
+  {
+   "say": "Un maratón en una hora, cincuenta y nueve minutos y cuarenta segundos. Viena, 2019.",
+   "sub": "Un maratón en *1 hora, 59 minutos y 40 segundos*. Viena, 2019.",
+   "kind": "toni",
+   "action": "run",
+   "o": {},
+   "bg": "park",
+   "title": "MARATÓN EN *1:59:40*",
+   "titleSize": 100,
+   "tshadow": true,
+   "trans": "punch"
+  },
+  {
+   "say": "Más de veintiún kilómetros por hora. Durante cuarenta y dos kilómetros.",
+   "sub": "*Más de 21 km/h*. Durante *42 kilómetros*.",
+   "kind": "num",
+   "icon": "stopwatch",
+   "label": "VELOCIDAD MEDIA",
+   "value": 21.1,
+   "unit": "KM/H"
+  },
+  {
+   "say": "Cada cien metros, en diecisiete segundos. Cuatrocientas veinte veces seguidas.",
+   "sub": "Cada 100 metros, en *17 segundos*. *420 veces seguidas*.",
+   "kind": "stamp",
+   "text": "17 S / 100 M",
+   "size": 104,
+   "bg": "speedlines",
+   "trans": "punch"
+  },
+  {
+   "say": "Eso sí, con cuarenta y una liebres turnándose para cortarle el viento. Por eso no cuenta como récord oficial.",
+   "sub": "Eso sí, con *41 liebres* turnándose para cortarle el viento. Por eso *no cuenta como récord oficial*.",
+   "kind": "toni",
+   "action": "shrug",
+   "o": {},
+   "bg": "park",
+   "title": "*41* LIEBRES",
+   "titleSize": 120,
+   "tshadow": true
+  },
+  {
+   "say": "Truco: súbete a la cinta y prueba cien metros a ese ritmo. Spoiler: duele.",
+   "sub": "Truco: súbete a la cinta y prueba *100 metros a ese ritmo*. Spoiler: *duele*.",
+   "kind": "toni",
+   "action": "cry",
+   "o": {},
+   "bg": "gym",
+   "title": "*21 KM/H* EN LA CINTA",
+   "titleSize": 96,
+   "ty": 880,
+   "scale": 0.85
+  },
+  {
+   "say": "¿Cuánto aguantarías tú a ese ritmo? Te leo.",
+   "sub": "¿Cuánto aguantarías tú a ese ritmo? *Te leo*.",
+   "kind": "cta",
+   "l1": "TE LEO",
+   "l2": "¿CUÁNTO AGUANTARÍAS?",
+   "size1": 150,
+   "size2": 62
+  }
+ ]
+}

@@ -2128,5 +2128,68 @@
    "threads": 457896108,
    "facebook": 457896142
   }
+ },
+ {
+  "id": "2026-12-08-ventana",
+  "publish": "2026-12-08T14:00:00",
+  "familia": "divulgacion",
+  "formato": "mito vs realidad",
+  "documental": true,
+  "categoria": "nutrición",
+  "gancho_tipo": "pregunta",
+  "tema": "La ventana anabólica de 30 min es un mito: Schoenfeld, Aragon y Krieger 2013 (23 estudios, 525 personas); manda la proteína total del día",
+  "ref": "JISSN 2013;10:53; pilar #27",
+  "voz": "gemini-3.8-flash-tts/Achird",
+  "acento": "ES",
+  "duracion_s": 37.2,
+  "visuales": [
+   "toni shock gym2",
+   "toni talk kitchen2",
+   "paper",
+   "bars",
+   "bars",
+   "neq",
+   "clock",
+   "toni thumbsUp kitchen2",
+   "cta"
+  ],
+  "estrenos": [],
+  "pilar": 27,
+  "metricool": {
+   "instagram": 457914285,
+   "tiktok": 457914390,
+   "youtube": 457914486,
+   "threads": 457914573,
+   "facebook": 457914662
+  }
+ },
+ {
+  "id": "2026-12-08-maraton",
+  "publish": "2026-12-08T20:30:00",
+  "familia": "curiosidad",
+  "formato": "curiosidad",
+  "prueba_hora": "20:30",
+  "gancho_tipo": "cifra",
+  "tema": "Maratón en 1:59:40 (Viena 2019): >21 km/h, 100 m cada 17 s ×420, 41 liebres, no oficial; truco: 100 m en la cinta",
+  "ref": "World Athletics 12/10/2019",
+  "voz": "gemini-3.8-flash-tts/Achird",
+  "acento": "ES",
+  "duracion_s": 26.0,
+  "visuales": [
+   "toni run park",
+   "num",
+   "stamp speedlines",
+   "toni shrug park",
+   "toni cry gym",
+   "cta"
+  ],
+  "estrenos": [],
+  "metricool": {
+   "instagram": 457915475,
+   "tiktok": 457916283,
+   "youtube": 457915932,
+   "threads": 457915986,
+   "facebook": 457916027
+  }
  }
 ]
