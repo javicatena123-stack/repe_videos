@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-07-ciclista",
+ "publish": "2026-12-07T20:30:00",
+ "familia": "curiosidad",
+ "formato": "curiosidad",
+ "prueba_hora": "20:30",
+ "ref": "Saris y cols. (1989, agua doblemente marcada): ≈6.000 kcal/día en el Tour; Will Girling (nutricionista EF, 2025): hasta 8.000 kcal en etapas de montaña; 90-120 g de hidratos/hora",
+ "direction_extra": "Tono de curiosidad sorprendida, ágil y cercano, como contando un dato increíble a un amigo del gimnasio.\n",
+ "scenes": [
+  {
+   "say": "Un ciclista del Tour de Francia quema unas seis mil calorías al día.",
+   "sub": "Un ciclista del Tour de Francia quema unas *6.000 calorías al día*.",
+   "kind": "toni",
+   "action": "shock",
+   "o": {},
+   "bg": "park2",
+   "title": "*6.000 KCAL* AL DÍA",
+   "titleSize": 96,
+   "tshadow": true,
+   "ty": 860,
+   "trans": "punch",
+   "scale": 0.74
+  },
+  {
+   "say": "Más del doble que una persona normal.",
+   "sub": "*Más del doble* que una persona normal.",
+   "kind": "bars",
+   "items": [
+    {
+     "label": "CICLISTA",
+     "value": 6000,
+     "top": "≈6.000",
+     "coral": true,
+     "at": 0.3
+    },
+    {
+     "label": "TÚ",
+     "value": 2500,
+     "top": "≈2.500",
+     "at": 0.8
+    }
+   ],
+   "caption": "KCAL GASTADAS AL DÍA"
+  },
+  {
+   "say": "Y en las etapas de montaña comen hasta ocho mil.",
+   "sub": "Y en las etapas de montaña comen *hasta 8.000*.",
+   "kind": "num",
+   "icon": "scoop",
+   "label": "KCAL EN UN DÍA DE MONTAÑA",
+   "value": 8000,
+   "unit": "KCAL"
+  },
+  {
+   "say": "Hasta ciento veinte gramos de hidratos por hora. Pedaleando.",
+   "sub": "Hasta *120 gramos de hidratos por hora*. Pedaleando.",
+   "kind": "stamp",
+   "text": "120 G/HORA",
+   "size": 110,
+   "trans": "punch"
+  },
+  {
+   "say": "Truco: si tú entrenas una hora, no necesitas geles. Con tu comida normal, sobra.",
+   "sub": "Truco: si tú entrenas una hora, *no necesitas geles*. Con tu comida normal, sobra.",
+   "kind": "toni",
+   "action": "thumbsUp",
+   "o": {},
+   "bg": "gym",
+   "title": "*1 HORA* = SIN GEL",
+   "titleSize": 110
+  },
+  {
+   "say": "¿Cuántas calorías crees que quemas tú entrenando? Te leo.",
+   "sub": "¿Cuántas calorías crees que quemas tú entrenando? *Te leo*.",
+   "kind": "cta",
+   "l1": "TE LEO",
+   "l2": "¿CUÁNTO QUEMAS ENTRENANDO?",
+   "size1": 150,
+   "size2": 56
+  }
+ ]
+}

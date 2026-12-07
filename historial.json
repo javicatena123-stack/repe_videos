@@ -2069,5 +2069,64 @@
   "pregunta": "¿Dónde harías tú el peso muerto más duro? 🏜️👇",
   "pregunta_tipo": "absurda",
   "ref": "Britannica: arena del Sáhara ≥77 °C; máxima media del mes más caluroso >38-40 °C; dunas >180 m"
+ },
+ {
+  "id": "2026-12-07-antartida",
+  "publish": "2026-12-07T14:00:00",
+  "familia": "olla",
+  "formato": "ida de olla",
+  "variante": "epica",
+  "gancho_tipo": "absurdo",
+  "tema": "Por qué no deberías hacer curl en la Antártida: −89,2 °C en Vostok, noche polar, rachas >200 km/h; giro: agarre perfecto",
+  "ref": "OMM (Vostok, 21/07/1983); Australian Antarctic Division",
+  "voz": "gemini-3.8-flash-tts/Achird",
+  "acento": "ES",
+  "duracion_s": 25.2,
+  "visuales": [
+   "antartida",
+   "ollaHielo",
+   "stamp",
+   "ollaCta"
+  ],
+  "estrenos": [
+   "antartida",
+   "ollaHielo"
+  ],
+  "metricool": {
+   "instagram": 457381716,
+   "tiktok": 457381763,
+   "youtube": 457381822,
+   "threads": 457381871,
+   "facebook": 457381910
+  }
+ },
+ {
+  "id": "2026-12-07-ciclista",
+  "publish": "2026-12-07T20:30:00",
+  "familia": "curiosidad",
+  "formato": "curiosidad",
+  "prueba_hora": "20:30",
+  "gancho_tipo": "cifra",
+  "tema": "Un ciclista del Tour quema ≈6.000 kcal/día; montaña hasta 8.000; 120 g HC/h; truco: 1 h de gym sin geles",
+  "ref": "Saris y cols. 1989 (DLW); W. Girling (EF) 2025",
+  "voz": "gemini-3.8-flash-tts/Achird",
+  "acento": "ES",
+  "duracion_s": 21.1,
+  "visuales": [
+   "toni shock park2",
+   "bars",
+   "num",
+   "stamp",
+   "toni thumbsUp gym",
+   "cta"
+  ],
+  "estrenos": [],
+  "metricool": {
+   "instagram": 457896026,
+   "tiktok": 457896053,
+   "youtube": 457896083,
+   "threads": 457896108,
+   "facebook": 457896142
+  }
  }
 ]

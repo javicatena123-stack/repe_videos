@@ -1573,4 +1573,34 @@ KINDS.ollaSahara=(p)=>{const tx=p.tx??540,ty=p.ty??(p.title?900:880),S=p.scale||
     if(p.shade){const k=t>(p.shade.at??1.4);q("sh").textContent=k?"SOMBRA: NO HAY":"+40 °C";q("sh").setAttribute("fill",k?CORAL:"#fff");}
     if(p.dune){const k=easeOut((t-(p.dune.at??.4))/1.0);q("du").textContent=Math.round(180*k)+(k>.98?"+":"")+" M";}
   };};
+
+/* ---------- IDAS DE OLLA · antartida: noche polar con aurora, meseta de hielo y base genérica ---------- */
+BGS.antartida=()=>({far:`<defs><linearGradient id="ansky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050a1c"/><stop offset="1" stop-color="#1b2d52"/></linearGradient></defs>
+   ${bR(-60,-60,1200,BGHZ+60,"url(#ansky)")}${[...Array(55)].map((_,i)=>bC((i*131)%1080,(i*83)%(BGHZ-120),1+(i%3),"#fff",`opacity="${.3+(i%4)*.15}"`)).join("")}
+   <g data-a="aurora" opacity=".55"><path d="M-60 320 Q200 220 420 300 T860 260 T1160 300" stroke="#5dffb0" stroke-width="60" fill="none" opacity=".35"/><path d="M-60 400 Q260 300 520 380 T1160 340" stroke="#4fd8ff" stroke-width="40" fill="none" opacity=".3"/></g>
+   <path d="M-80 900 Q300 840 620 880 T1160 860 V1010 H-80 Z" fill="#c9d8ea"/>`,
+  mid:`<g transform="translate(860 860)"><rect x="-90" y="-60" width="180" height="70" rx="8" fill="#e05a4a" stroke="#1A1419" stroke-width="6"/><rect x="-60" y="-40" width="30" height="22" fill="#ffe08a"/><rect x="20" y="-40" width="30" height="22" fill="#ffe08a"/><rect x="-100" y="8" width="200" height="14" fill="#7d8796"/><path d="M60 -60 V-130 M60 -130 l30 10" stroke="#bfc5cf" stroke-width="6"/></g>`,
+  near:"",
+  floor:`<path d="M-60 ${BGHZ} H1140 V1980 H-60 Z" fill="#e8f0fa"/>${[...Array(7)].map((_,k)=>{const y=BGHZ+40+k*k*24;return `<path d="M-60 ${y} C300 ${y-10} 700 ${y+10} 1140 ${y-6}" stroke="#c6d4e6" stroke-width="5" fill="none"/>`}).join("")}`});
+
+KINDS.ollaHielo=(p)=>{const tx=p.tx??540,ty=p.ty??(p.title?900:880),S=p.scale||1.0;
+  const tn=KINDS.toni(Object.assign({},p,{action:p.action||"curl",o:p.o||{},scale:S,tx,ty,seq:undefined}));
+  const panel=(x,y,w,h,inner)=>`<g transform="translate(${x} ${y})"><rect x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx="24" fill="#2a2730" stroke="#fff" stroke-width="6"/>${inner}</g>`;
+  const py=p.py??240;
+  const front=el(`<svg width="1080" height="1300" viewBox="0 0 1080 1300" overflow="visible">
+    <g data-r="snow">${[...Array(46)].map((_,i)=>`<circle data-s="${i}" r="${3+(i%3)*2}" fill="#fff" opacity=".8"/>`).join("")}</g>
+    <g data-r="breath">${[0,1,2].map(i=>`<circle data-b="${i}" r="20" fill="#eef6ff"/>`).join("")}</g>
+    ${p.temp?panel(540,py,560,200,`<text x="0" y="-45" text-anchor="middle" font-family="Anton" font-size="40" fill="#bfc5cf">BASE VOSTOK · 21/07/1983</text><text data-r="tt" x="0" y="62" text-anchor="middle" font-family="Anton" font-size="110" fill="#fff">0 °C</text>`):""}
+    ${p.night?panel(540,py,560,200,`<text x="0" y="-45" text-anchor="middle" font-family="Anton" font-size="40" fill="#bfc5cf">HORAS DE SOL EN INVIERNO</text><text data-r="nt" x="0" y="62" text-anchor="middle" font-family="Anton" font-size="110" fill="#fff">24 H</text>`):""}
+    ${p.wind?panel(540,py,560,200,`<text x="0" y="-45" text-anchor="middle" font-family="Anton" font-size="40" fill="#bfc5cf">RACHAS EN LA COSTA</text><text data-r="wt" x="0" y="62" text-anchor="middle" font-family="Anton" font-size="110" fill="#fff">0 KM/H</text>`):""}
+  </svg>`,"left:0;top:0;width:1080px;height:1300px;pointer-events:none");
+  const q=s=>front.querySelector(`[data-r=${s}]`);const sn=[...front.querySelectorAll('[data-s]')],br=[...front.querySelectorAll('[data-b]')];
+  const windy=!!p.wind||p.storm;
+  return (t,D)=>{tn(t,D);
+    sn.forEach((c,i)=>{const sp=windy?(.9+(i%5)*.2):(.15+(i%4)*.05);const ph=((t*sp+i*.137)%1);const x=windy?1160-ph*1300:((i*97)%1080+20*Math.sin(t+i));const y=windy?(i*41)%1300:ph*1300;c.setAttribute("transform",`translate(${x.toFixed(1)} ${y.toFixed(1)})`);});
+    br.forEach((b,i)=>{const ph=((t*.7+i/3)%1);b.setAttribute("transform",`translate(${(tx+40+ph*90).toFixed(1)} ${(ty-470-ph*60).toFixed(1)}) scale(${(.6+ph).toFixed(2)})`);b.setAttribute("opacity",(.7*(1-ph)).toFixed(2));});
+    if(p.temp){const k=easeOut((t-(p.temp.at??.4))/1.2);q("tt").textContent=(k<.02?"0":"−"+(89.2*k).toFixed(1).replace(".",","))+" °C";q("tt").setAttribute("fill",k>.98?"#8fd3ff":"#fff");}
+    if(p.night){const k=easeOut((t-(p.night.at??.4))/1.0);q("nt").textContent=Math.round(24*(1-k))+" H";q("nt").setAttribute("fill",k>.98?CORAL:"#fff");}
+    if(p.wind){const k=easeOut((t-(p.wind.at??.4))/1.0);q("wt").textContent=Math.round(200*k)+(k>.98?"+":"")+" KM/H";}
+  };};
 </script></body></html>

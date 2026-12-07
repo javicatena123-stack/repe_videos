@@ -1,0 +1,71 @@
+{
+ "id": "2026-12-07-antartida",
+ "publish": "2026-12-07T14:00:00",
+ "familia": "olla",
+ "formato": "ida de olla",
+ "variante": "epica",
+ "gancho_tipo": "absurdo",
+ "direction_extra": "Tono de documental serio, solemne y muy seguro, como un experto explicando algo importantísimo. Medio segundo de silencio antes de «Pero lo peor».\n",
+ "ref": "OMM: −89,2 °C en Vostok el 21 jul 1983 (3.420 m); noche polar con 0 h de sol; Australian Antarctic Division: rachas de más de 200 km/h",
+ "scenes": [
+  {
+   "say": "Por qué no deberías hacer curl de bíceps en la Antártida.",
+   "sub": "Por qué no deberías hacer *curl de bíceps en la Antártida*.",
+   "kind": "ollaHielo",
+   "bg": "antartida",
+   "title": "CURL *EN LA ANTÁRTIDA*",
+   "titleSize": 96,
+   "tshadow": true,
+   "storm": true
+  },
+  {
+   "say": "Primero: en la base Vostok llegaron a menos ochenta y nueve con dos grados. Récord del planeta.",
+   "sub": "Primero: en la base Vostok llegaron a *−89,2 grados*. *Récord del planeta*.",
+   "kind": "ollaHielo",
+   "bg": "antartida",
+   "temp": {
+    "at": 0.6
+   },
+   "scale": 0.8
+  },
+  {
+   "say": "Segundo: en invierno, el sol no sale en meses. Día de brazo, a oscuras.",
+   "sub": "Segundo: en invierno, *el sol no sale en meses*. Día de brazo, *a oscuras*.",
+   "kind": "ollaHielo",
+   "bg": "antartida",
+   "night": {
+    "at": 0.5
+   },
+   "action": "sleepy",
+   "scale": 0.8
+  },
+  {
+   "say": "Tercero: en la costa hay rachas de más de doscientos kilómetros por hora.",
+   "sub": "Tercero: en la costa hay rachas de *más de 200 km/h*.",
+   "kind": "ollaHielo",
+   "bg": "antartida",
+   "wind": {
+    "at": 0.5
+   },
+   "action": "cry",
+   "scale": 0.8
+  },
+  {
+   "say": "Pero lo peor: la mancuerna se te queda pegada a la mano. Por fin, agarre perfecto.",
+   "sub": "Pero lo peor: la mancuerna se te queda *pegada a la mano*. Por fin, *agarre perfecto*.",
+   "kind": "stamp",
+   "text": "AGARRE PERFECTO",
+   "size": 110,
+   "bg": "speedlines",
+   "trans": "punch"
+  },
+  {
+   "say": "¿Dónde harías tú el curl más épico? Te leo.",
+   "sub": "¿Dónde harías tú el curl más épico? *Te leo*.",
+   "kind": "ollaCta",
+   "l1": "TE LEO",
+   "l2": "¿DÓNDE HARÍAS TU CURL?",
+   "size2": 62
+  }
+ ]
+}
