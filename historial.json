@@ -2191,5 +2191,72 @@
    "threads": 457915986,
    "facebook": 457916027
   }
+ },
+ {
+  "id": "2026-12-09-hipopotamo",
+  "publish": "2026-12-09T14:00:00",
+  "familia": "olla",
+  "formato": "ida de olla",
+  "variante": "epica",
+  "eje": "con_que",
+  "gancho_tipo": "absurdo",
+  "tema": "Por qué no deberías hacer tríceps dentro de la boca de un hipopótamo: 150°, colmillos de 50 cm, sudor rojo = protector solar; giro: codos abiertos",
+  "ref": "Animal Diversity Web; Saikawa y cols., Nature 2004",
+  "voz": "gemini-3.8-flash-tts/Achird",
+  "acento": "ES",
+  "duracion_s": 24.3,
+  "visuales": [
+   "rio",
+   "ollaHippo",
+   "ohext",
+   "stamp speedlines",
+   "ollaCta"
+  ],
+  "estrenos": [
+   "rio",
+   "ollaHippo"
+  ],
+  "banco_46": "Épica 6 (hipopótamo) — Usada (9 dic 14:00)",
+  "metricool": {
+   "instagram": 458999064,
+   "tiktok": 458999133,
+   "youtube": 458999222,
+   "threads": 458999284,
+   "facebook": 458999360
+  }
+ },
+ {
+  "id": "2026-12-09-repes",
+  "publish": "2026-12-09T20:30:00",
+  "familia": "divulgacion",
+  "formato": "mito vs realidad",
+  "documental": true,
+  "categoria": "variables de entrenamiento",
+  "gancho_tipo": "pregunta",
+  "prueba_hora": "20:30",
+  "pilar": 20,
+  "tema": "¿8 o 30 repes? Schoenfeld 2017 (21 estudios): hipertrofia similar cerca del fallo; fuerza máxima, cargas altas",
+  "ref": "JSCR 2017;31(12):3508-23",
+  "voz": "gemini-3.8-flash-tts/Achird",
+  "acento": "ES",
+  "duracion_s": 31.0,
+  "visuales": [
+   "toni curl gym",
+   "paper",
+   "bars",
+   "stamp speedlines",
+   "bars",
+   "toni cry gym2",
+   "toni thumbsUp gym",
+   "cta"
+  ],
+  "estrenos": [],
+  "metricool": {
+   "instagram": 458998143,
+   "tiktok": 458998162,
+   "youtube": 458998186,
+   "threads": 458998206,
+   "facebook": 458998235
+  }
  }
 ]

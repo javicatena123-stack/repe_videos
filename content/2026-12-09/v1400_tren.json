@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-09-tren",
+ "publish": "2026-12-09T14:00:00",
+ "familia": "olla",
+ "formato": "ida de olla",
+ "variante": "epica",
+ "gancho_tipo": "absurdo",
+ "direction_extra": "Tono de documental serio, solemne y muy seguro, como un experto explicando algo importantísimo. Medio segundo de silencio antes de «Pero lo peor».\n",
+ "ref": "Adif/línea Madrid-Barcelona: 621 km, 300 km/h, 2 h 30 min directo. Cuenta: 10 repes ≈30 s × 83,3 m/s ≈ 2,5 km",
+ "scenes": [
+  {
+   "say": "Por qué no deberías hacer sentadillas dentro de un tren Madrid-Barcelona.",
+   "sub": "Por qué no deberías hacer *sentadillas dentro de un tren Madrid-Barcelona*.",
+   "kind": "ollaTren",
+   "bg": "vagon",
+   "title": "SENTADILLAS *EN EL TREN*",
+   "titleSize": 96,
+   "tshadow": true,
+   "scale": 0.85,
+   "trans": "punch"
+  },
+  {
+   "say": "Primero: va a trescientos kilómetros por hora.",
+   "sub": "Primero: va a *300 kilómetros por hora*.",
+   "kind": "ollaTren",
+   "bg": "vagon",
+   "speed": {
+    "at": 0.3
+   },
+   "scale": 0.78
+  },
+  {
+   "say": "En una serie de diez repes, recorres dos kilómetros y medio. Sin moverte del sitio.",
+   "sub": "En una serie de 10 repes, recorres *2,5 kilómetros*. Sin moverte del sitio.",
+   "kind": "ollaTren",
+   "bg": "vagon",
+   "dist": {
+    "at": 0.4
+   },
+   "scale": 0.78
+  },
+  {
+   "say": "Segundo: son seiscientos veintiún kilómetros. Dos horas y media de entreno, y no hay ni un rack.",
+   "sub": "Segundo: son *621 kilómetros*. Dos horas y media de entreno, y *no hay ni un rack*.",
+   "kind": "ollaTren",
+   "bg": "vagon",
+   "km": {
+    "at": 0.4
+   },
+   "action": "shrug",
+   "scale": 0.78
+  },
+  {
+   "say": "Tercero: el pasillo es estrecho, y por ahí viene el carrito de la cafetería.",
+   "sub": "Tercero: el pasillo es estrecho, y por ahí viene *el carrito de la cafetería*.",
+   "kind": "ollaTren",
+   "bg": "vagon",
+   "cart": {
+    "at": 0.6
+   },
+   "action": "cry",
+   "scale": 0.85
+  },
+  {
+   "say": "Pero lo peor: el revisor te pide el billete en la última repe.",
+   "sub": "Pero lo peor: *el revisor te pide el billete* en la última repe.",
+   "kind": "stamp",
+   "text": "BILLETE, POR FAVOR",
+   "size": 96,
+   "bg": "speedlines",
+   "trans": "punch"
+  },
+  {
+   "say": "¿Dónde harías tú las sentadillas más absurdas? Te leo.",
+   "sub": "¿Dónde harías tú las sentadillas más absurdas? *Te leo*.",
+   "kind": "ollaCta",
+   "l1": "TE LEO",
+   "l2": "¿DÓNDE HARÍAS SENTADILLAS?",
+   "size2": 58
+  }
+ ]
+}

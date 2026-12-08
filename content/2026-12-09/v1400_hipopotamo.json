@@ -1,0 +1,73 @@
+{
+ "id": "2026-12-09-hipopotamo",
+ "publish": "2026-12-09T14:00:00",
+ "familia": "olla",
+ "formato": "ida de olla",
+ "variante": "epica",
+ "eje": "con_que",
+ "gancho_tipo": "absurdo",
+ "direction_extra": "Tono de documental serio, solemne y muy seguro, como un experto explicando algo importantísimo. Medio segundo de silencio antes de «Pero lo peor».\n",
+ "ref": "Animal Diversity Web (Hippopotamus amphibius): apertura hasta 150°, caninos hasta 50 cm; Saikawa y cols., Nature 2004: secreción roja (ácido hiposudórico) con efecto protector solar y antibiótico",
+ "scenes": [
+  {
+   "say": "Por qué no deberías hacer tríceps dentro de la boca de un hipopótamo.",
+   "sub": "Por qué no deberías hacer *tríceps dentro de la boca de un hipopótamo*.",
+   "kind": "ollaHippo",
+   "bg": "rio",
+   "title": "TRÍCEPS + *HIPOPÓTAMO*",
+   "titleSize": 96,
+   "tshadow": true,
+   "trans": "punch",
+   "yawn": {
+    "at": 1.2
+   }
+  },
+  {
+   "say": "Primero: abre la boca hasta ciento cincuenta grados. Tu rango de movimiento, no tanto.",
+   "sub": "Primero: abre la boca *hasta 150 grados*. Tu rango de movimiento, *no tanto*.",
+   "kind": "ollaHippo",
+   "bg": "rio",
+   "gape": {
+    "at": 0.3
+   },
+   "open": 72
+  },
+  {
+   "say": "Segundo: sus colmillos pueden medir medio metro. Más largos que tu mancuerna.",
+   "sub": "Segundo: sus colmillos pueden medir *medio metro*. Más largos que tu mancuerna.",
+   "kind": "ollaHippo",
+   "bg": "rio",
+   "tusk": {
+    "at": 0.3
+   },
+   "action": "cry"
+  },
+  {
+   "say": "Tercero: suda un líquido rojo que le hace de protector solar. A ti no te sirve de nada.",
+   "sub": "Tercero: suda un *líquido rojo* que le hace de *protector solar*. A ti no te sirve de nada.",
+   "kind": "ollaHippo",
+   "bg": "rio",
+   "sweat": {
+    "at": 0.3,
+    "bottle": 1.8
+   }
+  },
+  {
+   "say": "Pero lo peor es otro: estás abriendo los codos.",
+   "sub": "Pero lo peor es otro: *estás abriendo los codos*.",
+   "kind": "stamp",
+   "text": "CODOS ABIERTOS",
+   "size": 110,
+   "bg": "speedlines",
+   "trans": "punch"
+  },
+  {
+   "say": "¿Con qué no harías tú tríceps? Te leo.",
+   "sub": "¿Con qué no harías tú tríceps? *Te leo*.",
+   "kind": "ollaCta",
+   "l1": "TE LEO",
+   "l2": "¿CON QUÉ NO HARÍAS TRÍCEPS?",
+   "size2": 56
+  }
+ ]
+}

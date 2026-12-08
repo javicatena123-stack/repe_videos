@@ -1,0 +1,129 @@
+{
+ "id": "2026-12-09-repes",
+ "publish": "2026-12-09T20:30:00",
+ "familia": "divulgacion",
+ "formato": "mito vs realidad",
+ "documental": true,
+ "categoria": "variables de entrenamiento",
+ "gancho_tipo": "pregunta",
+ "prueba_hora": "20:30",
+ "pilar": 20,
+ "ref": "Schoenfeld, Grgic, Ogborn y Krieger (JSCR 2017;31(12):3508-23): 21 estudios, ≤60 % 1RM vs >60 %; hipertrofia similar, fuerza máxima mejor con cargas altas. Pilar #20 🟢",
+ "direction_extra": "Tono de divulgador cercano y seguro, como desmontando un mito a un amigo del gimnasio, ritmo ágil.\n",
+ "scenes": [
+  {
+   "say": "¿Para ganar músculo, mejor ocho repes o treinta? La respuesta no es la que te esperas.",
+   "sub": "¿Para ganar músculo, mejor *8 repes o 30*? La respuesta no es la que te esperas.",
+   "kind": "toni",
+   "action": "curl",
+   "o": {},
+   "bg": "gym",
+   "title": "¿*8* O *30* REPES?",
+   "titleSize": 110,
+   "tshadow": true,
+   "trans": "punch"
+  },
+  {
+   "say": "Schoenfeld y su equipo juntaron veintiún estudios que comparaban cargas ligeras y pesadas.",
+   "sub": "Schoenfeld y su equipo juntaron *21 estudios* que comparaban *cargas ligeras y pesadas*.",
+   "kind": "paper",
+   "title": "METAANÁLISIS",
+   "source": "Schoenfeld, Grgic, Ogborn y Krieger · JSCR, 2017",
+   "stamp": "2017",
+   "rows": [
+    {
+     "v": "21",
+     "l": "ESTUDIOS",
+     "at": 1.6
+    },
+    {
+     "v": "60",
+     "l": "% DEL MÁXIMO O MENOS",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "say": "En músculo, el resultado fue prácticamente el mismo.",
+   "sub": "En músculo, el resultado fue *prácticamente el mismo*.",
+   "kind": "bars",
+   "items": [
+    {
+     "label": "LIGERO",
+     "value": 55,
+     "top": "=",
+     "at": 0.3
+    },
+    {
+     "label": "PESADO",
+     "value": 55,
+     "top": "=",
+     "coral": true,
+     "at": 0.6
+    }
+   ],
+   "caption": "MÚSCULO GANADO"
+  },
+  {
+   "say": "Con una condición: llevar las series al fallo, o muy cerca.",
+   "sub": "Con una condición: llevar las series *al fallo, o muy cerca*.",
+   "kind": "stamp",
+   "text": "CERCA DEL FALLO",
+   "size": 104,
+   "bg": "speedlines",
+   "trans": "punch"
+  },
+  {
+   "say": "Pero en fuerza máxima, gana el peso pesado.",
+   "sub": "Pero en *fuerza máxima*, gana el *peso pesado*.",
+   "kind": "bars",
+   "items": [
+    {
+     "label": "LIGERO",
+     "value": 35,
+     "top": "",
+     "at": 0.3
+    },
+    {
+     "label": "PESADO",
+     "value": 70,
+     "top": "+",
+     "coral": true,
+     "at": 0.6
+    }
+   ],
+   "caption": "FUERZA MÁXIMA"
+  },
+  {
+   "say": "Y treinta repes al fallo duelen. Mucho.",
+   "sub": "Y 30 repes al fallo *duelen. Mucho.*",
+   "kind": "toni",
+   "action": "cry",
+   "o": {},
+   "bg": "gym2",
+   "title": "REPE *27* DE 30",
+   "titleSize": 110,
+   "ty": 880,
+   "scale": 0.85
+  },
+  {
+   "say": "Qué hacer tú: casi cualquier rango vale si acabas cerca del fallo. Y si quieres más fuerza, mete series pesadas.",
+   "sub": "Qué hacer tú: *casi cualquier rango vale* si acabas cerca del fallo. Y si quieres más fuerza, *mete series pesadas*.",
+   "kind": "toni",
+   "action": "thumbsUp",
+   "o": {},
+   "bg": "gym",
+   "title": "*CERCA DEL FALLO* > Nº DE REPES",
+   "titleSize": 78
+  },
+  {
+   "say": "¿Tú cuántas repes sueles hacer? Te leo.",
+   "sub": "¿Tú cuántas repes sueles hacer? *Te leo*.",
+   "kind": "cta",
+   "l1": "TE LEO",
+   "l2": "¿CUÁNTAS REPES HACES?",
+   "size1": 150,
+   "size2": 60
+  }
+ ]
+}
