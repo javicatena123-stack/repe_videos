@@ -2258,5 +2258,173 @@
    "threads": 458998206,
    "facebook": 458998235
   }
+ },
+ {
+  "id": "2026-12-10-triceps",
+  "publish": "2026-12-11T20:30:00",
+  "familia": "divulgacion",
+  "tema": "Tríceps: polea vs por encima de la cabeza (Maeo 2023): tríceps +19,9 % vs +13,9 %; cabeza larga +28,5 % vs +19,6 %",
+  "ref": "Eur J Sport Sci 2023",
+  "voz": "gemini-3.8-flash-tts/Achird",
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-10-triceps.mp4",
+  "pregunta": "¿Tú cuál haces más: polea o por encima de la cabeza? 💪👇",
+  "pregunta_tipo": "eleccion",
+  "metricool": {
+   "instagram": 464052446,
+   "tiktok": 464052486,
+   "youtube": 464052576,
+   "threads": 464052695,
+   "facebook": 464052745
+  },
+  "nota": "registrado el 15 dic; no estaba en el historial"
+ },
+ {
+  "id": "2026-12-09-tren",
+  "publish": "2026-12-15T14:30:00",
+  "familia": "olla",
+  "formato": "ida de olla",
+  "variante": "epica",
+  "gancho_tipo": "absurdo",
+  "tema": "Por qué no deberías hacer sentadillas dentro de un tren Madrid-Barcelona: 300 km/h, 10 repes ≈2,5 km, 621 km; giro: el revisor te pide el billete",
+  "voz": "gemini-3.8-flash-tts/Achird",
+  "duracion_s": 27.0,
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-09-tren.mp4",
+  "visuales": [
+   "ollaTren (bg vagon)",
+   "stamp (bg speedlines)",
+   "ollaCta"
+  ],
+  "estrenos": [
+   "vagon",
+   "ollaTren"
+  ],
+  "pregunta": "¿Dónde harías tú las sentadillas más absurdas? 🚄👇",
+  "pregunta_tipo": "absurda",
+  "metricool": {
+   "instagram": 469423965,
+   "tiktok": 469423998,
+   "youtube": 469424025,
+   "threads": 469424051,
+   "facebook": 469424071
+  },
+  "nota": "estaba en reserva desde el 8 dic; salió a las 14:30 porque ya habían pasado las 14:00"
+ },
+ {
+  "id": "2026-12-15-pesomuerto",
+  "publish": "2026-12-15T20:30:00",
+  "familia": "curiosidad",
+  "formato": "curiosidad",
+  "gancho_tipo": "cifra",
+  "tema": "Récord de peso muerto: 511 kg, Raúl Flores, Birmingham, 5 sept 2026; +1 kg sobre Björnsson (510)",
+  "ref": "BOXROX; Sport Manual; Men's Fitness",
+  "voz": "gemini-3.8-flash-tts/Achird",
+  "acento": "ES (2 pasadas)",
+  "timbre": 0.963,
+  "verify": "todo bien",
+  "duracion_s": 22.7,
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-15-pesomuerto.mp4",
+  "visuales": [
+   "toni deadlift (bg gym)",
+   "num dumbbell",
+   "stamp (bg speedlines)",
+   "toni shrug (bg gym2)",
+   "toni deadlift (bg gym3)",
+   "bars",
+   "cta"
+  ],
+  "estrenos": [],
+  "pregunta": "¿Tú haces el peso muerto convencional o sumo? 🏋️👇",
+  "pregunta_tipo": "eleccion",
+  "metricool": {
+   "instagram": 469447340,
+   "tiktok": 469447376,
+   "youtube": 469447409,
+   "threads": 469447437,
+   "facebook": 469447459
+  }
+ },
+ {
+  "id": "2026-12-16-dominadas",
+  "publish": "2026-12-16T14:00:00",
+  "familia": "divulgacion",
+  "formato": "análisis de un ejercicio",
+  "documental": true,
+  "categoria": "técnica",
+  "pilar": 7,
+  "gancho_tipo": "contradiccion",
+  "tema": "Dominadas: el agarre no cambia el dorsal (Youdas 2010, 25 personas, EMG); supinas más bíceps y pecho, pronas más trapecio inferior; 3 claves de técnica",
+  "ref": "J Strength Cond Res 2010;24(12):3404-14",
+  "voz": "gemini-3.8-flash-tts/Achird",
+  "acento": "ES (2 pasadas, 2.ª toma; la 1.ª salió LATAM)",
+  "timbre": 0.947,
+  "verify": "todo bien",
+  "duracion_s": 39.7,
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-16-dominadas.mp4",
+  "visuales": [
+   "toni pullup (bg park2)",
+   "paper",
+   "xray lats",
+   "toni flexDouble (bg gym3)",
+   "head back",
+   "neq",
+   "toni pullup (bg gym)",
+   "toni pullup (bg gym2)",
+   "head stopwatch",
+   "toni thumbsUp (bg speedlines)",
+   "cta"
+  ],
+  "estrenos": [
+   "toni pullup"
+  ],
+  "pregunta": "¿Cuántas dominadas te salen del tirón? 💪👇",
+  "pregunta_tipo": "habito",
+  "metricool": {
+   "instagram": 469454882,
+   "tiktok": 469454897,
+   "youtube": 469454925,
+   "threads": 469454953,
+   "facebook": 469454971
+  }
+ },
+ {
+  "id": "2026-12-16-superseries",
+  "publish": "2026-12-16T20:30:00",
+  "familia": "divulgacion",
+  "formato": "mito vs realidad",
+  "documental": true,
+  "categoria": "variables de entrenamiento",
+  "pilar": 47,
+  "gancho_tipo": "numero",
+  "tema": "Superseries: sesión 37 % más corta (Zhang 2025, 19 estudios, 313 personas); músculos contrarios sí, mismo músculo no; hipertrofia parecida con solo 2 estudios",
+  "ref": "Sports Medicine 2025, doi 10.1007/s40279-025-02176-8",
+  "voz": "gemini-3.8-flash-tts/Achird",
+  "acento": "ES (2 pasadas)",
+  "timbre": 0.957,
+  "verify": "todo bien",
+  "duracion_s": 37.0,
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-16-superseries.mp4",
+  "visuales": [
+   "toni run (bg gym2)",
+   "toni curl+pushdown (bg gym)",
+   "num stopwatch",
+   "bars",
+   "stamp (bg speedlines)",
+   "toni nope (bg gym3)",
+   "chips",
+   "head flame",
+   "toni think (bg lab)",
+   "toni cry",
+   "cta"
+  ],
+  "estrenos": [],
+  "pregunta": "Confesad: ¿cuánto rato de vuestro entreno es móvil y charla? 😅👇",
+  "pregunta_tipo": "confesion",
+  "metricool": {
+   "instagram": 469454997,
+   "tiktok": 469455028,
+   "youtube": 469455057,
+   "threads": 469455087,
+   "facebook": 469455113
+  }
  }
 ]
