@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-15-pesomuerto",
+ "publish": "2026-12-15T20:30:00",
+ "familia": "curiosidad",
+ "formato": "curiosidad",
+ "gancho_tipo": "cifra",
+ "ref": "Récord de peso muerto: Raúl Flores 511 kg, World Deadlift Championships, Birmingham, sept. 2026 (BOXROX, Fitness Volt); anterior 510 kg de H. Björnsson (Guinness, 2025)",
+ "direction_extra": "Tono de curiosidad sorprendida, ágil y cercano, como contando un dato increíble a un amigo del gimnasio.\n",
+ "scenes": [
+  {
+   "say": "El peso muerto más pesado de la historia: quinientos once kilos.",
+   "sub": "El peso muerto más pesado de la historia: *511 kilos*.",
+   "kind": "toni",
+   "action": "deadlift",
+   "o": {},
+   "bg": "gym",
+   "title": "PESO MUERTO: *511 KG*",
+   "titleSize": 100,
+   "tshadow": true,
+   "trans": "punch"
+  },
+  {
+   "say": "Lo levantó el mexicano Raúl Flores en septiembre, en Birmingham.",
+   "sub": "Lo levantó el mexicano *Raúl Flores* en septiembre, en Birmingham.",
+   "kind": "num",
+   "icon": "dumbbell",
+   "label": "RÉCORD DEL MUNDO",
+   "value": 511,
+   "unit": "KG"
+  },
+  {
+   "say": "Un kilo más que el récord anterior. Uno.",
+   "sub": "*Un kilo más* que el récord anterior. *Uno.*",
+   "kind": "stamp",
+   "text": "+1 KG",
+   "size": 150,
+   "bg": "speedlines",
+   "trans": "punch"
+  },
+  {
+   "say": "Con traje, cinturón y correas, que en strongman están permitidos.",
+   "sub": "Con *traje, cinturón y correas,* que en strongman están permitidos.",
+   "kind": "toni",
+   "action": "shrug",
+   "o": {},
+   "bg": "gym2",
+   "title": "TRAJE + CINTURÓN + *CORREAS*",
+   "titleSize": 86
+  },
+  {
+   "say": "Truco: la técnica es la tuya. Barra pegada a las piernas y espalda recta.",
+   "sub": "Truco: la técnica es la tuya. *Barra pegada a las piernas y espalda recta*.",
+   "kind": "toni",
+   "action": "deadlift",
+   "o": {},
+   "bg": "gym3",
+   "title": "*MISMA* TÉCNICA",
+   "titleSize": 110
+  },
+  {
+   "say": "Lo único distinto son los cuatrocientos kilos de más.",
+   "sub": "Lo único distinto son *los 400 kilos de más*.",
+   "kind": "bars",
+   "items": [
+    {
+     "label": "TÚ",
+     "value": 111,
+     "top": "111",
+     "at": 0.15
+    },
+    {
+     "label": "RÉCORD",
+     "value": 511,
+     "top": "511",
+     "coral": true,
+     "at": 0.75
+    }
+   ],
+   "caption": "KILOS EN LA BARRA",
+   "trans": "up"
+  },
+  {
+   "say": "¿Cuál es tu récord en peso muerto?",
+   "sub": "¿Cuál es *tu récord* en peso muerto?",
+   "kind": "cta",
+   "l1": "TE LEO",
+   "l2": "¿TU RÉCORD EN PESO MUERTO?",
+   "size1": 150,
+   "size2": 56
+  }
+ ]
+}
