@@ -1,0 +1,165 @@
+{
+ "id": "2026-12-16-superseries",
+ "publish": "2026-12-16T20:30:00",
+ "familia": "divulgacion",
+ "formato": "mito vs realidad",
+ "documental": true,
+ "categoria": "variables de entrenamiento",
+ "gancho_tipo": "numero",
+ "pilar": 47,
+ "ref": "Zhang, Weakley, Li, Li y García-Ramos (Sports Medicine, 2025, doi 10.1007/s40279-025-02176-8): 19 estudios, 313 personas; sesión ≈37 % más corta; agonista-antagonista más repes; mismo músculo menos volumen; esfuerzo percibido mayor; hipertrofia parecida, pero solo 2 estudios.",
+ "direction_extra": "Tono de divulgador cercano y seguro, como contándole un truco a un amigo que nunca tiene tiempo, ritmo ágil.\n",
+ "scenes": [
+  {
+   "say": "Puedes salir del gym un tercio antes haciendo el mismo entreno.",
+   "sub": "Puedes salir del gym *un tercio antes* haciendo *el mismo entreno*.",
+   "kind": "toni",
+   "action": "run",
+   "o": {},
+   "bg": "gym2",
+   "title": "SAL *UN TERCIO ANTES*",
+   "titleSize": 96,
+   "tshadow": true,
+   "trans": "punch"
+  },
+  {
+   "say": "El truco son las superseries: dos ejercicios seguidos, y descansas después.",
+   "sub": "El truco son las *superseries*: dos ejercicios seguidos, y *descansas después*.",
+   "kind": "toni",
+   "seq": [
+    {
+     "a": "curl",
+     "d": 1.9,
+     "o": {}
+    },
+    {
+     "a": "pushdown",
+     "d": 9,
+     "o": {}
+    }
+   ],
+   "bg": "gym",
+   "title": "2 SEGUIDOS Y *DESCANSAS*",
+   "titleSize": 88
+  },
+  {
+   "say": "Diecinueve estudios las compararon con las series de toda la vida.",
+   "sub": "*19 estudios* las compararon con las series de toda la vida.",
+   "kind": "num",
+   "icon": "stopwatch",
+   "label": "ESTUDIOS, 313 PERSONAS",
+   "value": 19,
+   "unit": ""
+  },
+  {
+   "say": "Resultado: una hora de entreno se queda en treinta y ocho minutos.",
+   "sub": "Resultado: una hora de entreno se queda en *38 minutos*.",
+   "kind": "bars",
+   "items": [
+    {
+     "label": "NORMAL",
+     "value": 60,
+     "top": "60",
+     "at": 1.0
+    },
+    {
+     "label": "SUPERSERIES",
+     "value": 38,
+     "top": "38",
+     "coral": true,
+     "at": 2.4
+    }
+   ],
+   "caption": "MINUTOS DE SESIÓN"
+  },
+  {
+   "say": "Pero tiene trampa: no vale juntar cualquier cosa.",
+   "sub": "Pero tiene trampa: *no vale juntar cualquier cosa*.",
+   "kind": "stamp",
+   "text": "TRAMPA",
+   "size": 170,
+   "bg": "speedlines",
+   "trans": "punch"
+  },
+  {
+   "say": "Si juntas dos ejercicios del mismo músculo, acabas moviendo menos kilos.",
+   "sub": "Si juntas dos ejercicios *del mismo músculo*, acabas moviendo *menos kilos*.",
+   "kind": "toni",
+   "action": "nope",
+   "o": {},
+   "bg": "gym3",
+   "title": "MISMO MÚSCULO: *NO*",
+   "titleSize": 100,
+   "scale": 0.92,
+   "ty": 890
+  },
+  {
+   "say": "Junta músculos contrarios. Banca y dominadas. Bíceps y tríceps.",
+   "sub": "Junta *músculos contrarios*. Banca y dominadas. Bíceps y tríceps.",
+   "kind": "chips",
+   "title": "JUNTA *CONTRARIOS*",
+   "items": [
+    {
+     "icon": "chest",
+     "label": "BANCA + DOMINADAS",
+     "at": 1.75
+    },
+    {
+     "icon": "muscle",
+     "label": "BÍCEPS + TRÍCEPS",
+     "at": 2.85
+    }
+   ],
+   "top": 215,
+   "gap": 275,
+   "fs": 58
+  },
+  {
+   "say": "Así, encima, te salen más repes.",
+   "sub": "Así, encima, *te salen más repes*.",
+   "kind": "head",
+   "lines": [
+    "MÁS",
+    "REPES"
+   ],
+   "coral": [
+    1
+   ],
+   "size": 210,
+   "icon": "flame",
+   "trans": "punch"
+  },
+  {
+   "say": "¿Y el músculo? Parece que crece igual, aunque de momento solo lo han medido dos estudios.",
+   "sub": "¿Y el músculo? *Parece que crece igual*, aunque de momento solo lo han medido *2 estudios*.",
+   "kind": "toni",
+   "action": "think",
+   "o": {},
+   "bg": "lab",
+   "title": "MÚSCULO: *PARECIDO*",
+   "titleSize": 100,
+   "scale": 0.92,
+   "ty": 890
+  },
+  {
+   "say": "Eso sí: se hace bastante más duro.",
+   "sub": "Eso sí: se hace *bastante más duro*.",
+   "kind": "toni",
+   "action": "cry",
+   "o": {},
+   "title": "CANSA *MÁS*",
+   "titleSize": 120,
+   "ty": 880,
+   "scale": 0.85
+  },
+  {
+   "say": "¿Superseries o descansar tranquilo? Te leo.",
+   "sub": "¿Superseries o descansar tranquilo? *Te leo*.",
+   "kind": "cta",
+   "l1": "TE LEO",
+   "l2": "¿SUPERSERIES: SÍ O NO?",
+   "size1": 150,
+   "size2": 64
+  }
+ ]
+}

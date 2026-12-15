@@ -1,0 +1,156 @@
+{
+ "id": "2026-12-16-dominadas",
+ "publish": "2026-12-16T14:00:00",
+ "familia": "divulgacion",
+ "formato": "análisis de un ejercicio",
+ "documental": true,
+ "categoria": "técnica",
+ "gancho_tipo": "contradiccion",
+ "pilar": 7,
+ "ref": "Youdas y cols. (J Strength Cond Res 2010;24(12):3404-14): 25 personas (21 hombres, 4 mujeres), EMG; dorsal 117-130 % MVIC; bíceps y pectoral más activos en supinas, trapecio inferior más activo en pronas. EMG no mide crecimiento.",
+ "direction_extra": "Pronuncia siempre la z y la c de «hacerlas», «hacia», «encima» y «bíceps» con /θ/, como en Madrid. Tono de divulgador cercano y seguro, como corrigiendo a un amigo en la barra, ritmo ágil.\n",
+ "scenes": [
+  {
+   "say": "Tío, girar las manos en las dominadas no te da otra espalda.",
+   "sub": "Tío, girar las manos en las dominadas *no te da otra espalda*.",
+   "kind": "toni",
+   "action": "pullup",
+   "o": {},
+   "bg": "park2",
+   "title": "*NO* ES OTRA ESPALDA",
+   "titleSize": 92,
+   "tshadow": true,
+   "trans": "punch",
+   "scale": 0.84,
+   "ty": 885
+  },
+  {
+   "say": "Un estudio puso sensores a veinticinco personas y comparó los dos agarres.",
+   "sub": "Un estudio puso sensores a *25 personas* y comparó *los dos agarres*.",
+   "kind": "paper",
+   "title": "DOMINADAS",
+   "source": "Youdas y cols. · J Strength Cond Res",
+   "stamp": "2010",
+   "rows": [
+    {
+     "v": "25",
+     "l": "PERSONAS",
+     "at": 1.6
+    },
+    {
+     "v": "2",
+     "l": "AGARRES",
+     "at": 2.5
+    }
+   ]
+  },
+  {
+   "say": "El dorsal, el músculo que te da la uve, trabajó a tope con los dos.",
+   "sub": "El *dorsal*, el músculo que te da la V, trabajó *a tope con los dos*.",
+   "kind": "xray",
+   "mark": "lats",
+   "title": "DORSAL: *A TOPE*",
+   "titleSize": 100,
+   "label": "DORSAL"
+  },
+  {
+   "say": "Vale, ¿y entonces qué cambia? Palmas hacia ti: más bíceps y más pecho.",
+   "sub": "Vale, ¿y entonces qué cambia? Palmas hacia ti: *más bíceps y más pecho*.",
+   "kind": "toni",
+   "action": "flexDouble",
+   "o": {},
+   "mark": [
+    "biceps",
+    "chest"
+   ],
+   "bg": "gym3",
+   "title": "PALMAS *HACIA TI*",
+   "titleSize": 100
+  },
+  {
+   "say": "Palmas al frente: más trapecio inferior, el de la mitad de la espalda.",
+   "sub": "Palmas al frente: *más trapecio inferior*, el de la mitad de la espalda.",
+   "kind": "head",
+   "icon": "back",
+   "lines": [
+    "MÁS TRAPECIO",
+    "INFERIOR"
+   ],
+   "coral": [
+    1
+   ],
+   "size": 140
+  },
+  {
+   "say": "Pero ojo: que un músculo se active más no significa que crezca más.",
+   "sub": "Pero ojo: que un músculo *se active más* no significa que *crezca más*.",
+   "kind": "neq",
+   "left": "ACTIVAR",
+   "right": "CRECER",
+   "size": 120
+  },
+  {
+   "say": "Lo que cuenta es hacerlas bien. Uno: abajo, brazos estirados.",
+   "sub": "Lo que cuenta es hacerlas bien. *Uno:* abajo, *brazos estirados*.",
+   "kind": "toni",
+   "action": "pullup",
+   "o": {
+    "period": 4.2
+   },
+   "bg": "gym",
+   "title": "1 · *BRAZOS ESTIRADOS*",
+   "titleSize": 92,
+   "tshadow": true,
+   "scale": 0.84,
+   "ty": 885
+  },
+  {
+   "say": "Dos: saca pecho y lleva los codos a las costillas.",
+   "sub": "*Dos:* saca pecho y lleva *los codos a las costillas*.",
+   "kind": "toni",
+   "action": "pullup",
+   "o": {
+    "period": 2.2
+   },
+   "bg": "gym2",
+   "title": "2 · *CODOS A LAS COSTILLAS*",
+   "titleSize": 84,
+   "tshadow": true,
+   "scale": 0.84,
+   "ty": 885
+  },
+  {
+   "say": "Tres: barbilla por encima de la barra y baja despacio, sin dejarte caer.",
+   "sub": "*Tres:* barbilla por encima de la barra y *baja despacio*, sin dejarte caer.",
+   "kind": "head",
+   "lines": [
+    "3 · BAJA",
+    "DESPACIO"
+   ],
+   "coral": [
+    1
+   ],
+   "size": 170,
+   "icon": "stopwatch"
+  },
+  {
+   "say": "¿Que no te sale ninguna? Pues goma elástica, y a currar.",
+   "sub": "¿Que no te sale ninguna? Pues *goma elástica*, y a currar.",
+   "kind": "toni",
+   "action": "thumbsUp",
+   "o": {},
+   "bg": "speedlines",
+   "title": "CON GOMA *TAMBIÉN VALE*",
+   "titleSize": 88
+  },
+  {
+   "say": "¿Tú eres de palmas hacia ti o al frente? Te leo.",
+   "sub": "¿Tú eres de palmas hacia ti o al frente? *Te leo*.",
+   "kind": "cta",
+   "l1": "TE LEO",
+   "l2": "¿HACIA TI O AL FRENTE?",
+   "size1": 150,
+   "size2": 64
+  }
+ ]
+}
