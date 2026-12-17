@@ -1,0 +1,164 @@
+{
+ "id": "2026-12-19-velocidad",
+ "publish": "2026-12-19T20:30:00",
+ "familia": "divulgacion",
+ "formato": "estudio contado",
+ "documental": true,
+ "categoria": "variables de entrenamiento",
+ "gancho_tipo": "acusacion",
+ "pilar": 0,
+ "ref": "González-Badillo y cols. 2014, Eur J Sport Sci 14(8):772-781 (Univ. Pablo de Olavide, Sevilla): 20 personas, press de banca, 3 días/semana, 6 semanas, misma carga; subir a la máxima velocidad posible +18,2 % de 1RM, a la mitad +9,7 %.",
+ "direction_extra": "Pronuncia siempre la z y la c de «demasiado despacio», «velocidad», «hacer», «diez», «dieciocho», «fuerza» y «intención» como en Madrid, con /θ/ en z, ce y ci. Tono de colega que te pilla y te lo demuestra con números, con chispa y ritmo ágil.\n",
+ "scenes": [
+  {
+   "say": "Tío, subes la barra demasiado despacio.",
+   "sub": "Tío, subes la barra *demasiado despacio*.",
+   "kind": "toni",
+   "action": "benchv",
+   "o": {
+    "down": 0.9,
+    "up": 3.0,
+    "sweat": true
+   },
+   "bg": "gym3",
+   "title": "MODO *CARACOL*",
+   "titleSize": 130,
+   "tshadow": true,
+   "trans": "punch",
+   "scale": 1.05,
+   "ty": 800,
+   "props": "bench"
+  },
+  {
+   "say": "En Sevilla pusieron a veinte personas a hacer press de banca, todas con la misma carga.",
+   "sub": "En *Sevilla* pusieron a 20 personas a hacer press de banca, todas con *la misma carga*.",
+   "kind": "paper",
+   "title": "VELOCIDAD Y FUERZA",
+   "source": "González-Badillo y cols. · Eur J Sport Sci",
+   "stamp": "2014",
+   "rows": [
+    {
+     "v": "20",
+     "l": "PERSONAS",
+     "at": 0.7
+    },
+    {
+     "v": "6",
+     "l": "SEMANAS",
+     "at": 1.6
+    },
+    {
+     "v": "=",
+     "l": "MISMA CARGA",
+     "at": 2.9
+    }
+   ]
+  },
+  {
+   "say": "Unos subían la barra a tope. Los otros, a propósito, a la mitad de velocidad.",
+   "sub": "Unos subían la barra *a tope*. Los otros, a propósito, a *la mitad* de velocidad.",
+   "kind": "duelo",
+   "rows": [
+    {
+     "label": "A TOPE",
+     "down": 0.75,
+     "up": 0.28,
+     "coral": true,
+     "at": 0
+    },
+    {
+     "label": "A LA|MITAD",
+     "down": 0.75,
+     "up": 1.3,
+     "at": 1.4
+    }
+   ],
+   "ys": [
+    400,
+    780
+   ],
+   "scale": 0.76
+  },
+  {
+   "say": "Seis semanas después, los lentos habían ganado un diez por ciento de fuerza. Los rápidos, un dieciocho.",
+   "sub": "Seis semanas después, *los lentos* habían ganado un 10 % de fuerza. *Los rápidos*, un 18 %.",
+   "kind": "bars",
+   "caption": "FUERZA *GANADA* (%)",
+   "items": [
+    {
+     "value": 9.7,
+     "top": "+10",
+     "label": "LENTOS",
+     "at": 2.1
+    },
+    {
+     "value": 18.2,
+     "top": "+18",
+     "label": "RÁPIDOS",
+     "coral": true,
+     "at": 4.2
+    }
+   ]
+  },
+  {
+   "say": "Casi el doble. Con el mismo peso.",
+   "sub": "*Casi el doble*. Con el mismo peso.",
+   "kind": "invert",
+   "lines": [
+    "CASI *EL DOBLE*",
+    "MISMO PESO"
+   ],
+   "size": 180,
+   "ats": [
+    0.05,
+    1.45
+   ]
+  },
+  {
+   "say": "Ojo: rápido solo al subir. La bajada, controlada.",
+   "sub": "Ojo: *rápido solo al subir*. La bajada, *controlada*.",
+   "kind": "chips",
+   "title": "LAS DOS *MARCHAS*",
+   "items": [
+    {
+     "label": "SUBIR: A TOPE",
+     "icon": "flame",
+     "at": 0.4
+    },
+    {
+     "label": "BAJAR: CONTROLA",
+     "icon": "stopwatch",
+     "at": 1.85
+    }
+   ],
+   "top": 215,
+   "gap": 275,
+   "fs": 78,
+   "tick": false
+  },
+  {
+   "say": "Y si pesa mucho, la barra va a ir lenta igual. Da lo mismo: lo que cuenta es que tú empujes a tope.",
+   "sub": "Y si pesa mucho, la barra *va a ir lenta igual*. Da lo mismo: lo que cuenta es que *tú empujes a tope*.",
+   "kind": "toni",
+   "action": "deadlift",
+   "o": {
+    "period": 3.4
+   },
+   "bg": "gym",
+   "title": "EMPUJA *A TOPE*",
+   "titleSize": 120,
+   "tshadow": true,
+   "scale": 1.0,
+   "ty": 880
+  },
+  {
+   "say": "¿Tú subes a tope o en modo caracol? Te leo.",
+   "sub": "¿Tú subes *a tope* o en modo caracol? *Te leo*.",
+   "kind": "cta",
+   "l1": "TE LEO",
+   "l2": "¿A TOPE O CARACOL?",
+   "size1": 150,
+   "size2": 76
+  }
+ ]
+}

@@ -8,7 +8,7 @@
  "gancho_tipo": "absurdo",
  "pilar": 8,
  "ref": "nato.int: 32 países miembros; dos lenguas oficiales, inglés y francés; el Servicio de Interpretación tiene 32 intérpretes en plantilla (nato.int, Freelance interpreters).",
- "direction_extra": "Pronuncia siempre la z y la c de «hacer», «flexiones», «países», «veces», «francés», «inglés» y «descanso» como en Madrid, con /θ/ en z, ce y ci. Tono de documental serio, solemne y muy seguro, como un experto explicando algo importantísimo. Medio segundo de silencio antes de «Pero lo peor».\n",
+ "direction_extra": "Acento de Madrid muy marcado: z, ce y ci siempre con /θ/ («hacer» = «haθer», «presidente» con s castellana, «traducir» = «traduθir», «francés» = «franθés», «Tercero» = «Terθero»), nunca con seseo. Tono de colega de Madrid que explica una locura completamente en serio, como si fuera lo más normal del mundo, con energía y ritmo ágil. Medio segundo de silencio antes de «Pero lo peor».\n",
  "scenes": [
   {
    "say": "Por qué no deberías hacer flexiones delante del presidente, en plena cumbre de la OTAN.",
@@ -20,17 +20,17 @@
    "trans": "punch"
   },
   {
-   "say": "Primero: hay treinta y dos países mirándote. Y todos cuentan las repes.",
-   "sub": "Primero: hay *32 países* mirándote. Y *todos cuentan las repes*.",
+   "say": "Primero: hay treinta y dos países mirándote, tío. Y todos cuentan las repes.",
+   "sub": "Primero: hay *32 países* mirándote, tío. Y *todos cuentan las repes*.",
    "kind": "ollaCumbre",
    "bg": "cumbre",
    "panel": {
-    "at": 0.8,
+    "at": 0.85,
     "to": 32,
     "label": "PAÍSES"
    },
    "cards": {
-    "at": 2.6
+    "at": 2.95
    }
   },
   {
@@ -40,12 +40,12 @@
    "bg": "cumbre",
    "table": false,
    "booths": {
-    "at": 0.9,
+    "at": 2.2,
     "en": "PHEW!",
     "fr": "OUF !",
     "ats": [
-     3.0,
-     3.8
+     3.5,
+     4.2
     ]
    }
   },
@@ -78,23 +78,23 @@
      ]
     ],
     "ats": [
-     0.6,
-     0.9,
-     1.2,
+     0.45,
+     0.8,
+     1.15,
      2.2
     ]
    }
   },
   {
-   "say": "Pero lo peor es otro: te has dejado la toalla en la silla de otro país.",
-   "sub": "Pero lo peor es otro: *te has dejado la toalla* en la silla de otro país.",
+   "say": "Pero lo peor es otro: te has dejado la toalla en la silla de otro país. Vaya tela.",
+   "sub": "Pero lo peor es otro: *te has dejado la toalla* en la silla de otro país. Vaya tela.",
    "kind": "ollaCumbre",
    "bg": "cumbre",
    "table": false,
    "toni": false,
    "trans": "punch",
    "towel": {
-    "at": 3.4,
+    "at": 2.3,
     "stamp": "INCIDENTE|DIPLOMÁTICO",
     "size": 100
    }
