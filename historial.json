@@ -2426,5 +2426,336 @@
    "threads": 469455087,
    "facebook": 469455113
   }
+ },
+ {
+  "id": "2026-12-17-laterales",
+  "publish": "2026-12-17T14:00:00",
+  "familia": "divulgacion",
+  "formato": "comparativa de variantes",
+  "documental": true,
+  "categoria": "técnica",
+  "pilar": 7,
+  "gancho_tipo": "acusacion",
+  "tema": "Elevaciones laterales: mancuerna o polea, empate (Larsen 2025, 24 personas, un brazo con cada cosa, 8 semanas); 3 claves de técnica",
+  "ref": "Front Physiol 2025;16:1611468",
+  "voz": "gemini-3.8-flash-tts/Achird",
+  "acento": "ES (2 pasadas)",
+  "timbre": 0.979,
+  "verify": "todo bien (1 aviso por cifras)",
+  "duracion_s": 36.0,
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-17_1400_laterales.mp4",
+  "visuales": [
+   "toni lateral cable (bg gym2)",
+   "chips con título",
+   "toni lateral duo (bg lab)",
+   "paper",
+   "stamp con pregunta (bg speedlines)",
+   "toni lateral db (bg gym)",
+   "head stopwatch",
+   "toni lateral swing (bg gym3)",
+   "xray delts",
+   "cta"
+  ],
+  "estrenos": [
+   "toni lateral",
+   "stamp at/pre"
+  ],
+  "pregunta": "¿Con cuántos kilos haces tú las laterales sin hacer trampas? 👇",
+  "pregunta_tipo": "cifra",
+  "metricool": {
+   "instagram": 472461544,
+   "tiktok": 472461563,
+   "youtube": 472461583,
+   "threads": 472461601,
+   "facebook": 472461623
+  }
+ },
+ {
+  "id": "2026-12-17-hulk",
+  "publish": "2026-12-17T20:30:00",
+  "familia": "curiosidad",
+  "formato": "friki",
+  "obra": "Hulk (Marvel)",
+  "documental": false,
+  "categoria": "curiosidad",
+  "pilar": 8,
+  "gancho_tipo": "equivalencia",
+  "tema": "Hulk tendría que comerse 130 huevos al día: 521,6 kg (marvel.com) × 1,6 g/kg (Morton 2018) = 835 g; persona de 80 kg, 128 g",
+  "ref": "Br J Sports Med 2018;52:376-384",
+  "voz": "gemini-3.8-flash-tts/Achird",
+  "acento": "ES (2 pasadas)",
+  "timbre": 0.956,
+  "verify": "todo bien",
+  "duracion_s": 26.2,
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-17_2030_hulk.mp4",
+  "visuales": [
+   "eggPile (bg kitchen)",
+   "bars",
+   "num scoop",
+   "invert",
+   "vs egg/plate",
+   "toni thumbsUp (bg kitchen2)",
+   "cta"
+  ],
+  "estrenos": [
+   "eggPile",
+   "invert ats"
+  ],
+  "pregunta": "¿Cuántos huevos te comes tú al día? 🥚👇",
+  "pregunta_tipo": "habito",
+  "metricool": {
+   "instagram": 472467764,
+   "tiktok": 472467785,
+   "youtube": 472467802,
+   "threads": 472467825,
+   "facebook": 472467851
+  }
+ },
+ {
+  "id": "2026-12-18-banca",
+  "publish": "2026-12-18T07:30:00",
+  "familia": "divulgacion",
+  "formato": "técnica de un ejercicio",
+  "documental": true,
+  "categoria": "técnica",
+  "pilar": 7,
+  "gancho_tipo": "error",
+  "tema": "Press de banca: agarre no más de 1,5 anchos de hombro y escápulas juntas cargan menos el hombro (Noteboom 2024, 10 atletas, 21 variantes); trabajan pecho y tríceps casi igual (Stastny 2017)",
+  "ref": "Front Physiol 2024;15:1393235 · PLoS ONE 2017;12(2):e0171632",
+  "voz": "gemini-3.8-flash-tts/Achird",
+  "acento": "ES (2 pasadas)",
+  "timbre": 0.951,
+  "verify": "todo bien",
+  "duracion_s": 29.0,
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-18_0730_banca.mp4",
+  "visuales": [
+   "toni bench (bg gym3)",
+   "num shoulder",
+   "toni grip (bg gym2)",
+   "head back",
+   "xray chest+triceps",
+   "neq",
+   "toni bench (bg gym)",
+   "cta"
+  ],
+  "estrenos": [
+   "toni grip"
+  ],
+  "pregunta": "¿Qué ejercicio quieres que analice el próximo viernes? 👇",
+  "pregunta_tipo": "peticion",
+  "metricool": {
+   "instagram": 472478987,
+   "tiktok": 472479008,
+   "youtube": 472479030,
+   "threads": 472479047,
+   "facebook": 472479077
+  }
+ },
+ {
+  "id": "2026-12-18-paron",
+  "publish": "2026-12-18T14:00:00",
+  "familia": "divulgacion",
+  "formato": "mito vs realidad",
+  "documental": true,
+  "categoria": "variables de entrenamiento",
+  "pilar": 0,
+  "gancho_tipo": "historia",
+  "tema": "Parón de Navidad: 10 semanas de entreno + 10 de parón + 10 de entreno = 20 seguidas; recuperan en 5 (Halonen 2024, 42 principiantes)",
+  "ref": "Halonen y cols. 2024, Scand J Med Sci Sports 34(10):e14739: 55 personas sin experiencia (terminan 42: 20 con parón y 22 seguidas); 10 semanas + 10 de parón + 10, o 20 seguidas; mismo resultado final en fuerza y tamaño; en 5 semanas de vuelta ya estaban en el nivel de antes (Univ. de Jyväskylä).",
+  "voz": "gemini-3.8-flash-tts/Achird",
+  "acento": "ES (2 pasadas)",
+  "timbre": 0.947,
+  "verify": "todo bien (1 aviso por cifras)",
+  "duracion_s": 34.4,
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-18_1400_paron.mp4",
+  "visuales": [
+   "toni sleepy (bg sofa)",
+   "num flame",
+   "tracks",
+   "toni cry (bg bedroom2)",
+   "num calendar",
+   "invert",
+   "toni thumbsUp (bg kitchen2)",
+   "toni run (bg gym2)",
+   "cta"
+  ],
+  "estrenos": [
+   "tracks"
+  ],
+  "pregunta": "¿Cuál es el parón más largo que has hecho? Sin vergüenza 👇",
+  "pregunta_tipo": "confesion",
+  "metricool": {
+   "instagram": 473040098,
+   "tiktok": 473040143,
+   "youtube": 473040170,
+   "threads": 473040190,
+   "facebook": 473040217
+  }
+ },
+ {
+  "id": "2026-12-18-cumbre",
+  "publish": "2026-12-18T20:30:00",
+  "familia": "olla",
+  "formato": "ida de olla",
+  "variante": "epica",
+  "eje": "momento",
+  "documental": false,
+  "categoria": "idas de olla",
+  "pilar": 8,
+  "gancho_tipo": "absurdo",
+  "tema": "Por qué no deberías hacer flexiones delante del presidente en plena cumbre de la OTAN (32 países; inglés y francés; protocolo)",
+  "ref": "nato.int: 32 países miembros; dos lenguas oficiales, inglés y francés; el Servicio de Interpretación tiene 32 intérpretes en plantilla (nato.int, Freelance interpreters).",
+  "voz": "gemini-3.8-flash-lite-tts/Achird",
+  "acento": "ES (1 pasada)",
+  "timbre": 0.968,
+  "verify": "todo bien",
+  "duracion_s": 26.3,
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-18_2030_cumbre.mp4",
+  "visuales": [
+   "ollaCumbre (bg cumbre)",
+   "ollaCumbre (bg cumbre)",
+   "ollaCumbre (bg cumbre)",
+   "ollaCumbre (bg cumbre)",
+   "ollaCumbre (bg cumbre)",
+   "ollaCta"
+  ],
+  "estrenos": [
+   "fondo cumbre",
+   "ollaCumbre"
+  ],
+  "pregunta": "¿Y cuántas harías antes de que te sacaran de la sala? 👇",
+  "pregunta_tipo": "humor",
+  "metricool": {
+   "instagram": 473074683,
+   "tiktok": 473074700,
+   "youtube": 473074728,
+   "threads": 473074754,
+   "facebook": 473074774
+  }
+ },
+ {
+  "id": "2026-12-19-papanoel",
+  "publish": "2026-12-19T14:00:00",
+  "familia": "curiosidad",
+  "formato": "friki",
+  "obra": "Papá Noel",
+  "documental": false,
+  "categoria": "curiosidad",
+  "pilar": 8,
+  "gancho_tipo": "cifra",
+  "tema": "Papá Noel se come 800 millones de kcal en una noche en España: 4,9 M de casas con niños × 170 kcal ≈ 827 M; en las fiestas se engordan 0,37 kg de media (Yanovski 2000)",
+  "ref": "Eurostat 2024: 25 % de los 19,5 millones de hogares españoles tienen niños ≈ 4,9 millones. Supuesto: 3 galletas María (6 g, 431 kcal/100 g) + 200 ml de leche semidesnatada (46 kcal/100 ml) = 170 kcal por casa. 4,875 M × 170 ≈ 827 millones de kcal = 2.000 kcal/día durante 1.132 años. Yanovski y cols. 2000, NEJM 342:861-867: 195 adultos de EE. UU., +0,37 kg de media en las fiestas.",
+  "voz": "gemini-3.8-flash-lite-tts/Achird",
+  "acento": "ES (1 pasada, gemini-4-hydrogen)",
+  "timbre": 0.956,
+  "verify": "todo bien (gemini-3.5-transcribe); la toma 1 decía «ochocientos mil millones» y se descartó",
+  "duracion_s": 24.3,
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-19_1400_papanoel.mp4",
+  "visuales": [
+   "curSanta (bg salon)",
+   "vs house/milk",
+   "stamp (bg speedlines)",
+   "num plate",
+   "curSanta hat (bg salon)",
+   "cta"
+  ],
+  "estrenos": [
+   "fondo salon",
+   "curSanta",
+   "icono house",
+   "num at",
+   "vs adelay"
+  ],
+  "pregunta": "¿Qué cae primero en tu casa: el turrón o los polvorones? 🎄👇",
+  "pregunta_tipo": "eleccion",
+  "metricool": {
+   "instagram": 473091658,
+   "tiktok": 473091686,
+   "youtube": 473091734,
+   "threads": 473091759,
+   "facebook": 473091790
+  }
+ },
+ {
+  "id": "2026-12-19-velocidad",
+  "publish": "2026-12-19T20:30:00",
+  "familia": "divulgacion",
+  "formato": "estudio contado",
+  "documental": true,
+  "categoria": "variables de entrenamiento",
+  "pilar": 0,
+  "gancho_tipo": "acusacion",
+  "tema": "Subir la barra a tope o a mitad de velocidad en press de banca: +18,2 % contra +9,7 % de 1RM con la misma carga (González-Badillo 2014, 20 personas, 6 semanas)",
+  "ref": "González-Badillo y cols. 2014, Eur J Sport Sci 14(8):772-781 (Univ. Pablo de Olavide, Sevilla): 20 personas, press de banca, 3 días/semana, 6 semanas, misma carga; subir a la máxima velocidad posible +18,2 % de 1RM, a la mitad +9,7 %.",
+  "voz": "gemini-3.8-flash-tts/Achird",
+  "acento": "ES",
+  "timbre": 0.971,
+  "verify": "todo bien (1 aviso por cifras)",
+  "duracion_s": 31.0,
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-19_2030_velocidad.mp4",
+  "visuales": [
+   "toni benchv bench (bg gym3)",
+   "paper",
+   "duelo",
+   "bars",
+   "invert",
+   "chips",
+   "toni deadlift (bg gym)",
+   "cta"
+  ],
+  "estrenos": [
+   "toni benchv",
+   "duelo"
+  ],
+  "pregunta": "¿Cuánto mueves ahora mismo en press de banca? 👇",
+  "pregunta_tipo": "cifra",
+  "metricool": {
+   "instagram": 473076098,
+   "tiktok": 473076155,
+   "youtube": 473076192,
+   "threads": 473076223,
+   "facebook": 473076251
+  }
+ },
+ {
+  "id": "2026-12-20-jupiter",
+  "publish": "2026-12-20T20:30:00",
+  "familia": "olla",
+  "formato": "ida de olla",
+  "variante": "epica",
+  "eje": "con_que+donde",
+  "documental": false,
+  "categoria": "idas de olla",
+  "pilar": 8,
+  "gancho_tipo": "absurdo",
+  "tema": "Por qué no deberías hacer press militar con un frigorífico en Júpiter (gravedad ×2,5, sin suelo, viento de más de 500 km/h)",
+  "ref": "NASA: Júpiter no tiene superficie de verdad; gravedad ≈2,4 veces la de la Tierra en lo alto de las nubes; ESA: 24,79 m/s² (2,5 veces). Viento en el ecuador de hasta 539 km/h (335 mph). Frigoríficos combi de 185-203 cm: 62-97 kg (fichas de Teka, LG, Balay, Bosch); 80 kg × 2,5 = 200.",
+  "voz": "gemini-3.8-flash-lite-tts/Achird",
+  "acento": "ES (1 pasada)",
+  "timbre": 0.95,
+  "verify": "todo bien (1 aviso por cifras)",
+  "duracion_s": 26.7,
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-20_2030_jupiter.mp4",
+  "visuales": [
+   "ollaJupiter (bg jupiter)",
+   "ollaJupiter (bg jupiter)",
+   "ollaJupiter (bg jupiter)",
+   "ollaJupiter (bg jupiter)",
+   "stamp (bg speedlines)",
+   "ollaCta"
+  ],
+  "estrenos": [
+   "fondo jupiter",
+   "ollaJupiter"
+  ],
+  "pregunta": "¿En qué planeta montarías tú el gym? 🪐👇",
+  "pregunta_tipo": "humor",
+  "metricool": {
+   "instagram": 473076937,
+   "tiktok": 473076969,
+   "youtube": 473076991,
+   "threads": 473077013,
+   "facebook": 473077033
+  }
  }
 ]
