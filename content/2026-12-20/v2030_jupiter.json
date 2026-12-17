@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-20-jupiter",
+ "publish": "2026-12-20T20:30:00",
+ "familia": "olla",
+ "formato": "ida de olla",
+ "variante": "epica",
+ "eje": "con_que+donde",
+ "gancho_tipo": "absurdo",
+ "pilar": 8,
+ "ref": "NASA: Júpiter no tiene superficie de verdad; gravedad ≈2,4 veces la de la Tierra en lo alto de las nubes; ESA: 24,79 m/s² (2,5 veces). Viento en el ecuador de hasta 539 km/h (335 mph). Frigoríficos combi de 185-203 cm: 62-97 kg (fichas de Teka, LG, Balay, Bosch); 80 kg × 2,5 = 200.",
+ "direction_extra": "Acento de Madrid muy marcado: z, ce y ci siempre con /θ/ («hacer» = «haθer», «veces» = «veθes», «doscientos» = «dosθientos», «Tercero» = «Terθero»), nunca con seseo. Tono de colega de Madrid que explica una locura completamente en serio, como si fuera lo más normal del mundo, con energía y ritmo ágil. Medio segundo de silencio antes de «Pero lo peor».\n",
+ "scenes": [
+  {
+   "say": "Por qué no deberías hacer press militar con un frigorífico en Júpiter.",
+   "sub": "Por qué no deberías hacer *press militar con un frigorífico* en *Júpiter*.",
+   "kind": "ollaJupiter",
+   "bg": "jupiter",
+   "title": "FRIGORÍFICO *EN JÚPITER*",
+   "titleSize": 96,
+   "trans": "punch"
+  },
+  {
+   "say": "Primero: allí la gravedad es dos veces y media la de aquí. Tu frigorífico de ochenta kilos pesa como doscientos.",
+   "sub": "Primero: allí la gravedad es *2,5 veces* la de aquí. Tu frigorífico de 80 kilos pesa *como 200*.",
+   "kind": "ollaJupiter",
+   "bg": "jupiter",
+   "kg": {
+    "at": 5.2,
+    "from": 80,
+    "to": 200
+   },
+   "scale": 0.74
+  },
+  {
+   "say": "Segundo: Júpiter no tiene suelo, tío. Es todo gas. Llevas un rato cayendo.",
+   "sub": "Segundo: Júpiter *no tiene suelo*, tío. Es todo gas. *Llevas un rato cayendo*.",
+   "kind": "ollaJupiter",
+   "bg": "jupiter",
+   "fall": {
+    "at": 1.35
+   },
+   "scale": 0.74,
+   "ty": 890
+  },
+  {
+   "say": "Tercero: sopla viento a más de quinientos kilómetros por hora. Despídete de los yogures.",
+   "sub": "Tercero: sopla viento a *más de 500 km/h*. *Despídete de los yogures*.",
+   "kind": "ollaJupiter",
+   "bg": "jupiter",
+   "wind": {
+    "at": 0.9,
+    "kmh": 500
+   },
+   "scale": 0.74
+  },
+  {
+   "say": "Pero lo peor es otro: estás arqueando la lumbar.",
+   "sub": "Pero lo peor es otro: *estás arqueando la lumbar*.",
+   "kind": "stamp",
+   "text": "ESA LUMBAR",
+   "size": 190,
+   "bg": "speedlines",
+   "trans": "punch",
+   "at": 1.9,
+   "pre": "PERO|LO *PEOR*",
+   "presize": 190
+  },
+  {
+   "say": "¿Qué levantarías tú en Júpiter? Te leo.",
+   "sub": "¿Qué levantarías tú en Júpiter? *Te leo*.",
+   "kind": "ollaCta",
+   "l1": "TE LEO",
+   "l2": "¿QUÉ LEVANTARÍAS TÚ?",
+   "size1": 150,
+   "size2": 72
+  }
+ ]
+}
