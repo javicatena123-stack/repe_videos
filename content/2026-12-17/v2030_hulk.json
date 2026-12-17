@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-17-hulk",
+ "publish": "2026-12-17T20:30:00",
+ "familia": "curiosidad",
+ "formato": "friki",
+ "obra": "Hulk (Marvel)",
+ "documental": false,
+ "categoria": "curiosidad",
+ "gancho_tipo": "equivalencia",
+ "pilar": 8,
+ "ref": "marvel.com: Hulk 1.150 lb = 521,6 kg. Morton y cols. 2018 (Br J Sports Med 52:376-384): 49 estudios, 1.863 personas, por encima de ~1,6 g/kg/día no hay más ganancia de masa libre de grasa. 521,6 × 1,6 = 834,6 g. Huevo grande (USDA, 50 g) = 6,3 g de proteína → 132,5 huevos. Persona de 80 kg × 1,6 = 128 g.",
+ "direction_extra": "Pronuncia siempre la z y la c de «ciento», «hacer», «cinco», «echa», «ochenta», «ochocientos», «necesitas» y «nevera» como en Madrid, con /θ/ en z, ce y ci. «Hulk» se dice «Jalk», como en España. Tono de colega friki que ha hecho la cuenta en una servilleta y flipa, ritmo ágil.\n",
+ "scenes": [
+  {
+   "say": "Hulk tendría que comerse ciento treinta huevos al día.",
+   "sub": "Hulk tendría que comerse *130 huevos al día*.",
+   "kind": "eggPile",
+   "n": 130,
+   "title": "HUEVOS *AL DÍA*",
+   "titleSize": 120,
+   "bg": "kitchen",
+   "trans": "punch",
+   "action": "shock"
+  },
+  {
+   "say": "Según Marvel, pesa unos quinientos veinte kilos. Tú, ochenta con suerte.",
+   "sub": "Según Marvel, pesa unos *520 kilos*. Tú, *80 con suerte*.",
+   "kind": "bars",
+   "caption": "KILOS EN LA *BÁSCULA*",
+   "items": [
+    {
+     "value": 520,
+     "top": "520",
+     "label": "HULK",
+     "coral": true,
+     "at": 1.2
+    },
+    {
+     "value": 80,
+     "top": "80",
+     "label": "TÚ",
+     "at": 2.75
+    }
+   ]
+  },
+  {
+   "say": "Y para ganar músculo, vas servido con uno coma seis gramos de proteína por kilo.",
+   "sub": "Y para ganar músculo, vas servido con *1,6 gramos* de proteína *por kilo*.",
+   "kind": "num",
+   "value": "1,6",
+   "count": false,
+   "unit": "G/KG",
+   "label": "PROTEÍNA AL DÍA",
+   "icon": "scoop",
+   "nsize": 180
+  },
+  {
+   "say": "Echa cuentas: más de ochocientos gramos. Cada día.",
+   "sub": "Echa cuentas: *más de 800 gramos*. Cada día.",
+   "kind": "invert",
+   "lines": [
+    "ECHA CUENTAS:",
+    "*+800* GRAMOS",
+    "CADA DÍA"
+   ],
+   "size": 170,
+   "ats": [
+    0.05,
+    1.3,
+    2.85
+   ]
+  },
+  {
+   "say": "Él, ciento treinta huevos. Tú, si pesas ochenta, ciento treinta gramos.",
+   "sub": "Él, *130 huevos*. Tú, si pesas 80, *130 gramos*.",
+   "kind": "vs",
+   "a": {
+    "label": "HULK",
+    "value": "130",
+    "unit": "HUEVOS",
+    "icon": "egg",
+    "white": true
+   },
+   "b": {
+    "label": "TÚ, SI PESAS 80 KG",
+    "value": "130",
+    "unit": "GRAMOS",
+    "icon": "plate"
+   },
+   "bdelay": 2.0
+  },
+  {
+   "say": "Y eso sale de comida normal, sin vaciar la nevera.",
+   "sub": "Y eso sale de *comida normal,* sin vaciar la nevera.",
+   "kind": "toni",
+   "action": "thumbsUp",
+   "o": {},
+   "bg": "kitchen2",
+   "title": "SIN *VACIAR* LA NEVERA",
+   "titleSize": 96,
+   "tshadow": true,
+   "scale": 1.0,
+   "ty": 880
+  },
+  {
+   "say": "¿Qué personaje calculo ahora? Te leo.",
+   "sub": "¿Qué personaje calculo ahora? *Te leo*.",
+   "kind": "cta",
+   "l1": "TE LEO",
+   "l2": "¿QUÉ PERSONAJE CALCULO?",
+   "size1": 150,
+   "size2": 64
+  }
+ ]
+}
