@@ -506,8 +506,8 @@
       return s + '</g>';
     },
     // barra vista de frente entre dos agarres (a y b = [x, y]); discos de canto en los extremos
-    barbellFront: (a, b) => {
-      const cy = (a[1] + b[1]) / 2, x1 = Math.min(a[0], b[0]) - 120, x2 = Math.max(a[0], b[0]) + 120;
+    barbellFront: (a, b, half) => {   // half = media longitud fija de la barra (opcional)
+      const cy = (a[1] + b[1]) / 2, mx = (a[0] + b[0]) / 2, x1 = half ? mx - half : Math.min(a[0], b[0]) - 120, x2 = half ? mx + half : Math.max(a[0], b[0]) + 120;
       const plate = (x) => `<rect x="${(x - 16).toFixed(1)}" y="${(cy - 78).toFixed(1)}" width="32" height="156" rx="10" fill="${C.plate}" stroke="${C.line}" stroke-width="${LW - 1}"/><path d="M ${x.toFixed(1)} ${(cy - 64).toFixed(1)} L ${x.toFixed(1)} ${(cy + 64).toFixed(1)}" stroke="${C.plateRing}" stroke-width="7"/>`;
       return `<g data-prop="barbellFront"><rect x="${x1.toFixed(1)}" y="${(cy - 8).toFixed(1)}" width="${(x2 - x1).toFixed(1)}" height="16" rx="8" fill="${C.metal}" stroke="${C.line}" stroke-width="4"/>${plate(x1 + 24)}${plate(x2 - 24)}</g>`;
     },
@@ -653,7 +653,7 @@
     const fx = inst.g.querySelector('[data-fx-front]');
     if (fx) {
       let html = '';
-      if (p.barFront && v === 'front') html += PROPS.barbellFront(worldPoint(v, p, 'wristL', [0, 30]), worldPoint(v, p, 'wristR', [0, 30]));
+      if (p.barFront && v === 'front') html += PROPS.barbellFront(worldPoint(v, p, 'wristL', [0, 30]), worldPoint(v, p, 'wristR', [0, 30]), p.barHalf);
       if (p.bar && v === 'side') {
         const a = worldPoint(v, p, 'wristNear', [0, 26]), b = worldPoint(v, p, 'wristFar', [0, 26]);
         html += `<g transform="translate(${((a[0] + b[0]) / 2).toFixed(1)} ${((a[1] + b[1]) / 2).toFixed(1)})">${PROPS.barbellSide()}</g>`;

@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-18-cumbre",
+ "publish": "2026-12-18T20:30:00",
+ "familia": "olla",
+ "formato": "ida de olla",
+ "variante": "epica",
+ "eje": "momento",
+ "gancho_tipo": "absurdo",
+ "pilar": 8,
+ "ref": "nato.int: 32 países miembros; dos lenguas oficiales, inglés y francés; el Servicio de Interpretación tiene 32 intérpretes en plantilla (nato.int, Freelance interpreters).",
+ "direction_extra": "Pronuncia siempre la z y la c de «hacer», «flexiones», «países», «veces», «francés», «inglés» y «descanso» como en Madrid, con /θ/ en z, ce y ci. Tono de documental serio, solemne y muy seguro, como un experto explicando algo importantísimo. Medio segundo de silencio antes de «Pero lo peor».\n",
+ "scenes": [
+  {
+   "say": "Por qué no deberías hacer flexiones delante del presidente, en plena cumbre de la OTAN.",
+   "sub": "Por qué no deberías hacer *flexiones delante del presidente*, en plena *cumbre de la OTAN*.",
+   "kind": "ollaCumbre",
+   "bg": "cumbre",
+   "title": "FLEXIONES *EN LA CUMBRE*",
+   "titleSize": 100,
+   "trans": "punch"
+  },
+  {
+   "say": "Primero: hay treinta y dos países mirándote. Y todos cuentan las repes.",
+   "sub": "Primero: hay *32 países* mirándote. Y *todos cuentan las repes*.",
+   "kind": "ollaCumbre",
+   "bg": "cumbre",
+   "panel": {
+    "at": 0.8,
+    "to": 32,
+    "label": "PAÍSES"
+   },
+   "cards": {
+    "at": 2.6
+   }
+  },
+  {
+   "say": "Segundo: los intérpretes tienen que traducir tus resoplidos al inglés y al francés.",
+   "sub": "Segundo: los intérpretes tienen que *traducir tus resoplidos* al inglés y al francés.",
+   "kind": "ollaCumbre",
+   "bg": "cumbre",
+   "table": false,
+   "booths": {
+    "at": 0.9,
+    "en": "PHEW!",
+    "fr": "OUF !",
+    "ats": [
+     3.0,
+     3.8
+    ]
+   }
+  },
+  {
+   "say": "Tercero: el protocolo no contempla el descanso entre series.",
+   "sub": "Tercero: el protocolo *no contempla el descanso entre series*.",
+   "kind": "ollaCumbre",
+   "bg": "cumbre",
+   "table": false,
+   "pres": true,
+   "scroll": {
+    "at": 0.1,
+    "lines": [
+     [
+      "1 · SALUDO",
+      true
+     ],
+     [
+      "2 · FOTO DE FAMILIA",
+      true
+     ],
+     [
+      "3 · DISCURSO",
+      true
+     ],
+     [
+      "4 · DESCANSO ENTRE SERIES",
+      false,
+      40
+     ]
+    ],
+    "ats": [
+     0.6,
+     0.9,
+     1.2,
+     2.2
+    ]
+   }
+  },
+  {
+   "say": "Pero lo peor es otro: te has dejado la toalla en la silla de otro país.",
+   "sub": "Pero lo peor es otro: *te has dejado la toalla* en la silla de otro país.",
+   "kind": "ollaCumbre",
+   "bg": "cumbre",
+   "table": false,
+   "toni": false,
+   "trans": "punch",
+   "towel": {
+    "at": 3.4,
+    "stamp": "INCIDENTE|DIPLOMÁTICO",
+    "size": 100
+   }
+  },
+  {
+   "say": "¿Delante de quién no harías tú flexiones? Te leo.",
+   "sub": "¿Delante de quién no harías tú flexiones? *Te leo*.",
+   "kind": "ollaCta",
+   "l1": "TE LEO",
+   "l2": "¿DELANTE DE QUIÉN?",
+   "size1": 150,
+   "size2": 76
+  }
+ ]
+}

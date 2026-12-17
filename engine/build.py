@@ -244,7 +244,7 @@ def mix(content, wd, out):
             put(sfx_whoosh(seed=i), st - 0.12, 0.10)
         k = sc["kind"]
         if k == "stamp":
-            put(sfx_thump(), st + 0.2, 0.55)
+            put(sfx_thump(), st + sc.get("at", 0.24) - 0.04, 0.55)
         elif k in ("num", "clock", "bars"):
             put(sfx_pop(), st + 0.12, 0.16)
         elif k == "cta":

@@ -1,0 +1,116 @@
+{
+ "id": "2026-12-18-banca",
+ "publish": "2026-12-18T07:30:00",
+ "familia": "divulgacion",
+ "formato": "técnica de un ejercicio",
+ "documental": true,
+ "categoria": "técnica",
+ "gancho_tipo": "error",
+ "pilar": 7,
+ "ref": "Noteboom y cols. 2024, Front Physiol 15:1393235: 10 atletas de fuerza, 21 variantes; juntar escápulas y agarre <1,5 anchos biacromiales bajan el cizallamiento posterior glenohumeral y la actividad del manguito. Es un modelo de cargas, no cuenta lesiones. Stastny y cols. 2017, PLoS ONE 12(2):e0171632: pectoral y tríceps con actividad parecida, mayor que el deltoides anterior.",
+ "direction_extra": "Pronuncia siempre la z y la c de «haciendo», «diez», «vez», «ancho», «tríceps», «hacia» y «empieza» como en Madrid, con /θ/ en z, ce y ci. Tono de entrenador majo a las siete y media de la mañana: cercano, claro y con chispa, ritmo ágil.\n",
+ "scenes": [
+  {
+   "say": "Así te cargas el hombro haciendo press de banca.",
+   "sub": "Así te cargas *el hombro* haciendo *press de banca*.",
+   "kind": "toni",
+   "action": "bench",
+   "o": {
+    "period": 2.0,
+    "sweat": true,
+    "mark": false
+   },
+   "props": "bench",
+   "bg": "gym3",
+   "title": "ADIÓS, *HOMBRO*",
+   "titleSize": 120,
+   "tshadow": true,
+   "trans": "punch",
+   "ty": 800
+  },
+  {
+   "say": "Un estudio probó veintiuna formas de hacerlo y midió cuánta carga se come el hombro.",
+   "sub": "Un estudio probó *21 formas* de hacerlo y midió cuánta carga *se come el hombro*.",
+   "kind": "num",
+   "value": 21,
+   "unit": "FORMAS",
+   "label": "NOTEBOOM Y COLS. 2024",
+   "icon": "shoulder"
+  },
+  {
+   "say": "Primer fallo: agarrar la barra muy abierta. Como mucho, vez y media el ancho de tus hombros.",
+   "sub": "Primer fallo: agarrar la barra *muy abierta*. Como mucho, *vez y media* el ancho de tus hombros.",
+   "kind": "toni",
+   "action": "grip",
+   "o": {
+    "from": 2.1,
+    "to": 1.5,
+    "at": 2.6
+   },
+   "bg": "gym2",
+   "title": "1 · *CIERRA* EL AGARRE",
+   "titleSize": 96,
+   "tshadow": true,
+   "scale": 0.84,
+   "ty": 885
+  },
+  {
+   "say": "Segundo fallo: los hombros sueltos. Junta las escápulas, como si aplastaras un boli con la espalda.",
+   "sub": "Segundo fallo: los *hombros sueltos*. *Junta las escápulas,* como si aplastaras un boli con la espalda.",
+   "kind": "head",
+   "lines": [
+    "2 · JUNTA LAS",
+    "ESCÁPULAS"
+   ],
+   "coral": [
+    1
+   ],
+   "size": 150,
+   "icon": "back"
+  },
+  {
+   "say": "¿Y qué trabajas? Pecho y tríceps, casi a partes iguales.",
+   "sub": "¿Y qué trabajas? *Pecho y tríceps*, casi a partes iguales.",
+   "kind": "xray",
+   "mark": [
+    "chest",
+    "triceps"
+   ],
+   "title": "PECHO *Y* TRÍCEPS",
+   "titleSize": 100,
+   "label": "CASI IGUAL"
+  },
+  {
+   "say": "El hombro de delante ayuda, pero no manda.",
+   "sub": "El *hombro de delante* ayuda, pero no manda.",
+   "kind": "neq",
+   "left": "AYUDAR",
+   "right": "MANDAR",
+   "size": 120
+  },
+  {
+   "say": "Ahora sí: barra al pecho, sin rebotar, y empuja.",
+   "sub": "Ahora sí: *barra al pecho*, sin rebotar, y *empuja*.",
+   "kind": "toni",
+   "action": "bench",
+   "o": {
+    "period": 2.6
+   },
+   "props": "bench",
+   "bg": "gym",
+   "title": "SIN *REBOTAR*",
+   "titleSize": 120,
+   "tshadow": true,
+   "ty": 800
+  },
+  {
+   "say": "¿Cuánto levantas en banca? Sin mentir. Te leo.",
+   "sub": "¿Cuánto levantas en banca? *Sin mentir*. Te leo.",
+   "kind": "cta",
+   "l1": "SIN MENTIR",
+   "l2": "¿CUÁNTO EN BANCA?",
+   "size1": 150,
+   "size2": 76
+  }
+ ]
+}
