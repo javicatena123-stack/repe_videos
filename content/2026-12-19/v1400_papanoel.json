@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-19-papanoel",
+ "publish": "2026-12-19T14:00:00",
+ "familia": "curiosidad",
+ "formato": "friki",
+ "obra": "Papá Noel",
+ "documental": false,
+ "categoria": "curiosidad",
+ "gancho_tipo": "cifra",
+ "pilar": 8,
+ "ref": "Eurostat 2024: 25 % de los 19,5 millones de hogares españoles tienen niños ≈ 4,9 millones. Supuesto: 3 galletas María (6 g, 431 kcal/100 g) + 200 ml de leche semidesnatada (46 kcal/100 ml) = 170 kcal por casa. 4,875 M × 170 ≈ 827 millones de kcal = 2.000 kcal/día durante 1.132 años. Yanovski y cols. 2000, NEJM 342:861-867: 195 adultos de EE. UU., +0,37 kg de media en las fiestas.",
+ "direction_extra": "Pronuncia siempre la z y la c de «ochocientos», «cinco», «hacer», «cena», «navidades» y «cuatrocientos» como en Madrid, con /θ/ en z, ce y ci. Tono de colega friki que ha hecho la cuenta en una servilleta y flipa, ritmo ágil. La cifra de la primera frase es «ocho-cientos millones» (800 millones): después de «ochocientos» va directamente «millones», NUNCA digas «mil».\n",
+ "scenes": [
+  {
+   "say": "Papá Noel se come ochocientos millones de calorías en una noche. Solo en España.",
+   "sub": "Papá Noel se come *800 millones de calorías* en una noche. *Solo en España*.",
+   "kind": "curSanta",
+   "bg": "salon",
+   "title": "MILLONES *DE KCAL*",
+   "titleSize": 104,
+   "count": {
+    "at": 0.1,
+    "dur": 1.6,
+    "to": 800
+   },
+   "trans": "punch"
+  },
+  {
+   "say": "La cuenta: casi cinco millones de casas con niños, a tres galletas y un vaso de leche.",
+   "sub": "La cuenta: *casi 5 millones* de casas con niños, a *3 galletas y un vaso de leche*.",
+   "kind": "vs",
+   "a": {
+    "label": "CASAS CON NIÑOS",
+    "value": "4,9",
+    "unit": "MILLONES",
+    "icon": "house",
+    "white": true
+   },
+   "b": {
+    "label": "3 GALLETAS + LECHE",
+    "value": "170",
+    "unit": "KCAL",
+    "icon": "milk"
+   },
+   "bdelay": 2.7,
+   "adelay": 0.75
+  },
+  {
+   "say": "Es lo que comes tú en más de mil años.",
+   "sub": "Es lo que comes tú *en más de mil años*.",
+   "kind": "stamp",
+   "text": "+1.000 AÑOS",
+   "size": 180,
+   "bg": "speedlines",
+   "at": 1.25,
+   "pre": "TÚ *TARDAS*",
+   "presize": 170
+  },
+  {
+   "say": "¿Y tú, cuánto engordas en Navidad? De media, cuatrocientos gramos. En todas las fiestas.",
+   "sub": "¿Y tú, cuánto engordas en Navidad? De media, *400 gramos*. En *todas* las fiestas.",
+   "kind": "num",
+   "value": 400,
+   "unit": "G",
+   "label": "YANOVSKI Y COLS. 2000",
+   "icon": "plate",
+   "at": 2.5
+  },
+  {
+   "say": "Así que cena tranquilo, que una noche no te arruina nada.",
+   "sub": "Así que *cena tranquilo*, que una noche no te arruina nada.",
+   "kind": "curSanta",
+   "mode": "hat",
+   "action": "thumbsUp",
+   "bg": "salon",
+   "title": "CENA *TRANQUILO*",
+   "titleSize": 120
+  },
+  {
+   "say": "¿Qué le dejas tú a Papá Noel? Te leo.",
+   "sub": "¿Qué le dejas tú a *Papá Noel?* Te leo.",
+   "kind": "cta",
+   "l1": "TE LEO",
+   "l2": "¿QUÉ LE DEJAS TÚ?",
+   "size1": 150,
+   "size2": 76
+  }
+ ]
+}
