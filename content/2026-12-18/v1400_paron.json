@@ -1,0 +1,155 @@
+{
+ "id": "2026-12-18-paron",
+ "publish": "2026-12-18T14:00:00",
+ "familia": "divulgacion",
+ "formato": "mito vs realidad",
+ "documental": true,
+ "categoria": "variables de entrenamiento",
+ "gancho_tipo": "historia",
+ "pilar": 0,
+ "ref": "Halonen y cols. 2024, Scand J Med Sci Sports 34(10):e14739: 55 personas sin experiencia (terminan 42: 20 con parón y 22 seguidas); 10 semanas + 10 de parón + 10, o 20 seguidas; mismo resultado final en fuerza y tamaño; en 5 semanas de vuelta ya estaban en el nivel de antes (Univ. de Jyväskylä).",
+ "direction_extra": "Pronuncia siempre la z y la c de «diez», «veinte», «fuerza», «cinco», «empiezas», «cero» y «hacer» como en Madrid, con /θ/ en z, ce y ci. Tono de colega que te quita un peso de encima antes de las vacaciones, cercano y con guasa, ritmo ágil.\n",
+ "scenes": [
+  {
+   "say": "Dejaron el gym diez semanas. Y acabaron igual.",
+   "sub": "Dejaron el gym *diez semanas*. Y acabaron *igual*.",
+   "kind": "toni",
+   "action": "sleepy",
+   "o": {},
+   "bg": "sofa",
+   "title": "10 SEMANAS *SIN GYM*",
+   "titleSize": 110,
+   "tshadow": true,
+   "trans": "punch",
+   "scale": 1.0,
+   "ty": 880
+  },
+  {
+   "say": "Estudio finlandés, con cuarenta y dos novatos.",
+   "sub": "Estudio finlandés, con *42 novatos*.",
+   "kind": "num",
+   "value": 42,
+   "unit": "NOVATOS",
+   "label": "HALONEN Y COLS. 2024",
+   "icon": "flame"
+  },
+  {
+   "say": "Unos entrenaron veinte semanas seguidas. Los otros hicieron diez, pararon diez, y volvieron otras diez.",
+   "sub": "Unos entrenaron *20 semanas seguidas*. Los otros hicieron 10, *pararon 10*, y volvieron otras 10.",
+   "kind": "tracks",
+   "title": "MISMO *ENTRENO*",
+   "max": 30,
+   "rows": [
+    {
+     "label": "SIN PARAR",
+     "at": 0.15,
+     "blocks": [
+      {
+       "from": 10,
+       "to": 30,
+       "t": "20 SEMANAS"
+      }
+     ]
+    },
+    {
+     "label": "CON PARÓN",
+     "at": 2.3,
+     "blocks": [
+      {
+       "from": 0,
+       "to": 10,
+       "t": "10",
+       "coral": true,
+       "at": 2.8
+      },
+      {
+       "from": 10,
+       "to": 20,
+       "t": "PARÓN",
+       "rest": true,
+       "at": 3.6
+      },
+      {
+       "from": 20,
+       "to": 30,
+       "t": "10",
+       "coral": true,
+       "at": 4.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "¿Perdieron algo en el parón? Claro. Algo de músculo y algo de fuerza.",
+   "sub": "¿Perdieron algo en el parón? *Claro*. Algo de músculo y algo de fuerza.",
+   "kind": "toni",
+   "action": "cry",
+   "o": {},
+   "bg": "bedroom2",
+   "title": "SÍ, SE *PIERDE*",
+   "titleSize": 110,
+   "tshadow": true,
+   "scale": 1.0,
+   "ty": 880
+  },
+  {
+   "say": "Pero en cinco semanas ya estaban donde lo dejaron.",
+   "sub": "Pero en *cinco semanas* ya estaban *donde lo dejaron*.",
+   "kind": "num",
+   "value": 5,
+   "unit": "SEMANAS",
+   "label": "Y RECUPERADO",
+   "icon": "calendar"
+  },
+  {
+   "say": "Y al final, mismo músculo y misma fuerza que los que no pararon nunca.",
+   "sub": "Y al final, *mismo músculo* y *misma fuerza* que los que no pararon nunca.",
+   "kind": "invert",
+   "lines": [
+    "*MISMO* MÚSCULO",
+    "*MISMA* FUERZA"
+   ],
+   "size": 146,
+   "ats": [
+    0.95,
+    1.75
+   ]
+  },
+  {
+   "say": "Así que si estas Navidades paras dos semanas, respira. No empiezas de cero.",
+   "sub": "Así que si estas Navidades *paras dos semanas*, respira. *No empiezas de cero*.",
+   "kind": "toni",
+   "action": "thumbsUp",
+   "o": {},
+   "bg": "kitchen2",
+   "title": "*NO* EMPIEZAS DE CERO",
+   "titleSize": 96,
+   "tshadow": true,
+   "scale": 1.0,
+   "ty": 880
+  },
+  {
+   "say": "Eso sí, tío: vuelve. Que parar es facilísimo. Lo duro es el siete de enero.",
+   "sub": "Eso sí, tío: *vuelve*. Que parar es facilísimo. Lo duro es *el 7 de enero*.",
+   "kind": "toni",
+   "action": "run",
+   "o": {},
+   "bg": "gym2",
+   "title": "7 DE *ENERO*",
+   "titleSize": 130,
+   "tshadow": true,
+   "scale": 1.0,
+   "ty": 880
+  },
+  {
+   "say": "¿Tú paras en Navidad o no perdonas ni una? Te leo.",
+   "sub": "¿Tú *paras en Navidad* o no perdonas ni una? *Te leo*.",
+   "kind": "cta",
+   "l1": "TE LEO",
+   "l2": "¿PARAS EN NAVIDAD?",
+   "size1": 150,
+   "size2": 76
+  }
+ ]
+}
