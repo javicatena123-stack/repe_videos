@@ -2646,7 +2646,7 @@
   "tema": "Papá Noel se come 800 millones de kcal en una noche en España: 4,9 M de casas con niños × 170 kcal ≈ 827 M; en las fiestas se engordan 0,37 kg de media (Yanovski 2000)",
   "ref": "Eurostat 2024: 25 % de los 19,5 millones de hogares españoles tienen niños ≈ 4,9 millones. Supuesto: 3 galletas María (6 g, 431 kcal/100 g) + 200 ml de leche semidesnatada (46 kcal/100 ml) = 170 kcal por casa. 4,875 M × 170 ≈ 827 millones de kcal = 2.000 kcal/día durante 1.132 años. Yanovski y cols. 2000, NEJM 342:861-867: 195 adultos de EE. UU., +0,37 kg de media en las fiestas.",
   "voz": "gemini-3.8-flash-lite-tts/Achird",
-  "acento": "ES (1 pasada, gemini-4-hydrogen)",
+  "acento": "ES (2 pasadas: gemini-4-hydrogen y gemini-3.5-flash)",
   "timbre": 0.956,
   "verify": "todo bien (gemini-3.5-transcribe); la toma 1 decía «ochocientos mil millones» y se descartó",
   "duracion_s": 24.3,
