@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-23-rocky",
+ "publish": "2026-12-23T20:30:00",
+ "familia": "curiosidad",
+ "formato": "friki",
+ "obra": "Rocky",
+ "documental": false,
+ "categoria": "curiosidad",
+ "gancho_tipo": "validacion",
+ "pilar": 8,
+ "ref": "Fuchs y cols. 2022, J Nutr 152(11):2376-2386 (Maastricht), «Raw Eggs To Support Postexercise Recovery in Healthy Young Men: Did Rocky Get It Right or Wrong?»: 45 hombres jóvenes entrenados, tras una sesión de fuerza, 5 huevos crudos (~30 g de proteína), 5 cocidos o un desayuno control; los crudos subieron menos los aminoácidos esenciales en sangre, pero la síntesis de proteína muscular no fue distinta. Evenepoel y cols. 1998, J Nutr 128(10):1716-1722: digestibilidad de la proteína del huevo cocido ~91 % frente a ~51 % del crudo (5 personas). Riesgo de salmonela en el huevo crudo.",
+ "direction_extra": "Pronuncia siempre la z y la c de «cinco», «cocidos», «hacer», «ciencia», «aminoácidos», «hacía» y «cuécelos» como en Madrid, con /θ/ (θinco, coθidos, θienθia, aminoáθidos, cuéθelos), nunca con seseo. Tono de colega friki de Madrid que te cuenta una curiosidad de película con chispa y ritmo ágil.\n",
+ "scenes": [
+  {
+   "say": "Rocky se bebía cinco huevos crudos. Y la ciencia lo comprobó.",
+   "sub": "Rocky se bebía *cinco huevos crudos*. Y la ciencia *lo comprobó*.",
+   "kind": "num",
+   "value": 5,
+   "unit": "HUEVOS",
+   "label": "CRUDOS, DE UN TRAGO",
+   "icon": "egg",
+   "bg": "kitchen2",
+   "trans": "punch"
+  },
+  {
+   "say": "Un estudio de Maastricht se titula, literalmente: ¿Acertó Rocky o no?",
+   "sub": "Un estudio de Maastricht se titula, literalmente: *«¿Acertó Rocky o no?»*",
+   "kind": "toni",
+   "action": "think",
+   "bg": "lab",
+   "title": "«¿ACERTÓ *ROCKY*?»",
+   "titleSize": 104
+  },
+  {
+   "say": "Cuarenta y cinco chicos, después de entrenar: cinco huevos crudos o cinco cocidos.",
+   "sub": "*45 chicos*, después de entrenar: *5 huevos crudos* o *5 cocidos*.",
+   "kind": "chips",
+   "title": "45 CHICOS *TRAS ENTRENAR*",
+   "items": [
+    {
+     "icon": "glass",
+     "label": "5 CRUDOS",
+     "at": 2.22
+    },
+    {
+     "icon": "flame",
+     "label": "5 COCIDOS",
+     "at": 3.29
+    }
+   ],
+   "tick": false,
+   "top": 190,
+   "gap": 290
+  },
+  {
+   "say": "Con los crudos llegaban menos aminoácidos a la sangre, pero el músculo fabricó proteína igual.",
+   "sub": "Con los crudos llegaban *menos aminoácidos* a la sangre, pero el músculo fabricó proteína *igual*.",
+   "kind": "toni",
+   "action": "flexDouble",
+   "bg": "gym3",
+   "title": "EL MÚSCULO, *IGUAL*",
+   "titleSize": 104
+  },
+  {
+   "say": "Rocky no tiró la proteína. Aun así, cuécelos: el crudo puede llevar salmonela.",
+   "sub": "Rocky *no tiró la proteína*. Aun así, *cuécelos*: el crudo puede llevar *salmonela*.",
+   "kind": "toni",
+   "action": "nope",
+   "bg": "kitchen",
+   "title": "MEJOR, *COCIDOS*",
+   "titleSize": 104
+  },
+  {
+   "say": "¿Crudos, cocidos o en tortilla? Os leo.",
+   "sub": "¿Crudos, cocidos o *en tortilla*? *Os leo*.",
+   "kind": "cta",
+   "l1": "OS LEO",
+   "l2": "¿CRUDOS, COCIDOS O EN TORTILLA?",
+   "size1": 150,
+   "size2": 62
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": "2026-12-23-retro",
+ "publish": "2026-12-23T14:00:00",
+ "familia": "olla",
+ "formato": "ida de olla",
+ "variante": "epica",
+ "eje": "con_que",
+ "gancho_tipo": "absurdo",
+ "pilar": 8,
+ "documental": false,
+ "categoria": "idas de olla",
+ "ref": "Idea de Javier (banco 4.6). Ficha técnica de la JCB 3CX (retrocargadora mixta): peso operativo 7.887-8.320 kg (ISO 6016), motor diésel de 4,4 L; los motores diésel llevan bujías de calentamiento (precalentamiento), no de encendido; la maquinaria de obra lleva alarma de marcha atrás. «MK14» y «Xon» son inventados (no existe esa marca de maquinaria).",
+ "direction_extra": "Acento de Madrid muy marcado: z, ce y ci siempre con /θ/ («hacer» = «haθer», «dieciséis» = «dieθiséis», «encendido» = «enθendido», «Tercero» = «Terθero», «doce» = «doθe»), nunca con seseo. Tono de colega de Madrid que explica una locura completamente en serio, como un documental técnico, con energía y ritmo ágil. Medio segundo de silencio antes de «Pero lo peor».\n",
+ "scenes": [
+  {
+   "say": "Por qué no deberías hacer curl con dos retroexcavadoras de doble bujía.",
+   "sub": "Por qué no deberías hacer *curl con dos retroexcavadoras* de *doble bujía*.",
+   "kind": "ollaRetro",
+   "bg": "obra",
+   "title": "CURL CON *2 RETROS*",
+   "titleSize": 110,
+   "trans": "punch"
+  },
+  {
+   "say": "Primero: una mixta pesa unas ocho toneladas. Dos, dieciséis toneladas de curl.",
+   "sub": "Primero: una mixta pesa *unas 8 toneladas*. Dos, *16 toneladas de curl*.",
+   "kind": "ollaRetro",
+   "bg": "obra",
+   "kg": {
+    "at": 1.56,
+    "at2": 2.79
+   }
+  },
+  {
+   "say": "Segundo: ¿doble bujía? Es un diésel de cuatro coma cuatro litros: lleva bujías de calentamiento, no de encendido. Te han timado.",
+   "sub": "Segundo: ¿doble bujía? Es un *diésel de 4,4 litros*: lleva bujías de *calentamiento*, no de encendido. *Te han timado*.",
+   "kind": "ollaRetro",
+   "bg": "obra",
+   "plug": {
+    "at": 0.55,
+    "at2": 3.43
+   }
+  },
+  {
+   "say": "Tercero: cada repe, marcha atrás. Y pita. Todo el gimnasio mirando.",
+   "sub": "Tercero: cada repe, *marcha atrás*. Y *pita*. Todo el gimnasio mirando.",
+   "kind": "ollaRetro",
+   "bg": "obra",
+   "beep": {
+    "at": 0.54,
+    "every": 1.1
+   }
+  },
+  {
+   "say": "Pero lo peor es otro: encima balanceas la espalda.",
+   "sub": "Pero lo peor es otro: encima *balanceas la espalda*.",
+   "kind": "ollaRetro",
+   "bg": "obra",
+   "swing": {
+    "at": 1.2
+   }
+  },
+  {
+   "say": "¿Con qué no harías tú curl? Os leo.",
+   "sub": "¿Con qué no harías tú curl? *Os leo*.",
+   "kind": "ollaCta",
+   "l1": "OS LEO",
+   "l2": "¿CON QUÉ NO HARÍAS CURL?",
+   "size1": 150,
+   "size2": 66
+  }
+ ]
+}
