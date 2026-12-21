@@ -1,0 +1,74 @@
+{
+ "id": "2026-12-21-bombo",
+ "publish": "2026-12-21T20:30:00",
+ "familia": "olla",
+ "formato": "ida de olla",
+ "variante": "epica",
+ "eje": "con_que+momento",
+ "gancho_tipo": "absurdo",
+ "pilar": 8,
+ "ref": "Loterías y Apuestas del Estado (vía EFE y prensa, dic 2026): bombo grande de 2006, aleación de latón y bronce, 2,64 m de alto, unos 850 kg, esfera de 1,58 m de diámetro; 100.000 bolas de números de madera de boj, de 3 g y 18 mm (juego nuevo en 2026); sorteo el 22 de diciembre en el Teatro Real. 100.000 × 3 g = 300 kg.",
+ "direction_extra": "Acento de Madrid muy marcado: z, ce y ci siempre con /θ/ («hacer» = «haθer», «cien» = «θien», «ochocientos cincuenta» = «ochoθientos θincuenta», «bronce» = «bronθe», «Tercero» = «Terθero», «techo» y «serie» normales), nunca con seseo. Tono de colega de Madrid que explica una locura completamente en serio, como si fuera lo más normal del mundo, con energía y ritmo ágil. Medio segundo de silencio antes de «Pero lo peor».\n",
+ "scenes": [
+  {
+   "say": "Por qué no deberías hacer sentadillas dentro del bombo de la Lotería.",
+   "sub": "Por qué no deberías hacer *sentadillas dentro del bombo* de la *Lotería*.",
+   "kind": "ollaBombo",
+   "bg": "teatro",
+   "title": "SENTADILLAS *EN EL BOMBO*",
+   "titleSize": 104,
+   "trans": "punch"
+  },
+  {
+   "say": "Primero: pesa ochocientos cincuenta kilos de latón y bronce. Y gira contigo dentro.",
+   "sub": "Primero: pesa *850 kilos* de latón y bronce. Y *gira contigo dentro*.",
+   "kind": "ollaBombo",
+   "bg": "teatro",
+   "kg": {
+    "at": 1.1,
+    "to": 850
+   },
+   "spinAt": 3.6
+  },
+  {
+   "say": "Segundo: hay cien mil bolas de tres gramos. Trescientos kilos de bolas, tío.",
+   "sub": "Segundo: hay *100.000 bolas* de 3 gramos. *300 kilos de bolas*, tío.",
+   "kind": "ollaBombo",
+   "bg": "teatro",
+   "balls": {
+    "at": 1.1,
+    "at2": 3.05
+   },
+   "spin": 0.6
+  },
+  {
+   "say": "Tercero: la esfera mide un metro cincuenta y ocho. Subes y te das con el techo.",
+   "sub": "Tercero: la esfera mide *1,58 metros*. Subes y *te das con el techo*.",
+   "kind": "ollaBombo",
+   "bg": "teatro",
+   "bonk": {
+    "at": 3.55,
+    "panel": 1.3
+   }
+  },
+  {
+   "say": "Pero lo peor es otro: con tanta vuelta, ya no sabes por qué serie vas.",
+   "sub": "Pero lo peor es otro: con tanta vuelta, *ya no sabes por qué serie vas*.",
+   "kind": "ollaBombo",
+   "bg": "teatro",
+   "dizzy": {
+    "at": 2.1
+   },
+   "trans": "punch"
+  },
+  {
+   "say": "¿Dónde no harías tú sentadillas? Te leo.",
+   "sub": "¿Dónde no harías tú sentadillas? *Te leo*.",
+   "kind": "ollaCta",
+   "l1": "TE LEO",
+   "l2": "¿DÓNDE NO HARÍAS SENTADILLAS?",
+   "size1": 150,
+   "size2": 64
+  }
+ ]
+}

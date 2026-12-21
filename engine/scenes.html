@@ -1645,6 +1645,30 @@ KINDS.duelo=(p)=>{const T=window.RepeToni,S=p.scale||.8;const ttl=p.title?el(`<d
     const l=el(`<div class="anton" style="font-size:${r.size||76}px;line-height:1.02;color:${r.coral?CORAL:"#fff"};width:380px">${r.label.split("|").map(esc).join("<br>")}</div>`,`left:44px;top:${Y[i]-230}px;width:380px;transform-origin:0 50%`);return {b,it,l,sl:b.querySelector("[data-r=sl]"),r};});
   return t=>{popChars(tc,t,.02,.02,.25);R.forEach((q,i)=>{const a=q.r.at??i*.3;const k=easeOut((t-a)/.3);q.b.style.transform=`translateX(${(1080*(1-k)).toFixed(1)}px)`;q.l.style.transform=`scale(${Math.max(0,pop(t,a+.1,.3))})`;
     const ps=T.pose("benchv",Math.max(0,t-a),{down:q.r.down,up:q.r.up,mark:true,talk:false});q.it.set(ps);q.sl.setAttribute("opacity",q.r.coral&&ps._push?.9:0);});};};
+/* ---------- squatd + squatDuel (21 dic 2026) ----------
+   Toni squatd: sentadilla con profundidad a elegir. o.depth (1 = la de siempre, 0,64 = media), o.period, o.gl (multiplica el lima del glúteo)
+   squatDuel: dos Tonis de perfil en sentadilla, media contra completa.
+   p: a{label,deg,depth,at,coral}, b{...}, title, titleSize, period, scale */
+if(window.RepeToni){const T=window.RepeToni;TONI_EXTRA_VIEW.squatd="side";
+  T.actions.squatd=(t,o)=>{o=o||{};const per=o.period||2.4,dep=o.depth??1,e=T.ease.inOut;const k=(((t%per)+per)%per)/per;
+    const dn0=k<.45?e(k/.45):(k<.55?1:1-e((k-.55)/.45));const tg=dn0*dep;let lo=0,hi=1;for(let i=0;i<16;i++){const m=(lo+hi)/2;if(e(m)<tg)lo=m;else hi=m;}
+    const r=T.actions.squat(lo*.45*per,Object.assign({},o,{period:per}));r._dn=tg;if(o.gl!=null&&r.hl)r.hl=Object.assign({},r.hl,{glutes:Math.min(1,(r.hl.glutes||0)*o.gl)});return r;};}
+KINDS.squatDuel=(p)=>{const T=window.RepeToni,S=p.scale||.74,per=p.period||2.6;
+  const ttl=p.title?el(`<div class="anton" style="font-size:${p.titleSize||96}px;text-align:center;width:1040px">${p.title.split("*").map((x,i)=>i%2?`<span class="coral">${chars(x)}</span>`:chars(x)).join("")}</div>`,"left:20px;top:-14px;width:1040px"):null;const tc=ttl?[...ttl.querySelectorAll(".ch")]:[];
+  const side=[p.a||{},p.b||{}];const X=[270,810],GY=p.gy||800;
+  const box=el(`<svg width="1080" height="880" viewBox="0 0 1080 880" overflow="visible">
+    <rect x="16" y="${p.top||150}" width="508" height="${GY+40-(p.top||150)}" rx="34" fill="#1c1a20"/><rect x="556" y="${p.top||150}" width="508" height="${GY+40-(p.top||150)}" rx="34" fill="#1c1a20" stroke="${CORAL}" stroke-width="6" data-r="rb" opacity="0"/>
+    ${X.map((x,i)=>`<g data-r="p${i}"><line x1="${x-200}" x2="${x+200}" y1="${GY}" y2="${GY}" stroke="#3A3846" stroke-width="6"/><g transform="translate(${x-30} ${GY}) scale(${S})"><ellipse cx="40" cy="4" rx="170" ry="18" fill="#000" opacity=".45"/><g data-r="t${i}"></g></g></g>`).join("")}</svg>`,"left:0;top:0;width:1080px;height:880px");
+  const tn=[0,1].map(i=>{const it=T.create({view:"side",standalone:false});box.querySelector(`[data-r=t${i}]`).appendChild(it.g);return it;});
+  const pn=[0,1].map(i=>box.querySelector(`[data-r=p${i}]`));const rb=box.querySelector("[data-r=rb]");
+  const L=side.map((c,i)=>el(`<div style="width:500px;text-align:center"><div class="anton" style="font-size:${c.size||84}px;line-height:1;color:${c.coral?CORAL:"#fff"}">${chars(c.label||"")}</div><div class="anton" data-r="dg" style="font-size:118px;line-height:1.05;color:${c.coral?CORAL:"#fff"};opacity:0">${esc(c.deg||"")}</div></div>`,`left:${20+540*i}px;top:${(p.top||150)+26}px;width:500px;transform-origin:50% 0`));
+  const lc=L.map(l=>[...l.querySelectorAll(".ch")]),dg=L.map(l=>l.querySelector("[data-r=dg]"));
+  const ats=side.map((c,i)=>c.at??i*.45);
+  return t=>{if(ttl)popChars(tc,t,.02,.02,.25);side.forEach((c,i)=>{const a=ats[i],k=easeOut((t-a)/.32);pn[i].setAttribute("opacity",k>0?1:0);pn[i].setAttribute("transform",`translate(0 ${(260*(1-k)).toFixed(1)})`);
+      popChars(lc[i],t,a+.05,.03,.22);const ps=T.pose("squatd",Math.max(0,t-a),{depth:c.depth??1,period:per,talk:false,gl:c.gl,sweat:!!c.coral});tn[i].set(ps);
+      const dk=ps._dn/(c.depth||1);dg[i].style.opacity=t>a+.3?.35+.65*dk:0;dg[i].style.transform=`scale(${(1+.12*dk).toFixed(3)})`;});
+    rb.setAttribute("opacity",t>(ats[1]+.4)?.9:0);};};
+
 
 /* ---------- eggPile: Toni sepultado por una montaña de huevos que caen, con contador ----------
    p: n (130), dur (s que tarda en caer todo), pre (huevos ya caídos en el fotograma 0), title, titleSize, unit, action, o */
@@ -1786,6 +1810,86 @@ KINDS.ollaJupiter=(p)=>{const T=window.RepeToni,K="#1A1419",tx=p.tx??540,ty=p.ty
     C.forEach((g,i)=>{const sp=p.fall?(f?900+i%3*320:0):0;const bx=(i*263+60)%1080,by0=(i*197+80)%980;const y=f?((by0-f*f*500-f*sp*.5)%1500+1500)%1500-200:by0+10*Math.sin(t+i);const x=bx+(p.wind?-w*((t-wa)*700):26*Math.sin(t*.6+i));const xx=p.wind?((x+300)%1700+1700)%1700-300:x;g.setAttribute("transform",`translate(${xx.toFixed(0)} ${y.toFixed(0)}) scale(${f?`1 ${1+.5*fy}`:"1 1"})`);g.setAttribute("opacity",y>860?0:i<5?(f?.75:.34):(f?.5:(i%2?.0:.16)));});
     if(pk){const v=Math.round((p.kg.from||80)+((p.kg.to||200)-(p.kg.from||80))*heavy);const e=pk.querySelector("[data-r=v]");e.textContent=v+" KG";pk.style.transform=`translateX(-50%) scale(${Math.max(0,pop(t,.1,.3))*(1+.08*heavy*Math.exp(-Math.max(0,t-(p.kg.at??.8)-.8)*3))})`;}
     if(pf)pf.style.transform=`translateX(-50%) scale(${Math.max(0,pop(t,fa-.1,.3))}) rotate(${wob(t,.6,2)}deg)`;
+  };};
+
+
+/* ================================================================ IDAS DE OLLA
+   Épica 9 · «Sentadillas dentro del bombo de la Lotería de Navidad» (21 dic 2026)
+   bg "teatro" (escenario genérico: telón rojo, embocadura dorada, tarima de madera; sin logos)
+   kind ollaBombo: bombo genérico de latón (esfera de barras que gira sobre un eje horizontal, patas y manivela),
+     cien mil bolas de boj (las que se ven) dando vueltas abajo, Toni dentro en sentadilla.
+   p: title, titleSize, scale (tamaño del bombo, 1), ty, spin (vueltas/s, 0,35), top (cuánto se levanta Toni: 0 = de pie, .3 = nunca del todo),
+      kg {at,to,label} (panel «EL BOMBO PESA» que cuenta hasta 850 KG; a partir de spinAt gira más rápido),
+      spinAt (s en que acelera), balls {at} (panel «100.000 BOLAS × 3 G» que pasa a «= 300 KG» en at2 y lluvia de bolas),
+      bonk {at} (Toni se levanta y se da con el techo: estrellas, golpe y panel «ESFERA: 1,58 M»),
+      dizzy {at} (mareo: espiral y panel «SERIE ¿3? ¿4?»), period */
+BGS.teatro=()=>({far:`${bR(-60,-60,1200,BGHZ+60,"#3b0f16")}${[...Array(14)].map((_,i)=>bR(-60+i*90,-60,46,BGHZ+60,i%2?"#5a1620":"#4a121b")).join("")}
+   ${[...Array(14)].map((_,i)=>`<path d="M${-37+i*90} -60 V${BGHZ}" stroke="#2a0a10" stroke-width="10" opacity=".55"/>`).join("")}
+   <ellipse cx="540" cy="${BGHZ-90}" rx="430" ry="150" fill="#fff1cf" opacity=".10"/><ellipse cx="540" cy="${BGHZ-60}" rx="300" ry="90" fill="#fff1cf" opacity=".10"/>`,
+  mid:`<path d="M-80 -60 H250 C200 240 210 520 150 ${BGHZ+20} H-80 Z" fill="#7d1b26"/><path d="M-80 -60 H250 C200 240 210 520 150 ${BGHZ+20}" stroke="#a8323c" stroke-width="12" fill="none"/>
+   ${[0,1,2].map(k=>`<path d="M${-10+k*70} -60 C${-30+k*60} 300 ${-20+k*55} 600 ${-40+k*60} ${BGHZ+20}" stroke="#57121b" stroke-width="16" fill="none" opacity=".7"/>`).join("")}
+   <path d="M1160 -60 H830 C880 240 870 520 930 ${BGHZ+20} H1160 Z" fill="#7d1b26"/><path d="M1160 -60 H830 C880 240 870 520 930 ${BGHZ+20}" stroke="#a8323c" stroke-width="12" fill="none"/>
+   ${[0,1,2].map(k=>`<path d="M${1090-k*70} -60 C${1110-k*60} 300 ${1100-k*55} 600 ${1120-k*60} ${BGHZ+20}" stroke="#57121b" stroke-width="16" fill="none" opacity=".7"/>`).join("")}
+   <path d="M-60 -60 H1140 V120 C900 210 180 210 -60 120 Z" fill="#7d1b26"/><path d="M-60 120 C180 210 900 210 1140 120" stroke="#d9a93a" stroke-width="16" fill="none"/>
+   ${[...Array(11)].map((_,i)=>`<path d="M${-20+i*110} 150 q55 60 110 0" stroke="#d9a93a" stroke-width="7" fill="none" opacity=".8"/>`).join("")}`,
+  near:"",
+  floor:`<path d="M-60 ${BGHZ-30} H1140 V1980 H-60 Z" fill="#6b4529"/>${[...Array(12)].map((_,i)=>`<path d="M${540+(i-5.5)*70} ${BGHZ-30} L${540+(i-5.5)*260} 1980" stroke="#4f3220" stroke-width="5"/>`).join("")}
+   ${[0,1,2,3].map(i=>`<path d="M-60 ${BGHZ+20+i*i*40+i*30} H1140" stroke="#4f3220" stroke-width="4" opacity=".6"/>`).join("")}<path d="M-60 ${BGHZ-30} H1140" stroke="#d9a93a" stroke-width="9"/>`});
+if(window.RepeToni){const T=window.RepeToni;
+  T.actions.squatt=(t,o)=>{o=o||{};const per=o.period||2.4,top=o.top??0,e=T.ease.inOut;const k=(((t%per)+per)%per)/per;
+    const dn0=k<.45?e(k/.45):(k<.55?1:1-e((k-.55)/.45));const tg=top+(1-top)*dn0;let lo=0,hi=1;for(let i=0;i<16;i++){const m=(lo+hi)/2;if(e(m)<tg)lo=m;else hi=m;}
+    const r=T.actions.squat(lo*.45*per,Object.assign({},o,{period:per}));r._dn=tg;return r;};
+  TONI_EXTRA_VIEW.squatt="side";}
+KINDS.ollaBombo=(p)=>{const T=window.RepeToni,K="#1A1419",G="#d9a93a",GD="#9c7424",GL="#ffe08a";const S=p.scale||1,cx=540,cy=p.cy??470,R=300*S;const spin=p.spin??.35,per=p.period||2.4;
+  const NB=150;const B=[...Array(NB)].map((_,i)=>({a:(rnd(i+3)-.5)*2.3,r:R*(.55+.4*Math.sqrt(rnd(i+9))),f:i%7===0,ph:rnd(i+21)*6.28,c:["#f3e2bd","#e9d3a8","#dcc08e"][i%3]}));
+  const box=el(`<svg width="1080" height="1300" viewBox="0 0 1080 1300" overflow="visible">
+    <g data-r="st"><path d="M${cx-R*.62} ${cy+R*.6} L${cx-R*.95} ${cy+R+190} M${cx+R*.62} ${cy+R*.6} L${cx+R*.95} ${cy+R+190}" stroke="${K}" stroke-width="40" stroke-linecap="round"/><path d="M${cx-R*.62} ${cy+R*.6} L${cx-R*.95} ${cy+R+190} M${cx+R*.62} ${cy+R*.6} L${cx+R*.95} ${cy+R+190}" stroke="${G}" stroke-width="28" stroke-linecap="round"/>
+      <rect x="${cx-R*1.2}" y="${cy+R+176}" width="${R*2.4}" height="34" rx="14" fill="${GD}" stroke="${K}" stroke-width="7"/>
+      <circle cx="${cx-R-36}" cy="${cy}" r="30" fill="${G}" stroke="${K}" stroke-width="7"/><circle cx="${cx+R+36}" cy="${cy}" r="30" fill="${G}" stroke="${K}" stroke-width="7"/>
+      <g data-r="cr"><path d="M0 0 L0 -110 L60 -110" stroke="${K}" stroke-width="22" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 0 L0 -110 L60 -110" stroke="${GL}" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+    <circle cx="${cx}" cy="${cy}" r="${R}" fill="#1b1410" opacity=".55"/>
+    <g data-r="bk">${[0,1,2,3].map(i=>`<ellipse data-m="${i}" cx="${cx}" cy="${cy}" rx="${R}" ry="${R}" fill="none" stroke="${GD}" stroke-width="10" opacity=".7"/>`).join("")}</g>
+    <g data-r="bl">${B.map((b,i)=>`<g data-b="${i}"><circle r="${10*S}" fill="${b.c}" stroke="${K}" stroke-width="3"/><circle r="${2.6*S}" cx="${-3*S}" cy="${-3*S}" fill="#fff" opacity=".7"/></g>`).join("")}</g>
+    <g data-r="tw"><g data-r="tn"></g></g>
+    <g data-r="st2">${[...Array(5)].map((_,i)=>`<path data-s="${i}" d="M0 -26 L7 -8 L26 -8 L11 4 L17 24 L0 12 L-17 24 L-11 4 L-26 -8 L-7 -8 Z" fill="${GL}" stroke="${K}" stroke-width="4" opacity="0"/>`).join("")}</g>
+    <g data-r="sp" opacity="0"><path d="M0 0 m-6 0 a6 6 0 1 1 12 0 a12 12 0 1 1 -24 0 a18 18 0 1 1 36 0 a24 24 0 1 1 -48 0" stroke="${CORAL}" stroke-width="7" fill="none"/></g>
+    <g data-r="fr">${[...Array(7)].map((_,i)=>`<path data-v="${i}" d="M${cx} ${cy-R} V${cy+R}" stroke="${G}" stroke-width="11" fill="none" stroke-linecap="round"/>`).join("")}
+      ${[0,1,2,3].map(i=>`<ellipse data-f="${i}" cx="${cx}" cy="${cy}" rx="${R}" ry="${R}" fill="none" stroke="${G}" stroke-width="12"/>`).join("")}
+      <circle cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="${K}" stroke-width="26"/><circle cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="${G}" stroke-width="16"/><circle cx="${cx}" cy="${cy}" r="${R-10}" fill="none" stroke="${GL}" stroke-width="4" opacity=".7"/>
+      <path d="M${cx-R*.5} ${cy-R*.72} q${R*.3} -${R*.16} ${R*.62} -${R*.08}" stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round" opacity=".55"/>
+      <rect x="${cx-48}" y="${cy-R-40}" width="96" height="44" rx="12" fill="${G}" stroke="${K}" stroke-width="7"/></g>
+    <g data-r="rn">${[...Array(16)].map((_,i)=>`<g data-q="${i}" opacity="0"><circle r="12" fill="#f3e2bd" stroke="${K}" stroke-width="3"/></g>`).join("")}</g></svg>`,"left:0;top:0;width:1080px;height:1300px;pointer-events:none");
+  const q=k=>box.querySelector(`[data-r=${k}]`);const it=T.create({view:"side",standalone:false});q("tn").appendChild(it.g);
+  const M=[...box.querySelectorAll("[data-m]")],F=[...box.querySelectorAll("[data-f]")],V=[...box.querySelectorAll("[data-v]")],Bn=[...box.querySelectorAll("[data-b]")],St=[...box.querySelectorAll("[data-s]")],Rn=[...box.querySelectorAll("[data-q]")];
+  const ttl=p.title?el(`<div class="anton" style="font-size:${p.titleSize||96}px;text-align:center;width:1040px;text-shadow:0 5px 0 rgba(17,16,19,.9),0 0 26px rgba(17,16,19,.85)">${p.title.split("*").map((x,i)=>i%2?`<span class="coral">${chars(x)}</span>`:chars(x)).join("")}</div>`,"left:20px;top:-14px;width:1040px"):null;const tc=ttl?[...ttl.querySelectorAll(".ch")]:[];
+  const pn=(lab,val)=>el(`<div style="background:#111013;border:6px solid #fff;border-radius:26px;padding:6px 36px 12px;text-align:center"><div class="lbl" data-r="l" style="font-size:36px;color:#cfcad5;white-space:nowrap">${esc(lab)}</div><div class="anton coral" data-r="v" style="font-size:100px;line-height:1.05;white-space:nowrap">${esc(val)}</div></div>`,`left:50%;top:-24px;transform-origin:50% 50%`);
+  const pk=p.kg?pn(p.kg.label||"EL BOMBO PESA","0 KG"):null,pb=p.balls?pn("100.000 BOLAS × 3 G","= ?"):null,pe=p.bonk?pn("LA ESFERA MIDE","1,58 M"):null,pd=p.dizzy?pn("¿VAS POR LA SERIE…","¿3? ¿4?"):null;
+  const spA=p.spinAt??1e9;if(p.bonk)for(let k=0;k<6;k++)shake(p.bonk.at+k*per,.28,16);if(p.balls)shake((p.balls.at2??p.balls.at+1.2),.35,14);if(p.kg)shake((p.kg.at??.6)+.9,.4,18);
+  const tilt=t=>p.dizzy?Math.max(0,t-p.dizzy.at):0;
+  return t=>{if(ttl)popChars(tc,t,.02,.018,.25);
+    const sp=spin*(1+2.2*clamp((t-spA)/.6))+(p.dizzy?1.6*clamp(tilt(t)/.6):0);const ph=t*sp*2*Math.PI+(t>spA?0:0);
+    M.forEach((m,i)=>{const c=Math.cos(ph+i*Math.PI/4);m.setAttribute("ry",(R*Math.abs(c)).toFixed(1));m.setAttribute("opacity",(.25+.5*Math.abs(Math.sin(ph+i*Math.PI/4))).toFixed(2));});
+    F.forEach((m,i)=>{const c=Math.cos(ph+i*Math.PI/4+Math.PI/8);m.setAttribute("ry",(R*Math.abs(c)).toFixed(1));m.setAttribute("stroke-width",(6+8*Math.abs(c)).toFixed(1));});
+    V.forEach((v,i)=>{const x=cx+R*Math.sin(-1.2+i*.4);const h=Math.sqrt(Math.max(0,R*R-(x-cx)*(x-cx)));v.setAttribute("d",`M${x.toFixed(1)} ${(cy-h).toFixed(1)} V${(cy+h).toFixed(1)}`);v.setAttribute("opacity",.55);});
+    q("cr").setAttribute("transform",`translate(${cx+R+36} ${cy}) rotate(${(ph*180/Math.PI).toFixed(1)})`);
+    const lift=.25+.2*clamp((t-spA)/.6);
+    B.forEach((b,i)=>{let a=b.a+lift*Math.sin(ph*.5+b.ph)+(b.f?((ph+b.ph)%6.28)*.9:0);let r=b.r;if(b.f){const u=((ph+b.ph)%6.28)/6.28;a=-1.2+2.4*u;r=R*(.85-.6*Math.sin(u*Math.PI));}
+      const x=cx+r*Math.sin(a),y=cy+r*Math.cos(a);Bn[i].setAttribute("transform",`translate(${x.toFixed(1)} ${y.toFixed(1)})`);});
+    // Toni dentro
+    const bk=p.bonk?p.bonk.at:1e9;const top0=p.top??.42;const top=p.bonk?top0*clamp((bk-t)/.45):top0;
+    const ps=T.pose("squatt",p.bonk?t-bk+per*4:t,{period:per,top,talk:false,sweat:true});
+    const dz=tilt(t);if(dz>0){ps.face={mouth:"O",open:.8,brows:"up",look:[Math.sin(t*9),Math.cos(t*9)*.6],blink:0};}
+    else if(t>=bk&&ps._dn<.18){ps.face={mouth:"O",open:1,brows:"up",look:[0,-1],blink:0};}
+    it.set(ps);const tS=(p.tscale??1.0)*S;const ft=cy+R-18;q("tw").setAttribute("transform",`translate(${cx-16} ${ft.toFixed(1)}) rotate(${(dz>0?9*Math.sin(t*5):2*Math.sin(ph*.5)).toFixed(2)} 0 -260) scale(${tS})`);
+    // golpe con el techo
+    const hit=t>=bk&&ps._dn<.12;St.forEach((s,i)=>{if(!hit&&!(t>=bk&&ps._dn<.3)){s.setAttribute("opacity",0);return;}const a=t*4+i*1.256;s.setAttribute("opacity",hit?1:.0);s.setAttribute("transform",`translate(${(cx-10+70*Math.cos(a)).toFixed(0)} ${(cy-R+30+22*Math.sin(a)).toFixed(0)}) scale(${(1.3+.4*Math.sin(t*20+i)).toFixed(2)})`);});
+    q("sp").setAttribute("opacity",dz>0?1:0);q("sp").setAttribute("transform",`translate(${cx+40} ${cy-R*.2}) rotate(${(t*600)%360}) scale(1.6)`);
+    // lluvia de bolas
+    if(p.balls){const a2=p.balls.at2??p.balls.at+1.2;Rn.forEach((g,i)=>{const s0=a2+i*.05,k=t-s0;if(k<0){g.setAttribute("opacity",0);return;}const x=cx-R*.7+((i*97)%140)/140*R*1.4,y=-60+k*k*2600;g.setAttribute("opacity",y<cy+R*.6?1:0);g.setAttribute("transform",`translate(${x.toFixed(0)} ${y.toFixed(0)})`);});}
+    if(pk){const a=p.kg.at??.6;const v=Math.round((p.kg.to||850)*easeOut((t-a)/.9));pk.querySelector("[data-r=v]").textContent=Math.max(0,v)+" KG";pk.style.transform=`translateX(-50%) scale(${Math.max(0,pop(t,a-.1,.3))}) rotate(${(t>a+.9?1.4*Math.sin(t*31)*Math.exp(-(t-a-.9)*4):0).toFixed(2)}deg)`;}
+    if(pb){const a=p.balls.at,a2=p.balls.at2??a+1.2;pb.querySelector("[data-r=v]").textContent=t<a2?"100.000 × 3 G":"= 300 KG";pb.querySelector("[data-r=l]").textContent=t<a2?"LAS BOLAS":"DE BOLAS GIRANDO CONTIGO";pb.style.transform=`translateX(-50%) scale(${Math.max(0,pop(t,a-.1,.3))*(t>a2?1+.1*Math.exp(-(t-a2)*5):1)})`;}
+    if(pe){pe.style.transform=`translateX(-50%) scale(${Math.max(0,pop(t,(p.bonk.panel??.2)-.1,.3))})`;}
+    if(pd){pd.style.transform=`translateX(-50%) scale(${Math.max(0,pop(t,p.dizzy.at-.1,.3))}) rotate(${(4*Math.sin(t*6)).toFixed(2)}deg)`;}
   };};
 
 /* ================================================================ CURIOSIDADES · Papá Noel (17 dic 2026)
