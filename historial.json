@@ -2878,5 +2878,155 @@
   "pregunta": "¿Cuántas flexiones seguidas hacéis? 👇",
   "pregunta_tipo": "reto",
   "metricool": {}
+ },
+ {
+  "id": "2026-12-22-phelps",
+  "publish": "2026-12-22T14:00:00",
+  "familia": "curiosidad",
+  "formato": "curiosidad",
+  "documental": false,
+  "categoria": "curiosidad",
+  "gancho_tipo": "correccion",
+  "pilar": 8,
+  "ref": "Olympics.com (COI): Phelps entrenaba 5-6 h al día en la piscina, en dos sesiones, y comía 8.000-10.000 kcal; en su autobiografía «No Limits» desmintió las 12.000 («quizá entre ocho y diez mil»). NBC 2008: «me dijeron que tenía que comer entre ocho y diez mil calorías al día». La cifra de 12.000 corrió en la prensa durante los Juegos de Pekín 2008.",
+  "tema": "Las 12.000 kcal de Phelps son un bulo de Pekín 2008: él dijo 8.000-10.000 y nadaba 5-6 h al día",
+  "voz": "gemini-3.8-flash-tts/Achird",
+  "acento": "ES (gemini-3-flash-preview)",
+  "timbre": 0.946,
+  "verify": "cortes por silencios y transcripción (Gemini sin cupo para verify)",
+  "duracion_s": 22.07,
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-22_1400_phelps.mp4",
+  "visuales": [
+   "toni shock (bg kitchen)",
+   "stamp",
+   "vs",
+   "clock",
+   "toni point (bg super)",
+   "cta"
+  ],
+  "estrenos": [
+   "fondo super (primer uso)",
+   "rescates: fondo kitchen, clock, toni shock, toni point"
+  ],
+  "pregunta": "¿Tú te habías creído lo de las 12.000? Confiesa 😅👇",
+  "pregunta_tipo": "confesion",
+  "metricool": {
+   "instagram": 478737742,
+   "tiktok": 478737793,
+   "youtube": 478737821,
+   "threads": 478737853,
+   "facebook": 478737873
+  }
+ },
+ {
+  "id": "2026-12-22-inclinado",
+  "publish": "2026-12-22T20:30:00",
+  "familia": "divulgacion",
+  "formato": "análisis de un ejercicio",
+  "documental": true,
+  "categoria": "técnica",
+  "gancho_tipo": "acusacion",
+  "pilar": 1,
+  "ref": "Rodríguez-Ridao, Antequera-Vique, Martín-Fuentes y Muyor 2020 (Universidad de Almería), Int J Environ Res Public Health 17(19):7339. 30 adultos entrenados, press de banca al 60 % del 1RM con el banco a 0°, 15°, 30°, 45° y 60°, EMG: la porción superior del pectoral, máxima a 30°; la media y la inferior, más en plano; el deltoides anterior, máximo a 60°; por encima de 45° sube el deltoides y baja el pectoral; tríceps, parecido en todas. Viral de referencia: @sandowlabs (Instagram, 382,8K), «press plano o inclinado».",
+  "tema": "Ángulo del press inclinado: el pecho de arriba se activa más a 30°; por encima de 45° manda el hombro (Rodríguez-Ridao 2020, Univ. de Almería)",
+  "voz": "gemini-3.8-flash-tts/Achird",
+  "acento": "ES (gemini-3-flash-preview)",
+  "timbre": 0.95,
+  "verify": "cortes por silencios y transcripción",
+  "duracion_s": 31.23,
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-22_2030_inclinado.mp4",
+  "visuales": [
+   "incline (bg gym2)",
+   "paper",
+   "incline",
+   "invert",
+   "toni bench (bg gym3)",
+   "toni press (bg gym)",
+   "head",
+   "neq",
+   "incline",
+   "cta"
+  ],
+  "estrenos": [
+   "incline (banco inclinado con transportador)",
+   "toni benchi"
+  ],
+  "pregunta": "¿Plano o inclinado: con cuál empiezas el día de pecho? 👇",
+  "pregunta_tipo": "eleccion",
+  "metricool": {
+   "instagram": 478738598,
+   "tiktok": 478738633,
+   "youtube": 478738678,
+   "threads": 478738708,
+   "facebook": 478738749
+  }
+ },
+ {
+  "id": "2026-12-23-retro",
+  "publish": "2026-12-23T14:00:00",
+  "familia": "olla",
+  "formato": "ida de olla",
+  "variante": "epica",
+  "eje": "con_que",
+  "gancho_tipo": "absurdo",
+  "pilar": 8,
+  "documental": false,
+  "categoria": "idas de olla",
+  "ref": "Idea de Javier (banco 4.6). Ficha técnica de la JCB 3CX (retrocargadora mixta): peso operativo 7.887-8.320 kg (ISO 6016), motor diésel de 4,4 L; los motores diésel llevan bujías de calentamiento (precalentamiento), no de encendido; la maquinaria de obra lleva alarma de marcha atrás. «MK14» y «Xon» son inventados (no existe esa marca de maquinaria).",
+  "tema": "Por qué no deberías hacer curl con dos retroexcavadoras de doble bujía (idea de Javier): 8 t cada una, diésel con bujías de calentamiento, pitido de marcha atrás; giro: balanceas la espalda",
+  "voz": "gemini-3.8-flash-tts/Achird (pausas comprimidas)",
+  "acento": "pendiente: sin cupo de Gemini el 21 dic; se comprueba el 22 dic a las 09:20",
+  "timbre": 0.96,
+  "duracion_s": 24.54,
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-23_1400_retro.mp4",
+  "visuales": [
+   "ollaRetro (bg obra)",
+   "ollaRetro (bg obra)",
+   "ollaRetro (bg obra)",
+   "ollaRetro (bg obra)",
+   "ollaRetro (bg obra)",
+   "ollaCta"
+  ],
+  "estrenos": [
+   "fondo obra",
+   "ollaRetro"
+  ],
+  "pregunta": "¿Cuál es la máquina más rara que has visto en un gimnasio? 👇",
+  "pregunta_tipo": "absurda",
+  "estado": "sin programar hasta pasar el control de acento",
+  "metricool": {}
+ },
+ {
+  "id": "2026-12-23-rocky",
+  "publish": "2026-12-23T20:30:00",
+  "familia": "curiosidad",
+  "formato": "friki",
+  "obra": "Rocky",
+  "documental": false,
+  "categoria": "curiosidad",
+  "gancho_tipo": "validacion",
+  "pilar": 8,
+  "ref": "Fuchs y cols. 2022, J Nutr 152(11):2376-2386 (Maastricht), «Raw Eggs To Support Postexercise Recovery in Healthy Young Men: Did Rocky Get It Right or Wrong?»: 45 hombres jóvenes entrenados, tras una sesión de fuerza, 5 huevos crudos (~30 g de proteína), 5 cocidos o un desayuno control; los crudos subieron menos los aminoácidos esenciales en sangre, pero la síntesis de proteína muscular no fue distinta. Evenepoel y cols. 1998, J Nutr 128(10):1716-1722: digestibilidad de la proteína del huevo cocido ~91 % frente a ~51 % del crudo (5 personas). Riesgo de salmonela en el huevo crudo.",
+  "tema": "Rocky y los huevos crudos: el estudio «¿Acertó Rocky o no?» (Fuchs 2022): menos aminoácidos en sangre, misma síntesis de proteína muscular; cuécelos por la salmonela",
+  "voz": "gemini-3.8-flash-tts/Achird (pausas comprimidas y atempo 1,03)",
+  "acento": "pendiente: sin cupo de Gemini el 21 dic; se comprueba el 22 dic a las 09:20",
+  "timbre": 0.943,
+  "duracion_s": 24.97,
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-23_2030_rocky.mp4",
+  "visuales": [
+   "num egg (bg kitchen2)",
+   "toni think (bg lab)",
+   "chips",
+   "toni flexDouble (bg gym3)",
+   "toni nope (bg kitchen)",
+   "cta"
+  ],
+  "estrenos": [
+   "rescates: toni think, toni nope, fondo kitchen2"
+  ],
+  "pregunta": "¿Qué película de entrenamiento te pone las pilas para ir al gym? 🎬👇",
+  "pregunta_tipo": "favorito",
+  "estado": "sin programar hasta pasar el control de acento",
+  "metricool": {}
  }
 ]
