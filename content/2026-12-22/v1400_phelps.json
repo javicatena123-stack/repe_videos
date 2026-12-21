@@ -1,0 +1,80 @@
+{
+ "id": "2026-12-22-phelps",
+ "publish": "2026-12-22T14:00:00",
+ "familia": "curiosidad",
+ "formato": "curiosidad",
+ "documental": false,
+ "categoria": "curiosidad",
+ "gancho_tipo": "correccion",
+ "pilar": 8,
+ "ref": "Olympics.com (COI): Phelps entrenaba 5-6 h al día en la piscina, en dos sesiones, y comía 8.000-10.000 kcal; en su autobiografía «No Limits» desmintió las 12.000 («quizá entre ocho y diez mil»). NBC 2008: «me dijeron que tenía que comer entre ocho y diez mil calorías al día». La cifra de 12.000 corrió en la prensa durante los Juegos de Pekín 2008.",
+ "direction_extra": "Pronuncia siempre la z y la c de «cifra», «diez», «cinco» y «hacer» como en Madrid, con /θ/ (diez = «dieθ», cinco = «θinco»), nunca con seseo. Tono de colega de Madrid que desmonta un bulo con chispa, ritmo ágil. «Dos mil ocho» es un año.\n",
+ "scenes": [
+  {
+   "say": "Phelps nunca se comió doce mil calorías al día. Lo dijo él.",
+   "sub": "Phelps *nunca* se comió *12.000 calorías* al día. Lo dijo él.",
+   "kind": "toni",
+   "action": "shock",
+   "bg": "kitchen",
+   "title": "LAS *12.000 KCAL* DE PHELPS",
+   "titleSize": 92,
+   "trans": "punch"
+  },
+  {
+   "say": "Era el bulo de Pekín dos mil ocho.",
+   "sub": "Era el *bulo* de Pekín 2008.",
+   "kind": "stamp",
+   "text": "BULO",
+   "size": 220,
+   "pre": "PEKÍN|2008",
+   "presize": 150,
+   "at": 0.9
+  },
+  {
+   "say": "En su autobiografía lo desmintió: entre ocho mil y diez mil.",
+   "sub": "En su autobiografía lo desmintió: *entre 8.000 y 10.000*.",
+   "kind": "vs",
+   "a": {
+    "label": "SE DIJO",
+    "value": "12.000",
+    "unit": "KCAL",
+    "icon": "plate",
+    "white": true
+   },
+   "b": {
+    "label": "SEGÚN ÉL",
+    "value": "8-10",
+    "unit": "MIL KCAL",
+    "icon": "drumstick"
+   },
+   "bdelay": 1.6
+  },
+  {
+   "say": "Para eso nadaba cinco o seis horas al día.",
+   "sub": "Para eso nadaba *5 o 6 horas* al día.",
+   "kind": "clock",
+   "hours": 6,
+   "full": 24,
+   "text": "5-6 H",
+   "label": "EN LA PISCINA, CADA DÍA"
+  },
+  {
+   "say": "Así que, tío, no copies su dieta: come según lo que gastas tú.",
+   "sub": "Así que, tío, *no copies su dieta*: come según lo que *gastas tú*.",
+   "kind": "toni",
+   "action": "point",
+   "bg": "super",
+   "title": "TU GASTO, *NO EL SUYO*",
+   "titleSize": 100
+  },
+  {
+   "say": "¿Qué bulo del deporte desmontamos ahora? Os leo.",
+   "sub": "¿Qué *bulo del deporte* desmontamos ahora? *Os leo*.",
+   "kind": "cta",
+   "l1": "OS LEO",
+   "l2": "¿QUÉ BULO DESMONTAMOS?",
+   "size1": 150,
+   "size2": 74
+  }
+ ]
+}

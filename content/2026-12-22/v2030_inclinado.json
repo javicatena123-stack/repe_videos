@@ -1,0 +1,141 @@
+{
+ "id": "2026-12-22-inclinado",
+ "publish": "2026-12-22T20:30:00",
+ "familia": "divulgacion",
+ "formato": "análisis de un ejercicio",
+ "documental": true,
+ "categoria": "técnica",
+ "gancho_tipo": "acusacion",
+ "pilar": 1,
+ "ref": "Rodríguez-Ridao, Antequera-Vique, Martín-Fuentes y Muyor 2020 (Universidad de Almería), Int J Environ Res Public Health 17(19):7339. 30 adultos entrenados, press de banca al 60 % del 1RM con el banco a 0°, 15°, 30°, 45° y 60°, EMG: la porción superior del pectoral, máxima a 30°; la media y la inferior, más en plano; el deltoides anterior, máximo a 60°; por encima de 45° sube el deltoides y baja el pectoral; tríceps, parecido en todas. Viral de referencia: @sandowlabs (Instagram, 382,8K), «press plano o inclinado».",
+ "direction_extra": "Pronuncia siempre la z y la c de «treinta», «cero», «cinco», «quince», «hacen», «inclinaciones», «actividad» y «crece» como en Madrid, con /θ/ (θero, θinco, quinθe, inclinaθiones, creθe), nunca con seseo. Tono de colega de Madrid que te corrige la técnica con un estudio, con chispa y ritmo ágil.\n",
+ "scenes": [
+  {
+   "say": "Tío, tu banco inclinado está demasiado alto.",
+   "sub": "Tío, tu banco inclinado está *demasiado alto*.",
+   "kind": "incline",
+   "deg": 60,
+   "tx": 600,
+   "mark": "auto",
+   "bg": "gym2",
+   "title": "TU BANCO, *DEMASIADO ALTO*",
+   "titleSize": 92,
+   "trans": "punch"
+  },
+  {
+   "say": "En la Universidad de Almería midieron a treinta personas entrenadas haciendo press de banca.",
+   "sub": "En la *Universidad de Almería* midieron a *30 personas entrenadas* haciendo press de banca.",
+   "kind": "paper",
+   "title": "ESTUDIO",
+   "source": "RODRÍGUEZ-RIDAO Y COLS. · UNIV. DE ALMERÍA",
+   "stamp": "2020",
+   "rows": [
+    {
+     "v": "30",
+     "l": "PERSONAS ENTRENADAS",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "say": "Con el banco a cero, quince, treinta, cuarenta y cinco y sesenta grados.",
+   "sub": "Con el banco a *0, 15, 30, 45 y 60 grados*.",
+   "kind": "incline",
+   "steps": [
+    {
+     "deg": 0,
+     "at": 0
+    },
+    {
+     "deg": 15,
+     "at": 0.9
+    },
+    {
+     "deg": 30,
+     "at": 1.5
+    },
+    {
+     "deg": 45,
+     "at": 2.1
+    },
+    {
+     "deg": 60,
+     "at": 2.9
+    }
+   ]
+  },
+  {
+   "say": "La parte de arriba del pecho se activó más a treinta grados.",
+   "sub": "La parte de arriba del pecho se activó más a *30 grados*.",
+   "kind": "invert",
+   "lines": [
+    "PECHO DE ARRIBA:",
+    "*30 GRADOS*"
+   ],
+   "size": 130
+  },
+  {
+   "say": "En plano trabajaban más la parte media y la de abajo.",
+   "sub": "En plano trabajaban más la parte *media* y la de *abajo*.",
+   "kind": "toni",
+   "action": "bench",
+   "props": "bench",
+   "bg": "gym3",
+   "mark": "chest",
+   "label": "PLANO: MEDIO Y ABAJO",
+   "ty": 660,
+   "labelLeft": 50,
+   "labelTop": 230
+  },
+  {
+   "say": "Y a partir de cuarenta y cinco, manda el hombro y el pecho trabaja menos.",
+   "sub": "Y a partir de *45*, manda el *hombro* y el pecho trabaja menos.",
+   "kind": "toni",
+   "action": "press",
+   "bg": "gym",
+   "mark": "delts",
+   "label": "HOMBRO"
+  },
+  {
+   "say": "El tríceps, igual en todos.",
+   "sub": "El tríceps, *igual* en todos.",
+   "kind": "head",
+   "lines": [
+    "TRÍCEPS:",
+    "IGUAL"
+   ],
+   "coral": [
+    1
+   ],
+   "mark": "check"
+  },
+  {
+   "say": "Ojo, esto mide actividad, no cuánto crece el músculo.",
+   "sub": "Ojo, esto mide *actividad*, no cuánto *crece* el músculo.",
+   "kind": "neq",
+   "left": "ACTIVIDAD",
+   "right": "CRECER"
+  },
+  {
+   "say": "Así que, para el pecho de arriba, pon el banco a unos treinta grados. No hasta arriba.",
+   "sub": "Así que, para el pecho de arriba, pon el banco a *unos 30 grados*. *No hasta arriba*.",
+   "kind": "incline",
+   "deg": 30,
+   "best": 30,
+   "bestAt": 0.3,
+   "label": "PECHO DE ARRIBA",
+   "labelAt": 0.5,
+   "title": "UNOS *30°*",
+   "mark": "chest"
+  },
+  {
+   "say": "¿A qué altura tenéis vosotros el banco? Os leo.",
+   "sub": "¿A qué altura tenéis vosotros *el banco*? *Os leo*.",
+   "kind": "cta",
+   "l1": "OS LEO",
+   "l2": "¿A QUÉ ALTURA LO TENÉIS?",
+   "size1": 150,
+   "size2": 70
+  }
+ ]
+}
