@@ -1,0 +1,137 @@
+{
+ "id": "2026-12-22-flexiones",
+ "publish": "2026-12-22T07:30:00",
+ "familia": "divulgacion",
+ "formato": "técnica de un ejercicio",
+ "documental": true,
+ "categoria": "técnica",
+ "pilar": 7,
+ "gancho_tipo": "contradiccion",
+ "ref": "Cogley y cols. 2005, J Strength Cond Res 19(3):628-633: 40 personas (11 hombres y 29 mujeres), flexiones con 3 anchos de manos; con las manos juntas, más actividad eléctrica (EMG) en pectoral mayor y tríceps que con las manos abiertas. Marcolin y cols. 2015, J Athl Train: lo mismo con 12 músculos. Es actividad, no crecimiento.",
+ "direction_extra": "Acento de Madrid muy marcado. Tono de colega de Madrid que te desmonta un mito del gym con un estudio, con chispa y ritmo ágil.\n",
+ "scenes": [
+  {
+   "say": "Abrir mucho las manos en las flexiones no te da más pecho.",
+   "sub": "Abrir mucho las manos en las flexiones *no te da más pecho*.",
+   "kind": "toni",
+   "action": "pushup",
+   "o": {
+    "period": 1.5
+   },
+   "bg": "gym3",
+   "title": "¿MANOS *ABIERTAS*?",
+   "titleSize": 128,
+   "tshadow": true,
+   "trans": "punch",
+   "scale": 0.9,
+   "ty": 840
+  },
+  {
+   "say": "En un estudio, cuarenta personas hicieron flexiones con las manos en tres anchos distintos, con electrodos en el pecho y en el tríceps.",
+   "sub": "En un estudio, *40 personas* hicieron flexiones con las manos en *tres anchos distintos*, con electrodos en el pecho y en el tríceps.",
+   "kind": "num",
+   "value": 40,
+   "unit": "",
+   "label": "PERSONAS · COGLEY Y COLS. 2005",
+   "icon": "chest",
+   "at": 1.1
+  },
+  {
+   "say": "Con las manos juntas, debajo del pecho, los dos músculos se activaron más que con las manos muy abiertas.",
+   "sub": "Con las manos *juntas*, debajo del pecho, los dos músculos *se activaron más* que con las manos muy abiertas.",
+   "kind": "hands",
+   "a": {
+    "label": "ABIERTAS",
+    "w": 1,
+    "at": 3.8
+   },
+   "b": {
+    "label": "JUNTAS",
+    "w": 0,
+    "coral": true,
+    "at": 0.2
+   },
+   "bars": [
+    {
+     "label": "PECHO",
+     "a": 0.55,
+     "b": 0.85
+    },
+    {
+     "label": "TRÍCEPS",
+     "a": 0.45,
+     "b": 0.95
+    }
+   ],
+   "barsAt": 2.9
+  },
+  {
+   "say": "Justo al revés de lo que te han contado.",
+   "sub": "Justo *al revés* de lo que te han contado.",
+   "kind": "neq",
+   "left": "MANOS ABIERTAS",
+   "right": "MÁS PECHO",
+   "size": 120
+  },
+  {
+   "say": "Ojo: eso mide actividad, no cuánto crece el músculo. Pero abrirlas no te regala pecho extra.",
+   "sub": "Ojo: eso mide *actividad*, no cuánto crece el músculo. Pero abrirlas *no te regala pecho extra*.",
+   "kind": "toni",
+   "action": "shrug",
+   "bg": "lab",
+   "title": "ACTIVIDAD *≠* CRECER",
+   "titleSize": 110,
+   "tshadow": true
+  },
+  {
+   "say": "Y la técnica, en tres: cuerpo recto como una tabla, codos hacia atrás y no en cruz, y bajas hasta casi tocar el suelo.",
+   "sub": "Y la técnica, en tres: *cuerpo recto* como una tabla, *codos hacia atrás* y no en cruz, y bajas hasta *casi tocar el suelo*.",
+   "kind": "chips",
+   "title": "FLEXIÓN *BIEN HECHA*",
+   "items": [
+    {
+     "label": "CUERPO RECTO",
+     "icon": "check",
+     "at": 2.2
+    },
+    {
+     "label": "CODOS ATRÁS",
+     "icon": "check",
+     "at": 3.85
+    },
+    {
+     "label": "PECHO ABAJO",
+     "icon": "check",
+     "at": 5.65
+    }
+   ],
+   "top": 116,
+   "gap": 258,
+   "fs": 76,
+   "tick": false
+  },
+  {
+   "say": "Trabajas pecho, tríceps y la parte de delante del hombro. Y el abdomen te mantiene recto.",
+   "sub": "Trabajas *pecho, tríceps* y la parte de delante del *hombro*. Y el abdomen te mantiene recto.",
+   "kind": "xray",
+   "mark": [
+    "chest",
+    "triceps",
+    "delts",
+    "abs"
+   ],
+   "bg": "gym2",
+   "title": "LO QUE *TRABAJA*",
+   "titleSize": 116
+  },
+  {
+   "say": "¿Cuántas flexiones seguidas hacéis vosotros? Os leo.",
+   "sub": "¿Cuántas flexiones seguidas hacéis vosotros? *Os leo*.",
+   "kind": "cta",
+   "l1": "OS LEO",
+   "l2": "¿CUÁNTAS SEGUIDAS?",
+   "size1": 150,
+   "size2": 80
+  }
+ ]
+}

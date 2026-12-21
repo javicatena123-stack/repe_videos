@@ -1813,6 +1813,24 @@ KINDS.ollaJupiter=(p)=>{const T=window.RepeToni,K="#1A1419",tx=p.tx??540,ty=p.ty
   };};
 
 
+/* ---------- hands: flexión vista desde arriba, dos anchos de manos con barras de actividad (21 dic 2026) ----------
+   p: a{label,w(0-1 ancho),at}, b{label,w,at,coral}, bars [{label,a,b}] (0-1), barsAt, title */
+KINDS.hands=(p)=>{const K="#1A1419",SK="#EDB38A";const A=p.a||{},B=p.b||{};const P=[A,B];const ba=p.barsAt??1.4;
+  const hand=(x,y,f)=>`<g transform="translate(${x} ${y}) scale(${f} 1)"><path d="M-28 30 C-34 0 -30 -26 -18 -34 L-16 -62 C-15 -72 -4 -72 -3 -62 L-2 -40 L0 -74 C1 -84 13 -84 13 -74 L13 -40 L16 -70 C17 -80 28 -79 28 -69 L26 -36 L32 -58 C34 -67 44 -64 43 -55 L36 -14 C36 14 30 30 20 40 Z" fill="${SK}" stroke="${K}" stroke-width="6" stroke-linejoin="round"/></g>`;
+  const panel=(c,i)=>{const x0=20+i*540,cx=x0+250,hw=56+150*(c.w??.5);return `<g data-r="p${i}"><rect x="${x0}" y="0" width="500" height="480" rx="34" fill="#1c1a20" ${c.coral?`stroke="${CORAL}" stroke-width="8"`:""}/>
+    <rect x="${cx-150}" y="150" width="300" height="250" rx="120" fill="${CORAL}" stroke="${K}" stroke-width="8"/><path d="M${cx-110} 190 Q${cx} 230 ${cx+110} 190" stroke="#fff" stroke-width="8" fill="none"/>
+    <circle cx="${cx}" cy="120" r="66" fill="#4A2C1E" stroke="${K}" stroke-width="8"/><rect x="${cx-66}" y="96" width="132" height="22" fill="#fff" stroke="${K}" stroke-width="5"/>
+    ${hand(cx-hw,400,-1)}${hand(cx+hw,400,1)}<path d="M${cx-hw} 448 H${cx+hw}" stroke="${c.coral?CORAL:"#8d8794"}" stroke-width="8" stroke-dasharray="18 12"/></g>`;};
+  const box=el(`<svg width="1080" height="900" viewBox="0 0 1080 900" overflow="visible">${P.map(panel).join("")}
+    ${(p.bars||[]).map((b,j)=>`<g transform="translate(0 ${545+j*108})"><text x="540" y="-8" text-anchor="middle" font-family="Anton" font-size="44" fill="#fff">${esc(b.label)}</text>
+      <rect x="70" y="10" width="400" height="44" rx="22" fill="#2a2730"/><rect data-b="${j}a" x="70" y="10" width="0" height="44" rx="22" fill="#8d8794"/>
+      <rect x="610" y="10" width="400" height="44" rx="22" fill="#2a2730"/><rect data-b="${j}b" x="610" y="10" width="0" height="44" rx="22" fill="${CORAL}"/></g>`).join("")}</svg>`,"left:0;top:60px;width:1080px;height:900px");
+  const L=P.map((c,i)=>el(`<div class="anton" style="font-size:${c.size||86}px;text-align:center;width:500px;color:${c.coral?CORAL:"#fff"}">${chars(c.label||"")}</div>`,`left:${20+i*540}px;top:-60px;width:500px`));
+  const lc=L.map(l=>[...l.querySelectorAll(".ch")]);const pn=[0,1].map(i=>box.querySelector(`[data-r=p${i}]`));
+  const bars=(p.bars||[]).map((b,j)=>[box.querySelector(`[data-b="${j}a"]`),box.querySelector(`[data-b="${j}b"]`),b]);
+  return t=>{P.forEach((c,i)=>{const a=c.at??i*.4,k=easeOut((t-a)/.32);pn[i].setAttribute("opacity",k>0?1:0);pn[i].setAttribute("transform",`translate(0 ${(200*(1-k)).toFixed(1)})`);popChars(lc[i],t,a,.03,.22);});
+    bars.forEach(([ea,eb,b],j)=>{const k=easeOut((t-ba-j*.25)/.6);ea.setAttribute("width",(400*b.a*k).toFixed(1));eb.setAttribute("width",(400*b.b*k).toFixed(1));});};};
+
 /* ================================================================ IDAS DE OLLA
    Épica 9 · «Sentadillas dentro del bombo de la Lotería de Navidad» (21 dic 2026)
    bg "teatro" (escenario genérico: telón rojo, embocadura dorada, tarima de madera; sin logos)
