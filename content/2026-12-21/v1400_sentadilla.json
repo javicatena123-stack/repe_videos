@@ -1,0 +1,195 @@
+{
+ "id": "2026-12-21-sentadilla",
+ "publish": "2026-12-21T14:00:00",
+ "familia": "divulgacion",
+ "formato": "estudio contado",
+ "documental": true,
+ "categoria": "técnica",
+ "pilar": 1,
+ "gancho_tipo": "cifra",
+ "ref": "Kubo, Ikebukuro y Yata 2019, Eur J Appl Physiol 119:1933-1942: 17 hombres (8 completa a 140°, 9 media a 90°), 10 semanas, 2 días/semana, resonancia magnética. Glúteo mayor +6,7 % contra +2,2 %; aductores +6,2 % contra +2,7 %; cuádriceps +4,9 % contra +4,6 % (igual); isquios sin cambios; 1RM en sentadilla completa +31,8 % contra +11,3 %.",
+ "direction_extra": "Pronuncia siempre la z y la c de «hacer», «diecisiete», «cinco», «por ciento», «once» y «resonancia» como en Madrid, con /θ/ en z, ce y ci. Tono de colega que te pilla haciendo media sentadilla y te lo demuestra con números, con chispa y ritmo ágil.\n",
+ "scenes": [
+  {
+   "say": "Baja del todo en la sentadilla y tu glúteo crece el triple.",
+   "sub": "Baja del todo en la sentadilla y tu glúteo *crece el triple*.",
+   "kind": "toni",
+   "action": "squatd",
+   "o": {
+    "depth": 1,
+    "period": 2.0,
+    "gl": 1.6,
+    "sweat": true
+   },
+   "bg": "gym",
+   "title": "GLÚTEO *×3*",
+   "titleSize": 150,
+   "tshadow": true,
+   "trans": "punch",
+   "scale": 1.12,
+   "ty": 900
+  },
+  {
+   "say": "Lo midieron en Japón con resonancia magnética. Diecisiete chicos, diez semanas, dos días a la semana.",
+   "sub": "Lo midieron en Japón con *resonancia magnética*. 17 chicos, 10 semanas, 2 días a la semana.",
+   "kind": "paper",
+   "title": "PROFUNDIDAD Y MÚSCULO",
+   "source": "Kubo y cols. · Eur J Appl Physiol",
+   "stamp": "2019",
+   "rows": [
+    {
+     "v": "17",
+     "l": "CHICOS",
+     "at": 2.6
+    },
+    {
+     "v": "10",
+     "l": "SEMANAS",
+     "at": 3.5
+    },
+    {
+     "v": "2",
+     "l": "DÍAS/SEMANA",
+     "at": 4.4
+    }
+   ]
+  },
+  {
+   "say": "Unos bajaban hasta abajo del todo. Los otros, solo hasta noventa grados.",
+   "sub": "Unos bajaban *hasta abajo del todo*. Los otros, solo hasta *90 grados*.",
+   "kind": "squatDuel",
+   "a": {
+    "label": "MEDIA",
+    "deg": "90°",
+    "depth": 0.64,
+    "at": 2.0
+   },
+   "b": {
+    "label": "COMPLETA",
+    "deg": "140°",
+    "depth": 1,
+    "coral": true,
+    "gl": 1.6,
+    "at": 0.15
+   }
+  },
+  {
+   "say": "El glúteo de los que bajaban del todo creció un seis coma siete por ciento. El de los de media, un dos coma dos.",
+   "sub": "El glúteo de los que bajaban del todo creció un *6,7 %*. El de los de media, un *2,2 %*.",
+   "kind": "bars",
+   "caption": "GLÚTEO *GANADO* (%)",
+   "items": [
+    {
+     "value": 2.2,
+     "top": "+2,2",
+     "label": "MEDIA",
+     "at": 4.9
+    },
+    {
+     "value": 6.7,
+     "top": "+6,7",
+     "label": "COMPLETA",
+     "coral": true,
+     "at": 2.1
+    }
+   ]
+  },
+  {
+   "say": "El triple.",
+   "sub": "*El triple*.",
+   "kind": "invert",
+   "lines": [
+    "EL *TRIPLE*"
+   ],
+   "size": 200,
+   "ats": [
+    0.05
+   ]
+  },
+  {
+   "say": "Y aquí viene lo que nadie te cuenta: con el aductor, el de la cara interna del muslo, pasó igual.",
+   "sub": "Y aquí viene lo que nadie te cuenta: con el *aductor*, el de la cara interna del muslo, *pasó igual*.",
+   "kind": "head",
+   "lines": [
+    "EL ADUCTOR",
+    "TAMBIÉN"
+   ],
+   "icon": "legs",
+   "bg": "spotlight",
+   "size": 150,
+   "coral": [
+    0
+   ]
+  },
+  {
+   "say": "Seis coma dos contra dos coma siete.",
+   "sub": "*6,2* contra *2,7*.",
+   "kind": "vs",
+   "a": {
+    "label": "COMPLETA · ADUCTOR",
+    "value": "+6,2",
+    "unit": "%",
+    "icon": "legs"
+   },
+   "b": {
+    "label": "MEDIA · ADUCTOR",
+    "value": "+2,7",
+    "unit": "%",
+    "icon": "legs",
+    "white": true
+   },
+   "adelay": 0,
+   "bdelay": 0.75
+  },
+  {
+   "say": "¿Y el cuádriceps? Creció casi lo mismo en los dos grupos. Unos cinco por ciento.",
+   "sub": "¿Y el *cuádriceps*? Creció casi lo mismo en los dos grupos. Unos *5 %*.",
+   "kind": "toni",
+   "action": "mark",
+   "o": {
+    "muscle": "quads"
+   },
+   "bg": "lab",
+   "title": "CUÁDRICEPS: *EMPATE*",
+   "titleSize": 104,
+   "tshadow": true,
+   "label": "≈ 5 %"
+  },
+  {
+   "say": "Y en fuerza, los de la completa ganaron un treinta y dos por ciento en su sentadilla. Los de media, un once.",
+   "sub": "Y en fuerza, los de la completa ganaron un *32 %* en su sentadilla. Los de media, un *11 %*.",
+   "kind": "num",
+   "value": 32,
+   "unit": "%",
+   "label": "FUERZA · SENTADILLA COMPLETA",
+   "icon": "flame",
+   "at": 2.3
+  },
+  {
+   "say": "Así que baja hasta donde puedas sin que se te redondee la espalda ni se te levanten los talones.",
+   "sub": "Así que *baja hasta donde puedas* sin que se te redondee la espalda ni se te levanten *los talones*.",
+   "kind": "toni",
+   "action": "squatd",
+   "o": {
+    "depth": 1,
+    "period": 2.6,
+    "gl": 1.4
+   },
+   "bg": "gym2",
+   "title": "HASTA *ABAJO*",
+   "titleSize": 130,
+   "tshadow": true,
+   "scale": 1.12,
+   "ty": 900
+  },
+  {
+   "say": "¿Tú hasta dónde bajas? Te leo.",
+   "sub": "¿Tú hasta dónde bajas? *Te leo*.",
+   "kind": "cta",
+   "l1": "TE LEO",
+   "l2": "¿HASTA DÓNDE BAJAS?",
+   "size1": 150,
+   "size2": 76
+  }
+ ]
+}
