@@ -2757,5 +2757,126 @@
    "threads": 473077013,
    "facebook": 473077033
   }
+ },
+ {
+  "id": "2026-12-21-sentadilla",
+  "publish": "2026-12-21T14:00:00",
+  "familia": "divulgacion",
+  "formato": "estudio contado",
+  "documental": true,
+  "categoria": "técnica",
+  "pilar": 1,
+  "gancho_tipo": "cifra",
+  "ref": "Kubo, Ikebukuro y Yata 2019, Eur J Appl Physiol 119:1933-1942: 17 hombres (8 completa a 140°, 9 media a 90°), 10 semanas, 2 días/semana, resonancia magnética. Glúteo mayor +6,7 % contra +2,2 %; aductores +6,2 % contra +2,7 %; cuádriceps +4,9 % contra +4,6 % (igual); isquios sin cambios; 1RM en sentadilla completa +31,8 % contra +11,3 %.",
+  "tema": "Sentadilla completa (140°) o media (90°): el glúteo crece el triple bajando del todo (Kubo 2019)",
+  "voz": "gemini-3.8-flash-tts/Achird",
+  "acento": "ES (gemini-3.5-flash, control oficial); ojo: gemini-3-flash-preview la da LATAM 2 veces (avisado a Javier)",
+  "timbre": 0.962,
+  "verify": "todo bien",
+  "duracion_s": 43.38,
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-21_1400_sentadilla.mp4",
+  "visuales": [
+   "toni (bg gym)",
+   "paper",
+   "squatDuel",
+   "bars",
+   "invert",
+   "head (bg spotlight)",
+   "vs",
+   "toni (bg lab)",
+   "num",
+   "toni (bg gym2)",
+   "cta"
+  ],
+  "estrenos": [
+   "squatd",
+   "squatDuel",
+   "rescate spotlight y head"
+  ],
+  "pregunta": "¿Qué te cuesta más al bajar: la cadera, los tobillos o la espalda? 👇",
+  "pregunta_tipo": "experiencia",
+  "metricool": {
+   "instagram": 478117169,
+   "tiktok": 478117187,
+   "youtube": 478117212,
+   "threads": 478117234,
+   "facebook": 478117255
+  }
+ },
+ {
+  "id": "2026-12-21-bombo",
+  "publish": "2026-12-21T20:30:00",
+  "familia": "olla",
+  "formato": "ida de olla",
+  "variante": "epica",
+  "eje": "con_que+momento",
+  "gancho_tipo": "absurdo",
+  "pilar": 8,
+  "ref": "Loterías y Apuestas del Estado (vía EFE y prensa, dic 2026): bombo grande de 2006, aleación de latón y bronce, 2,64 m de alto, unos 850 kg, esfera de 1,58 m de diámetro; 100.000 bolas de números de madera de boj, de 3 g y 18 mm (juego nuevo en 2026); sorteo el 22 de diciembre en el Teatro Real. 100.000 × 3 g = 300 kg.",
+  "documental": false,
+  "categoria": "idas de olla",
+  "tema": "Por qué no deberías hacer sentadillas dentro del bombo de la Lotería (850 kg, 100.000 bolas, esfera de 1,58 m), en la víspera del sorteo",
+  "voz": "gemini-3.8-flash-tts/Achird",
+  "acento": "ES (gemini-3-flash-preview)",
+  "timbre": 0.955,
+  "verify": "todo bien (transcripción completa)",
+  "duracion_s": 26.07,
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-21_2030_bombo.mp4",
+  "visuales": [
+   "ollaBombo (bg teatro)",
+   "ollaBombo (bg teatro)",
+   "ollaBombo (bg teatro)",
+   "ollaBombo (bg teatro)",
+   "ollaBombo (bg teatro)",
+   "ollaCta"
+  ],
+  "estrenos": [
+   "fondo teatro",
+   "ollaBombo"
+  ],
+  "pregunta": "¿Qué harías tú primero si te toca el Gordo: dejar el curro o apuntarte al gym? 👇",
+  "pregunta_tipo": "humor",
+  "metricool": {
+   "instagram": 478131290,
+   "tiktok": 478131316,
+   "youtube": 478131340,
+   "threads": 478131363,
+   "facebook": 478131384
+  }
+ },
+ {
+  "id": "2026-12-22-flexiones",
+  "publish": "2026-12-22T07:30:00",
+  "familia": "divulgacion",
+  "formato": "técnica de un ejercicio",
+  "documental": true,
+  "categoria": "técnica",
+  "pilar": 7,
+  "gancho_tipo": "contradiccion",
+  "ref": "Cogley y cols. 2005, J Strength Cond Res 19(3):628-633: 40 personas (11 hombres y 29 mujeres), flexiones con 3 anchos de manos; con las manos juntas, más actividad eléctrica (EMG) en pectoral mayor y tríceps que con las manos abiertas. Marcolin y cols. 2015, J Athl Train: lo mismo con 12 músculos. Es actividad, no crecimiento.",
+  "tema": "Flexiones: con las manos juntas se activan más pecho y tríceps que con las manos muy abiertas (Cogley 2005) + técnica",
+  "voz": "gemini-3.8-flash-tts/Achird (toma 4 de 4)",
+  "acento": "LATAM (gemini-3-flash-preview, las 4 tomas); control oficial sin cupo",
+  "timbre": 0.958,
+  "verify": "todo bien",
+  "duracion_s": 37.33,
+  "url": null,
+  "visuales": [
+   "toni (bg gym3)",
+   "num",
+   "hands",
+   "neq",
+   "toni (bg lab)",
+   "chips",
+   "xray (bg gym2)",
+   "cta"
+  ],
+  "estrenos": [
+   "hands"
+  ],
+  "estado": "sin programar: ninguna toma pasó el control de acento",
+  "pregunta": "¿Cuántas flexiones seguidas hacéis? 👇",
+  "pregunta_tipo": "reto",
+  "metricool": {}
  }
 ]
