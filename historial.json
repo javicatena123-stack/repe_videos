@@ -2975,7 +2975,7 @@
   "ref": "Idea de Javier (banco 4.6). Ficha técnica de la JCB 3CX (retrocargadora mixta): peso operativo 7.887-8.320 kg (ISO 6016), motor diésel de 4,4 L; los motores diésel llevan bujías de calentamiento (precalentamiento), no de encendido; la maquinaria de obra lleva alarma de marcha atrás. «MK14» y «Xon» son inventados (no existe esa marca de maquinaria).",
   "tema": "Por qué no deberías hacer curl con dos retroexcavadoras de doble bujía (idea de Javier): 8 t cada una, diésel con bujías de calentamiento, pitido de marcha atrás; giro: balanceas la espalda",
   "voz": "gemini-3.8-flash-tts/Achird (pausas comprimidas)",
-  "acento": "pendiente: sin cupo de Gemini el 21 dic; se comprueba el 22 dic a las 09:20",
+  "acento": "ES (gemini-3.8-flash, accentcheck_pc exit 0, 22 dic)",
   "timbre": 0.96,
   "duracion_s": 24.54,
   "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-23_1400_retro.mp4",
@@ -2993,8 +2993,14 @@
   ],
   "pregunta": "¿Cuál es la máquina más rara que has visto en un gimnasio? 👇",
   "pregunta_tipo": "absurda",
-  "estado": "sin programar hasta pasar el control de acento",
-  "metricool": {}
+  "estado": "programado mié 23 dic 14:00 en las 5 redes",
+  "metricool": {
+   "instagram": 479995759,
+   "tiktok": 479995772,
+   "youtube": 479995791,
+   "threads": 479995812,
+   "facebook": 479995833
+  }
  },
  {
   "id": "2026-12-23-rocky",
@@ -3009,9 +3015,9 @@
   "ref": "Fuchs y cols. 2022, J Nutr 152(11):2376-2386 (Maastricht), «Raw Eggs To Support Postexercise Recovery in Healthy Young Men: Did Rocky Get It Right or Wrong?»: 45 hombres jóvenes entrenados, tras una sesión de fuerza, 5 huevos crudos (~30 g de proteína), 5 cocidos o un desayuno control; los crudos subieron menos los aminoácidos esenciales en sangre, pero la síntesis de proteína muscular no fue distinta. Evenepoel y cols. 1998, J Nutr 128(10):1716-1722: digestibilidad de la proteína del huevo cocido ~91 % frente a ~51 % del crudo (5 personas). Riesgo de salmonela en el huevo crudo.",
   "tema": "Rocky y los huevos crudos: el estudio «¿Acertó Rocky o no?» (Fuchs 2022): menos aminoácidos en sangre, misma síntesis de proteína muscular; cuécelos por la salmonela",
   "voz": "gemini-3.8-flash-tts/Achird (pausas comprimidas y atempo 1,03)",
-  "acento": "pendiente: sin cupo de Gemini el 21 dic; se comprueba el 22 dic a las 09:20",
+  "acento": "toma 1 LATAM (gemini-3.5-flash, exit 4, descartada); toma 2 ES (gemini-3.7-flash, accentcheck_pc exit 0, 22 dic); timbre 0,947",
   "timbre": 0.943,
-  "duracion_s": 24.97,
+  "duracion_s": 23.9,
   "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-23_2030_rocky.mp4",
   "visuales": [
    "num egg (bg kitchen2)",
@@ -3026,7 +3032,13 @@
   ],
   "pregunta": "¿Qué película de entrenamiento te pone las pilas para ir al gym? 🎬👇",
   "pregunta_tipo": "favorito",
-  "estado": "sin programar hasta pasar el control de acento",
-  "metricool": {}
+  "estado": "programado mié 23 dic 20:30 en las 5 redes (toma 2)",
+  "metricool": {
+   "instagram": 480002452,
+   "tiktok": 480002476,
+   "youtube": 480002502,
+   "threads": 480002520,
+   "facebook": 480002545
+  }
  }
 ]
