@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-26-tenis",
+ "publish": "2026-12-26T14:00:00",
+ "familia": "curiosidad",
+ "formato": "curiosidad",
+ "documental": false,
+ "categoria": "curiosidad",
+ "gancho_tipo": "numero",
+ "pilar": 8,
+ "ref": "Isner-Mahut, Wimbledon 2010 (22-24 de junio): 11 h 5 min de juego en tres días, 6-4, 3-6, 6-7, 7-6 y 70-68 (el quinto set, 8 h 11 min); 183 juegos, 980 puntos; 113 saques directos de Isner (algunas fuentes dicen 112) y 103 de Mahut. Las dos primeras jornadas se pararon por falta de luz. En la ronda siguiente Isner perdió 6-0, 6-3, 6-2 contra Thiemo de Bakker (ESPN, Wikipedia, Olympics.com).",
+ "direction_extra": "Acento de Madrid muy marcado, castellano peninsular: la z y la c de «doscientos» no, «once» (onθe), «ciento» (θiento), «setenta» no, «directos» no, «cinco» (θinco), «descanso» no y «hace» (haθe) siempre con /θ/, nunca con seseo; la s, apical, como en Madrid. Tono de colega de Madrid que te suelta una curiosidad del deporte con chispa y ritmo ágil.\n",
+ "scenes": [
+  {
+   "say": "Un partido de tenis duró once horas.",
+   "sub": "Un partido de tenis duró *once horas*.",
+   "kind": "clock",
+   "hours": 11,
+   "full": 12,
+   "text": "11 H 5 MIN",
+   "label": "UN PARTIDO DE TENIS",
+   "trans": "punch"
+  },
+  {
+   "say": "Wimbledon, dos mil diez: Isner contra Mahut. Tuvieron que parar dos noches por falta de luz.",
+   "sub": "Wimbledon, *2010*: Isner contra Mahut. Tuvieron que parar *dos noches* por falta de luz.",
+   "kind": "toni",
+   "action": "sleepy",
+   "bg": "bedroom",
+   "title": "3 DÍAS *JUGANDO*",
+   "titleSize": 120
+  },
+  {
+   "say": "El último set acabó setenta a sesenta y ocho.",
+   "sub": "El último set acabó *70 a 68*.",
+   "kind": "vs",
+   "a": {
+    "label": "ISNER",
+    "value": "70",
+    "icon": "flame",
+    "white": true
+   },
+   "b": {
+    "label": "MAHUT",
+    "value": "68",
+    "icon": "battery"
+   },
+   "bdelay": 0.9
+  },
+  {
+   "say": "Ciento ochenta y tres juegos, novecientos ochenta puntos y ciento trece saques directos.",
+   "sub": "*183 juegos*, *980 puntos* y *113 saques directos*.",
+   "kind": "chips",
+   "title": "EN UN SOLO PARTIDO",
+   "items": [
+    {
+     "icon": "stopwatch",
+     "label": "183 JUEGOS",
+     "at": 0.2
+    },
+    {
+     "icon": "crowd",
+     "label": "980 PUNTOS",
+     "at": 1.7
+    },
+    {
+     "icon": "flame",
+     "label": "113 ACES",
+     "at": 3.0
+    }
+   ],
+   "top": 116,
+   "gap": 258
+  },
+  {
+   "say": "Pero lo mejor vino después: en su siguiente partido, Isner solo ganó cinco juegos.",
+   "sub": "Pero lo mejor vino después: en su siguiente partido, Isner *solo ganó cinco juegos*.",
+   "kind": "toni",
+   "action": "cry",
+   "bg": "spotlight",
+   "title": "EL SIGUIENTE: *6-0, 6-3, 6-2*",
+   "titleSize": 96
+  },
+  {
+   "say": "Sin descanso, ni el que más aguanta rinde.",
+   "sub": "*Sin descanso*, ni el que más aguanta rinde.",
+   "kind": "stamp",
+   "text": "DESCANSA",
+   "size": 170,
+   "pre": "SIN DESCANSO|NO RINDES",
+   "presize": 110,
+   "at": 1.2
+  },
+  {
+   "say": "Pásaselo a tu compañero de pádel.",
+   "sub": "*Pásaselo* a tu compañero de pádel.",
+   "kind": "cta",
+   "l1": "PÁSASELO",
+   "l2": "A TU COMPAÑERO DE PÁDEL",
+   "size1": 140,
+   "size2": 74
+  }
+ ]
+}

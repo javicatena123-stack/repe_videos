@@ -1,0 +1,71 @@
+{
+ "id": "2026-12-25-gondola",
+ "publish": "2026-12-25T20:30:00",
+ "familia": "olla",
+ "formato": "ida de olla",
+ "variante": "epica",
+ "eje": "con_que+donde",
+ "gancho_tipo": "absurdo",
+ "pilar": 8,
+ "documental": false,
+ "categoria": "idas de olla",
+ "ref": "Góndola veneciana: 10,85-11 m de largo, unos 1,40 m de ancho, unos 350 kg, unas 280 piezas de 8 maderas; asimétrica (un costado más ancho) para compensar que el gondolero rema de pie por un solo lado sobre la forcola (Wikipedia «Gondola»; magicoveneto.it; veniceoriginal.it). Barra olímpica masculina: 2,20 m y 20 kg (IWF).",
+ "direction_extra": "Acento de Madrid muy marcado: z, ce y ci siempre con /θ/ («Venecia» = «Beneθia», «doscientas» = «dosθientas», «ochenta» no, «trescientos» = «tresθientos», «cincuenta» = «θincuenta», «piezas» = «pieθas», «hacer» = «haθer», «Tercero» = «Terθero», «costado» no), nunca con seseo. Tono de colega de Madrid que explica una locura completamente en serio, como un documental técnico, con energía y ritmo ágil. Medio segundo de silencio antes de «Y lo mejor».\n",
+ "scenes": [
+  {
+   "kind": "ollaGondola",
+   "bg": "venecia",
+   "say": "Por qué no deberías hacer remo con barra en una góndola de Venecia.",
+   "sub": "Por qué no deberías hacer *remo con barra* en una *góndola de Venecia*.",
+   "title": "REMO + *GÓNDOLA*",
+   "titleSize": 130,
+   "trans": "punch"
+  },
+  {
+   "kind": "ollaGondola",
+   "bg": "venecia",
+   "say": "Primero: tu barra mide dos metros veinte. La góndola, uno cuarenta de ancho.",
+   "sub": "Primero: tu barra mide *2,20 metros*. La góndola, *1,40 de ancho*.",
+   "width": {
+    "at": 0.5
+   }
+  },
+  {
+   "kind": "ollaGondola",
+   "bg": "venecia",
+   "say": "Segundo: es asimétrica, con un costado más ancho, para compensar al gondolero. Tú la escoras.",
+   "sub": "Segundo: es *asimétrica*, con un costado más ancho, para compensar al gondolero. *Tú la escoras*.",
+   "tilt": {
+    "at": 2.6
+   }
+  },
+  {
+   "kind": "ollaGondola",
+   "bg": "venecia",
+   "say": "Tercero: trescientos cincuenta kilos y doscientas ochenta piezas de ocho maderas. Tus discos no venían en el plano.",
+   "sub": "Tercero: *350 kilos* y *280 piezas* de ocho maderas. Tus discos no venían en el plano.",
+   "kg": {
+    "at": 0.6,
+    "at2": 2.4
+   }
+  },
+  {
+   "kind": "ollaGondola",
+   "bg": "venecia",
+   "say": "Y lo mejor: técnicamente, ya has hecho remo.",
+   "sub": "Y lo mejor: técnicamente, *ya has hecho remo*.",
+   "remo": {
+    "at": 1.4
+   }
+  },
+  {
+   "kind": "ollaCta",
+   "say": "¿Dónde no harías tú remo? Os leo.",
+   "sub": "¿Dónde no harías tú remo? *Os leo*.",
+   "l1": "OS LEO",
+   "l2": "¿DÓNDE NO HARÍAS REMO?",
+   "size1": 150,
+   "size2": 66
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "id": "2026-12-26-pressmilitar",
+ "publish": "2026-12-26T20:30:00",
+ "familia": "divulgacion",
+ "formato": "haz esto, no aquello",
+ "documental": true,
+ "categoria": "técnica / hombro",
+ "gancho_tipo": "contradiccion",
+ "pilar": 2,
+ "ref": "Saeterbakken y Fimland 2013, J Strength Cond Res 27(7):1824-1831: 15 hombres, press de hombro con barra y con mancuernas, sentado y de pie (EMG al 80 % del 1RM). Con mancuernas, el 1RM de pie fue un ~10 % menor que sentado; sentado, el deltoides medio se activó un ~15 % menos y el posterior un ~24 % menos que de pie (con barra, el posterior ~25 % menos). Saeterbakken y Fimland 2012, Eur J Appl Physiol 112(5):1671-1678: en el press con mancuernas a dos brazos, el recto abdominal se activó ~81 % menos sentado que de pie.",
+ "direction_extra": "Acento de Madrid muy marcado, castellano peninsular: la z y la c de «hacer» (haθer), «quince» (kinθe), «diez» (dieθ), «cinco» (θinco), «veinticinco» (veintiθinco), «ochenta» no, «noruego» no y «fuerza» (fuerθa) siempre con /θ/, nunca con seseo; la s, apical, como en Madrid. Tono de colega de Madrid que te desmonta un mito del gym con un estudio, con chispa y ritmo ágil.\n",
+ "scenes": [
+  {
+   "say": "Sentado levantas más. Pero tu hombro trabaja menos.",
+   "sub": "*Sentado* levantas más. Pero tu hombro *trabaja menos*.",
+   "kind": "toni",
+   "action": "press",
+   "bg": "gym3",
+   "title": "¿SENTADO O *DE PIE*?",
+   "titleSize": 110,
+   "trans": "punch",
+   "ty": 872,
+   "scale": 0.92
+  },
+  {
+   "say": "Un estudio noruego midió a quince hombres haciendo press de hombro sentados y de pie, con barra y con mancuernas.",
+   "sub": "Un estudio noruego midió a *15 hombres* haciendo press de hombro *sentados y de pie*, con barra y con mancuernas.",
+   "kind": "paper",
+   "title": "ESTUDIO",
+   "source": "Saeterbakken y Fimland · J Strength Cond Res",
+   "stamp": "2013",
+   "stampAt": 0.8,
+   "rows": [
+    {
+     "v": "15",
+     "l": "hombres",
+     "at": 2.6
+    },
+    {
+     "v": "4",
+     "l": "versiones del press",
+     "at": 4.6
+    }
+   ]
+  },
+  {
+   "say": "Con mancuernas, sentados movían un diez por ciento más de kilos que de pie.",
+   "sub": "Con mancuernas, sentados movían *un 10 % más de kilos* que de pie.",
+   "kind": "vs",
+   "a": {
+    "label": "SENTADO",
+    "value": "+10 %",
+    "icon": "dumbbell",
+    "white": true
+   },
+   "b": {
+    "label": "DE PIE",
+    "value": "−10 %",
+    "icon": "dumbbell"
+   },
+   "bdelay": 1.6
+  },
+  {
+   "say": "Pero mira lo que marcaban los electrodos.",
+   "sub": "Pero mira lo que marcaban *los electrodos*.",
+   "kind": "invert",
+   "lines": [
+    "PERO LOS",
+    "*ELECTRODOS*..."
+   ],
+   "size": 180
+  },
+  {
+   "say": "De pie, la parte media del hombro se activó un quince por ciento más, y la de atrás, casi un veinticinco.",
+   "sub": "De pie, la parte media del hombro se activó *un 15 % más*, y la de atrás, *casi un 25 %*.",
+   "kind": "xray",
+   "mark": "delts",
+   "title": "DE PIE: *MÁS HOMBRO*",
+   "titleSize": 104,
+   "label": "DELTOIDES"
+  },
+  {
+   "say": "Y el abdomen, otro mundo: en otro estudio suyo, sentado trabajaba hasta un ochenta por ciento menos.",
+   "sub": "Y el abdomen, otro mundo: en otro estudio suyo, sentado trabajaba *hasta un 80 % menos*.",
+   "kind": "bars",
+   "caption": "ABDOMEN (ACTIVACIÓN)",
+   "items": [
+    {
+     "label": "DE PIE",
+     "value": 100,
+     "top": "100"
+    },
+    {
+     "label": "SENTADO",
+     "value": 19,
+     "top": "−81 %",
+     "coral": true,
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "say": "Así que, tío: ¿quieres mover más kilos? Sentado.",
+   "sub": "Así que, tío: ¿quieres *mover más kilos*? *Sentado*.",
+   "kind": "toni",
+   "action": "hips",
+   "bg": "gym2",
+   "title": "+ KILOS: *SENTADO*",
+   "titleSize": 120
+  },
+  {
+   "say": "¿Quieres más hombro y más abdomen? De pie, aunque pongas menos peso.",
+   "sub": "¿Quieres *más hombro y más abdomen*? *De pie*, aunque pongas menos peso.",
+   "kind": "split",
+   "a": {
+    "label": "SENTADO",
+    "toni": "shrug"
+   },
+   "b": {
+    "label": "DE PIE",
+    "toni": "flexDouble"
+   },
+   "bdelay": 1.2,
+   "verdict": 2.8
+  },
+  {
+   "say": "Guárdalo para tu próximo día de hombro.",
+   "sub": "*Guárdalo* para tu próximo día de hombro.",
+   "kind": "cta",
+   "l1": "GUÁRDALO",
+   "l2": "PARA TU DÍA DE HOMBRO",
+   "size1": 140,
+   "size2": 74
+  }
+ ]
+}
