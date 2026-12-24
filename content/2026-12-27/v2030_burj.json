@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-27-burj",
+ "publish": "2026-12-27T20:30:00",
+ "familia": "olla",
+ "formato": "ida de olla",
+ "variante": "epica",
+ "eje": "donde",
+ "gancho_tipo": "absurdo",
+ "pilar": 8,
+ "documental": false,
+ "categoria": "idas de olla",
+ "ref": "Burj Khalifa (Dubái): 828 m, 163 plantas, 58 ascensores, velocidad máxima de los ascensores 10 m/s (Council on Tall Buildings and Urban Habitat, CTBUH); mirador de la planta 148 a 555,7 m (Wikipedia). 10 m/s = 36 km/h.",
+ "direction_extra": "Acento de Madrid muy marcado, castellano peninsular: z, ce y ci siempre con /θ/ («hacer» = «haθer», «ascensor» = «asθensor», «ascensores» = «asθensores», «diez» = «dieθ», «ciento» = «θiento», «cincuenta» = «θincuenta», «Tercero» = «Terθero», «quinientos» no, «planta» no), nunca con seseo; la s, apical, como en Madrid. Tono de colega de Madrid que explica una locura completamente en serio, con energía y ritmo ágil. Medio segundo de silencio antes de «Pero lo peor».\n",
+ "scenes": [
+  {
+   "kind": "ollaBurj",
+   "say": "Por qué no deberías hacer sentadillas en el ascensor del Burj Khalifa.",
+   "sub": "Por qué no deberías hacer *sentadillas* en el *ascensor del Burj Khalifa*.",
+   "title": "*828 M* DE SENTADILLAS",
+   "titleSize": 104,
+   "floor": {
+    "from": 1,
+    "to": 30,
+    "at": 0,
+    "dur": 3.4
+   },
+   "trans": "punch"
+  },
+  {
+   "kind": "ollaBurj",
+   "say": "Primero: sube a diez metros por segundo.",
+   "sub": "Primero: sube a *10 metros por segundo*.",
+   "speed": {
+    "at": 0.35
+   },
+   "floor": {
+    "from": 30,
+    "to": 80,
+    "at": 0,
+    "dur": 2.4
+   }
+  },
+  {
+   "kind": "ollaBurj",
+   "say": "Segundo: el mirador está en la planta ciento cuarenta y ocho, a quinientos cincuenta y cinco metros. Una sentadilla por planta.",
+   "sub": "Segundo: el mirador está en la *planta 148*, a *555 metros*. *Una sentadilla por planta*.",
+   "reps": {
+    "at": 5.1,
+    "to": 148,
+    "dur": 1.5
+   },
+   "floor": {
+    "from": 80,
+    "to": 148,
+    "at": 0,
+    "dur": 3.4
+   }
+  },
+  {
+   "kind": "ollaBurj",
+   "say": "Tercero: tiene ciento sesenta y tres plantas y cincuenta y ocho ascensores. Y en ninguno cabe un rack.",
+   "sub": "Tercero: tiene *163 plantas* y *58 ascensores*. Y en ninguno *cabe un rack*.",
+   "tour": {
+    "at": 0.6
+   },
+   "floor": {
+    "from": 148,
+    "to": 148
+   }
+  },
+  {
+   "kind": "ollaBurj",
+   "say": "Pero lo peor es otro: estás levantando los talones.",
+   "sub": "Pero lo peor es otro: estás *levantando los talones*.",
+   "heels": {
+    "at": 1.35
+   },
+   "floor": {
+    "from": 148,
+    "to": 148
+   }
+  },
+  {
+   "kind": "ollaCta",
+   "say": "¿Dónde no harías tú sentadillas? Os leo.",
+   "sub": "¿Dónde no harías tú sentadillas? *Os leo*.",
+   "l1": "OS LEO",
+   "l2": "¿DÓNDE NO HARÍAS SENTADILLAS?",
+   "size1": 150,
+   "size2": 62
+  }
+ ]
+}

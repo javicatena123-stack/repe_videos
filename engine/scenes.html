@@ -482,7 +482,7 @@ KINDS.stamp=(p)=>{const SA=p.at??.24;const pre=p.pre?el(`<div class="anton" styl
 KINDS.bars=(p)=>{const DT=p.items.map((it,i)=>it.at??(.12+.25*i));const n=p.items.length,W=220,gap=160,x0=540-(n*W+(n-1)*gap)/2,H=420,base=780;
   const mx=Math.max(...p.items.map(i=>i.value));
   const bars=p.items.map((it,i)=>el(`<div class="abs" data-r="b" style="left:0;bottom:0;width:${W}px;height:${H*it.value/mx}px;background:${it.coral?CORAL:"#4a4550"};border-radius:22px 22px 6px 6px;transform-origin:50% 100%"></div>
-    <div class="abs anton" data-r="v" style="left:0;width:${W}px;text-align:center;bottom:${H*it.value/mx+16}px;font-size:96px;color:${it.coral?CORAL:WHITE};transform-origin:50% 100%">${esc(it.top||"")}</div>
+    <div class="abs anton" data-r="v" style="left:-70px;width:${W+140}px;white-space:nowrap;text-align:center;bottom:${H*it.value/mx+16}px;font-size:96px;color:${it.coral?CORAL:WHITE};transform-origin:50% 100%">${esc(it.top||"")}</div>
     <div class="abs lbl" style="left:-40px;width:${W+80}px;text-align:center;top:${H+20}px;color:#cfcad5">${esc(it.label||"")}</div>
     ${it.coral?[0,1,2].map(j=>`<svg class="abs" data-r="ch" width="70" height="44" viewBox="0 0 70 44" style="left:${W/2-35}px;opacity:0"><path d="M8 38 L35 10 L62 38" stroke="${CORAL}" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`).join(""):""}`,
     `left:${x0+i*(W+gap)}px;top:${base-H}px;width:${W}px;height:${H}px`));
@@ -2091,6 +2091,51 @@ KINDS.ollaGondola=(p)=>{const T=window.RepeToni,K="#1A1419";const S=p.scale||1.0
       pk.querySelector("[data-r=v]").style.fontSize=k2?"70px":"96px";pk.querySelector("[data-r=l]").textContent=k2?"HECHA A MANO CON":"LA GÓNDOLA PESA";
       pk.style.transform=`translateX(-50%) scale(${Math.max(0,pop(t,a-.1,.3))*(k2?1+.1*Math.exp(-(t-p.kg.at2)*5):1)})`;}
     if(p.remo){const a=p.remo.at;const k=pop(t,a,.3);q("rm").setAttribute("opacity",t>a?1:0);q("rm").setAttribute("transform",`translate(540 ${p.remo.y??330}) rotate(-8) scale(${Math.max(.001,k)*(1+.04*Math.sin(t*6))})`);}
+  };};
+
+/* ================================================================ IDAS DE OLLA · Épica 12 (24 dic 2026)
+   kind ollaBurj: Toni de perfil haciendo sentadillas dentro de un ascensor genérico de cristal (sin marcas ni logos)
+   que sube por un rascacielos: la ciudad y el desierto bajan por la ventana. Params: title, scale, ty,
+   floor{from,to,at,dur} (marcador de planta), speed{at} (panel «10 M/S = 36 KM/H»), reps{at,to} (contador de sentadillas),
+   tour{at} (panel «163 PLANTAS · 58 ASCENSORES» y cola de turistas mirando), heels{at} (talones arriba con flecha y sello). */
+KINDS.ollaBurj=(p)=>{const T=window.RepeToni,K="#1A1419";const S=p.scale||0.82,per=p.period||1.6,tx=p.tx??540,ty=p.ty??1000;
+  const bld=[...Array(26)].map((_,i)=>{const x=-40+i*48+((i*37)%23),h=60+((i*53)%140)+(i%7===3?220:0),w=30+((i*17)%26);return `<rect x="${x}" y="${-h}" width="${w}" height="${h}" fill="${i%3?"#7d8aa3":"#9aa6bd"}" stroke="#55607a" stroke-width="3"/>${[...Array(Math.floor(h/26))].map((_,r)=>`<rect x="${x+6}" y="${-h+8+r*26}" width="${w-12}" height="8" fill="#c9d6ea" opacity=".7"/>`).join("")}`;}).join("");
+  const box=el(`<svg width="1080" height="1300" viewBox="0 0 1080 1300" overflow="visible">
+    <defs><clipPath id="bjw"><rect x="190" y="300" width="700" height="520" rx="10"/></clipPath><linearGradient id="bjs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fb6e6"/><stop offset="1" stop-color="#f3d9a6"/></linearGradient></defs>
+    <rect x="130" y="230" width="820" height="800" rx="26" fill="#3a3846" stroke="${K}" stroke-width="10"/>
+    <rect x="190" y="300" width="700" height="520" rx="10" fill="url(#bjs)"/>
+    <g clip-path="url(#bjw)"><g data-r="city"><rect x="100" y="0" width="900" height="1400" fill="#e6c98e"/><path d="M100 0 Q300 -30 540 0 T1000 0 V12 H100 Z" fill="#d9b874"/><g transform="translate(150 0)">${bld}</g>
+      ${[...Array(10)].map((_,i)=>`<path d="M${120+i*90} ${200+i*80} h60" stroke="#cfae6e" stroke-width="6"/>`).join("")}</g>
+      ${[0,1,2].map(i=>`<ellipse data-cl="${i}" cx="${300+i*230}" cy="${420+i*90}" rx="${90+i*20}" ry="24" fill="#fff" opacity=".75"/>`).join("")}</g>
+    <path d="M540 300 V820" stroke="#55505c" stroke-width="10"/><rect x="190" y="300" width="700" height="520" rx="10" fill="none" stroke="#8d8794" stroke-width="12"/>
+    <path d="M150 860 H930" stroke="#cfcad5" stroke-width="16" stroke-linecap="round"/><path d="M150 860 H930" stroke="#8d8794" stroke-width="6"/>
+    <rect x="130" y="1000" width="820" height="30" fill="#2d2932" stroke="${K}" stroke-width="8"/>
+    <g transform="translate(540 268)"><rect x="-130" y="-46" width="260" height="84" rx="14" fill="#111013" stroke="${CORAL}" stroke-width="6"/><text data-r="fl" x="0" y="20" font-family="Anton" font-size="58" text-anchor="middle" fill="${CORAL}">▲ 1</text></g>
+    <g data-r="tw"></g><g data-r="tn"></g>
+    <g data-r="hl" opacity="0"><path d="M0 0 L60 -60" stroke="${CORAL}" stroke-width="16" stroke-linecap="round"/><path d="M0 0 L46 -8 M0 0 L8 -46" stroke="${CORAL}" stroke-width="16" stroke-linecap="round"/></g>
+    <g data-r="st" opacity="0"><rect x="-290" y="-80" width="580" height="160" rx="26" fill="#111013" stroke="${CORAL}" stroke-width="12"/><text x="0" y="36" font-family="Anton" font-size="92" text-anchor="middle" fill="${CORAL}">TALONES ARRIBA</text></g>
+  </svg>`,"left:0;top:0;width:1080px;height:1300px;pointer-events:none;transform:scale(.83);transform-origin:50% 0");
+  const q=k=>box.querySelector(`[data-r=${k}]`);const it=T.create({view:"side",standalone:false});q("tn").appendChild(it.g);
+  const TW=[];
+  const ttl=p.title?el(`<div class="anton" style="font-size:${p.titleSize||96}px;text-align:center;width:1040px;text-shadow:0 5px 0 rgba(17,16,19,.9),0 0 26px rgba(17,16,19,.85)">${p.title.split("*").map((x,i)=>i%2?`<span class="coral">${chars(x)}</span>`:chars(x)).join("")}</div>`,"left:20px;top:-14px;width:1040px"):null;const tc=ttl?[...ttl.querySelectorAll(".ch")]:[];
+  const pn=(lab,val,top)=>el(`<div style="background:#111013;border:6px solid #fff;border-radius:26px;padding:6px 36px 12px;text-align:center"><div class="lbl" data-r="l" style="font-size:36px;color:#cfcad5;white-space:nowrap">${esc(lab)}</div><div class="anton coral" data-r="v" style="font-size:92px;line-height:1.05;white-space:nowrap">${esc(val)}</div></div>`,`left:50%;top:${top??330}px;transform-origin:50% 50%`);
+  const ps=p.speed?pn("SUBE A","10 M/S = 36 KM/H"):null,pr=p.reps?pn("SENTADILLAS","0",350):null,pt=p.tour?pn("163 PLANTAS","58 ASCENSORES"):null;
+  if(ps)ps.querySelector("[data-r=v]").style.fontSize="76px";if(pt)pt.querySelector("[data-r=v]").style.fontSize="80px";
+  if(p.heels)shake(p.heels.at+.15,.35,16);if(p.speed)shake(p.speed.at+.2,.3,10);
+  const fl=p.floor||{from:1,to:148,at:0,dur:6};const CL=[...box.querySelectorAll("[data-cl]")];
+  return t=>{if(ttl)popChars(tc,t,.02,.018,.25);
+    const fk=clamp((t-(fl.at||0))/(fl.dur||6));const floor=Math.round((fl.from??1)+((fl.to??148)-(fl.from??1))*fk);q("fl").textContent=(fk<1?"▲ ":"")+floor;
+    const rise=((fl.from??1)+((fl.to??148)-(fl.from??1))*fk)*6;q("city").setAttribute("transform",`translate(0 ${(700+rise).toFixed(1)})`);
+    CL.forEach((c,i)=>{const y=((t*(140+i*60)+i*200)%700)+120;c.setAttribute("cy",(y).toFixed(0));});
+    const hv=p.heels&&t>p.heels.at;const pose=T.pose("squat",t,{period:per,sweat:true,face:hv?{mouth:"O",open:.5,brows:"up"}:undefined});
+    if(hv){const a=clamp((t-p.heels.at)/.3);pose.legNear.an=(pose.legNear.an||0)-24*a;pose.legFar.an=(pose.legFar.an||0)-24*a;pose.y=(pose.y||0)-16*a;}
+    it.set(pose);const vib=1.5*Math.sin(t*47);q("tn").setAttribute("transform",`translate(${tx-30} ${ty+vib}) scale(${S})`);
+    TW.forEach(({t2,g,i})=>{const k=easeOut((t-p.tour.at-.15*i)/.4);t2.set(T.pose(i===1?"shock":"talk",t+i,{}));g.setAttribute("transform",`translate(${250+i*290} ${800+ (1-k)*400}) scale(.5)`);g.setAttribute("opacity",k>0?1:0);});
+    if(p.heels){const a=p.heels.at;const W=T.worldPoint("side",pose,"ankleNear",[-20,40]);const hx=tx-30+W[0]*S,hy=ty+W[1]*S;q("hl").setAttribute("opacity",t>a?1:0);q("hl").setAttribute("transform",`translate(${(hx-40).toFixed(0)} ${(hy+10).toFixed(0)}) rotate(180) scale(${Math.max(.001,pop(t,a,.3))})`);
+      q("st").setAttribute("opacity",t>a+.2?1:0);q("st").setAttribute("transform",`translate(540 ${p.heels.y??470}) rotate(-6) scale(${Math.max(.001,pop(t,a+.2,.3))*(1+.03*Math.sin(t*7))})`);}
+    if(ps)ps.style.transform=`translateX(-50%) scale(${Math.max(0,pop(t,p.speed.at,.3))})`;
+    if(pr){const a=p.reps.at;const n=Math.round((p.reps.to||148)*clamp((t-a)/(p.reps.dur||2.4)));pr.querySelector("[data-r=v]").textContent=t<a?"0":String(n);pr.style.transform=`translateX(-50%) scale(${Math.max(0,pop(t,a-.1,.3))})`;}
+    if(pt)pt.style.transform=`translateX(-50%) scale(${Math.max(0,pop(t,p.tour.at,.3))})`;
   };};
 
 /* ================================================================ CURIOSIDADES · Papá Noel (17 dic 2026)
