@@ -1,0 +1,195 @@
+{
+ "id": "2026-12-24-creatina",
+ "publish": "2026-12-24T20:30:00",
+ "familia": "divulgacion",
+ "formato": "mito vs realidad",
+ "documental": true,
+ "categoria": "suplementos",
+ "gancho_tipo": "curiosidad",
+ "pilar": 4,
+ "ref": "Hultman y cols. 1996, J Appl Physiol 81(1):232-237 (31 hombres; +~20 % de creatina en el músculo con 20 g/día 6 días; con 2 g/día se mantuvo 30 días; sin nada, a los 30 días igual que al principio). Kreider y cols. 2017, ISSN (posición): no hay pruebas de que la creatina del músculo baje por debajo de lo normal al dejarla, así que no parece haber una supresión a largo plazo de la síntesis propia; 3-5 g/día. Jagim y cols. 2018, Front Nutr: los ciclos no son necesarios. Viral: @podcastlahoguera2.0 «¿Hasta cuándo vas a tomar creatina?» (Instagram, 428K, 16 dic).",
+ "direction_extra": "Acento de Madrid muy marcado, castellano peninsular: la z y la c de «principio» (prinθipio), «ciclos» (θiclos), «Sociedad» (soθiedad), «cinco» (θinco), «hacen» (haθen), «despacio» (despaθio) y «novecientos» (noveθientos) siempre con /θ/, nunca con seseo; la s, apical, como en Madrid. Tono de colega de Madrid que te cuenta un estudio como una historia, con chispa, re-ganchos con intriga y ritmo ágil.\n",
+ "scenes": [
+  {
+   "say": "Si paras la creatina, en un mes estás como antes.",
+   "sub": "Si paras la *creatina*, en *un mes* estás como antes.",
+   "kind": "toni",
+   "action": "shock",
+   "bg": "kitchen2",
+   "title": "PARAS LA *CREATINA*...",
+   "titleSize": 110,
+   "trans": "punch"
+  },
+  {
+   "say": "Y en Navidad mucha gente la deja. Te cuento qué pasa de verdad.",
+   "sub": "Y en *Navidad* mucha gente la deja. Te cuento qué pasa *de verdad*.",
+   "kind": "head",
+   "lines": [
+    "¿LA DEJAS EN",
+    "NAVIDAD?"
+   ],
+   "coral": [
+    1
+   ],
+   "size": 130,
+   "icon": "calendar"
+  },
+  {
+   "say": "En mil novecientos noventa y seis, Hultman y su equipo midieron la creatina dentro del músculo de treinta y un hombres.",
+   "sub": "En *1996*, *Hultman* y su equipo midieron la creatina dentro del músculo de *31 hombres*.",
+   "kind": "paper",
+   "title": "ESTUDIO",
+   "source": "Hultman y cols. · J Appl Physiol",
+   "stamp": "1996",
+   "stampAt": 0.8,
+   "rows": [
+    {
+     "v": "31",
+     "l": "hombres",
+     "at": 3.2
+    },
+    {
+     "v": "BIOPSIAS",
+     "l": "del músculo",
+     "at": 4.4
+    }
+   ]
+  },
+  {
+   "say": "Seis días tomando veinte gramos diarios.",
+   "sub": "*Seis días* tomando *20 gramos* diarios.",
+   "kind": "num",
+   "icon": "scoop",
+   "value": 20,
+   "unit": "G/DÍA",
+   "label": "DURANTE 6 DÍAS"
+  },
+  {
+   "say": "Y la creatina de su músculo subió más o menos un veinte por ciento.",
+   "sub": "Y la creatina de su músculo subió *más o menos un 20 %*.",
+   "kind": "bars",
+   "caption": "CREATINA EN EL MÚSCULO",
+   "items": [
+    {
+     "label": "ANTES",
+     "value": 100,
+     "top": "100"
+    },
+    {
+     "label": "DESPUÉS",
+     "value": 120,
+     "top": "+20 %",
+     "coral": true,
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "say": "Pero lo interesante vino al parar.",
+   "sub": "Pero lo interesante vino *al parar*.",
+   "kind": "invert",
+   "lines": [
+    "PERO AL",
+    "*PARAR*..."
+   ],
+   "size": 210
+  },
+  {
+   "say": "Sin tomar nada, fue bajando poco a poco. Y a los treinta días, como al principio.",
+   "sub": "Sin tomar nada, fue *bajando poco a poco*. Y a los *30 días*, como al principio.",
+   "kind": "clock",
+   "hours": 30,
+   "full": 30,
+   "text": "30 DÍAS",
+   "label": "Y DE VUELTA AL PRINCIPIO",
+   "drain": true
+  },
+  {
+   "say": "En cambio, los que siguieron con solo dos gramos al día se mantuvieron arriba.",
+   "sub": "En cambio, los que siguieron con *solo 2 gramos al día* se mantuvieron *arriba*.",
+   "kind": "split",
+   "a": {
+    "label": "LA DEJAN",
+    "toni": "shrug"
+   },
+   "b": {
+    "label": "2 G AL DÍA",
+    "toni": "flexDouble"
+   },
+   "bdelay": 1.2,
+   "verdict": 2.6
+  },
+  {
+   "say": "¿Y lo de que tu cuerpo deja de fabricarla?",
+   "sub": "¿Y lo de que tu cuerpo *deja de fabricarla*?",
+   "kind": "toni",
+   "action": "think",
+   "bg": "lab",
+   "title": "¿FABRICAS *MENOS*?",
+   "titleSize": 112
+  },
+  {
+   "say": "Es verdad que, mientras la tomas, fabricas menos.",
+   "sub": "Es verdad que, mientras la tomas, *fabricas menos*.",
+   "kind": "stamp",
+   "text": "VERDAD",
+   "size": 200,
+   "pre": "FABRICAS|MENOS",
+   "presize": 140,
+   "at": 1.0
+  },
+  {
+   "say": "Pero al dejarla, tus niveles vuelven a los de antes. Nunca por debajo.",
+   "sub": "Pero al dejarla, tus niveles *vuelven a los de antes*. *Nunca por debajo*.",
+   "kind": "head",
+   "lines": [
+    "VUELVES A LO",
+    "DE ANTES"
+   ],
+   "coral": [
+    1
+   ],
+   "size": 130,
+   "mark": "check"
+  },
+  {
+   "say": "Por eso, tío, los ciclos de creatina no hacen falta. Lo dice la Sociedad Internacional de Nutrición Deportiva.",
+   "sub": "Por eso, tío, los *ciclos de creatina* no hacen falta. Lo dice la *Sociedad Internacional de Nutrición Deportiva*.",
+   "kind": "meter",
+   "title": "¿HACER *CICLOS*?",
+   "value": 0,
+   "max": 10,
+   "at": 2.2,
+   "label": "HACEN FALTA",
+   "stamp": "NO",
+   "titleSize": 110
+  },
+  {
+   "say": "Lo tuyo: de tres a cinco gramos al día, también en Navidad.",
+   "sub": "Lo tuyo: de *3 a 5 gramos al día*, también en *Navidad*.",
+   "kind": "toni",
+   "action": "point",
+   "bg": "gym2",
+   "title": "3-5 G *AL DÍA*",
+   "titleSize": 130
+  },
+  {
+   "say": "Y si un día se te olvida entre turrones, tranquilo: tus depósitos bajan despacio.",
+   "sub": "Y si un día se te olvida *entre turrones*, tranquilo: tus depósitos *bajan despacio*.",
+   "kind": "toni",
+   "action": "laugh",
+   "bg": "sofa",
+   "title": "¿UN DÍA SIN? *NADA*",
+   "titleSize": 120
+  },
+  {
+   "say": "Guárdalo para cuando te digan que descanses de la creatina.",
+   "sub": "*Guárdalo* para cuando te digan que *descanses de la creatina*.",
+   "kind": "cta",
+   "l1": "GUÁRDALO",
+   "l2": "PARA CUANDO TE DIGAN QUE DESCANSES",
+   "size1": 140,
+   "size2": 66
+  }
+ ]
+}
