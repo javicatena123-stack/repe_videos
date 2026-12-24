@@ -2874,7 +2874,7 @@
   "estrenos": [
    "hands"
   ],
-  "estado": "sin programar: ninguna toma pasó el control de acento",
+  "estado": "sin programar: ninguna toma pasó el control de acento; se volvió a grabar para el vie 25 dic 07:30 (2026-12-25-flexiones)",
   "pregunta": "¿Cuántas flexiones seguidas hacéis? 👇",
   "pregunta_tipo": "reto",
   "metricool": {}
@@ -3016,9 +3016,9 @@
   "tema": "Rocky y los huevos crudos: el estudio «¿Acertó Rocky o no?» (Fuchs 2022): menos aminoácidos en sangre, misma síntesis de proteína muscular; cuécelos por la salmonela",
   "voz": "gemini-3.8-flash-tts/Achird (pausas comprimidas y atempo 1,03)",
   "acento": "toma 1 LATAM (gemini-3.5-flash, exit 4, descartada); toma 2 ES (gemini-3.7-flash, accentcheck_pc exit 0, 22 dic); timbre 0,947",
-  "timbre": 0.943,
+  "timbre": 0.947,
   "duracion_s": 23.9,
-  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-23_2030_rocky.mp4",
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-23_2030_rocky_b.mp4",
   "visuales": [
    "num egg (bg kitchen2)",
    "toni think (bg lab)",
@@ -3039,6 +3039,131 @@
    "youtube": 480002502,
    "threads": 480002520,
    "facebook": 480002545
+  }
+ },
+ {
+  "id": "2026-12-24-keniano",
+  "publish": "2026-12-24T14:00:00",
+  "familia": "curiosidad",
+  "formato": "curiosidad",
+  "documental": false,
+  "categoria": "curiosidad",
+  "gancho_tipo": "numero",
+  "pilar": 8,
+  "ref": "Haugen y cols. 2022, Sports Med Open (revisión del entrenamiento de fondistas de élite): los maratonianos corren 160-220 km por semana. Kipchoge: unos 200-220 km por semana (World Athletics 2023) y dos sesiones de una hora de fuerza y movilidad a la semana (Outside Run). Althoff y cols. 2017, Nature (717.527 personas de 111 países): España, 5.936 pasos al día. Cuenta: 5.936 pasos × 0,70 m = 4,16 km al día → 29 km a la semana; 200 km ÷ 4,16 km = 48 días.",
+  "tema": "Un maratoniano keniano corre unos 200 km a la semana; un español anda unos 29 (5.936 pasos al día): 48 días para igualar su semana. Y Kipchoge hace 2 horas de fuerza y movilidad a la semana",
+  "voz": "gemini-3.8-flash-tts/Achird (toma 2; la 1 dio timbre 0,934)",
+  "acento": "ES (gemini-3.5-flash, accentcheck_pc exit 0, 24 dic)",
+  "timbre": 0.958,
+  "duracion_s": 20.9,
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-24_1400_keniano.mp4",
+  "visuales": [
+   "toni run (bg park)",
+   "vs flame/sofa",
+   "timeline",
+   "toni lunge (bg gym3)",
+   "toni hips (bg spotlight)",
+   "cta"
+  ],
+  "estrenos": [
+   "rescates: timeline, fondo park, toni lunge, toni hips"
+  ],
+  "pregunta": "¿Tú eres más de correr o de pesas? 🏃‍♂️🏋️👇",
+  "pregunta_tipo": "eleccion",
+  "estado": "programado jue 24 dic 14:00 en las 5 redes",
+  "metricool": {
+   "instagram": 483861804,
+   "tiktok": 483861830,
+   "youtube": 483861845,
+   "threads": 483861861,
+   "facebook": 483861880
+  }
+ },
+ {
+  "id": "2026-12-24-creatina",
+  "publish": "2026-12-24T20:30:00",
+  "familia": "divulgacion",
+  "formato": "mito vs realidad",
+  "documental": true,
+  "categoria": "suplementos",
+  "gancho_tipo": "curiosidad",
+  "pilar": 4,
+  "ref": "Hultman y cols. 1996, J Appl Physiol 81(1):232-237 (31 hombres; +~20 % de creatina en el músculo con 20 g/día 6 días; con 2 g/día se mantuvo 30 días; sin nada, a los 30 días igual que al principio). Kreider y cols. 2017, ISSN (posición): no hay pruebas de que la creatina del músculo baje por debajo de lo normal al dejarla, así que no parece haber una supresión a largo plazo de la síntesis propia; 3-5 g/día. Jagim y cols. 2018, Front Nutr: los ciclos no son necesarios. Viral: @podcastlahoguera2.0 «¿Hasta cuándo vas a tomar creatina?» (Instagram, 428K, 16 dic).",
+  "tema": "¿Hay que descansar de la creatina? Hultman 1996: sin tomarla, a los 30 días el músculo vuelve a como estaba; con 2 g/día se mantiene. Al dejarla, la síntesis propia vuelve a lo normal (ISSN 2017): los ciclos no hacen falta; 3-5 g/día también en Navidad",
+  "voz": "gemini-3.8-flash-tts/Achird",
+  "acento": "ES (gemini-3.5-flash, accentcheck_pc exit 0, 24 dic)",
+  "timbre": 0.963,
+  "duracion_s": 52.4,
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-24_2030_creatina.mp4",
+  "visuales": [
+   "toni shock (bg kitchen2)",
+   "head calendar",
+   "paper",
+   "num scoop",
+   "bars",
+   "invert",
+   "clock drain",
+   "split",
+   "toni think (bg lab)",
+   "stamp",
+   "head check",
+   "meter",
+   "toni point (bg gym2)",
+   "toni laugh (bg sofa)",
+   "cta"
+  ],
+  "estrenos": [
+   "rescates: meter, split, clock, fondo sofa, toni laugh"
+  ],
+  "pregunta": "¿Cuántas veces has dejado la creatina por pereza? Confesad 😅👇",
+  "pregunta_tipo": "confesion",
+  "estado": "programado jue 24 dic 20:30 en las 5 redes (primer comentario cambiado a las 10:00 para no repetir el tipo «eleccion»)",
+  "metricool": {
+   "instagram": 483878356,
+   "tiktok": 483878366,
+   "youtube": 483878379,
+   "threads": 483878394,
+   "facebook": 483878403
+  }
+ },
+ {
+  "id": "2026-12-25-flexiones",
+  "publish": "2026-12-25T07:30:00",
+  "familia": "divulgacion",
+  "formato": "análisis de un ejercicio",
+  "documental": true,
+  "categoria": "técnica / pecho",
+  "gancho_tipo": "contradiccion",
+  "pilar": 2,
+  "ref": "Cogley y cols. 2005, J Strength Cond Res 19(3):628-633: 40 personas (11 hombres y 29 mujeres), flexiones con tres anchos de manos y EMG de pectoral y tríceps: con las manos juntas, más actividad en los dos. Mide actividad, no crecimiento.",
+  "tema": "Flexiones: abrir mucho las manos no da más pecho; con las manos juntas, más actividad de pecho y tríceps (Cogley 2005) y técnica en tres puntos. Toma nueva del vídeo del 22 dic (que no pasó el control de acento)",
+  "voz": "gemini-3.8-flash-tts/Achird",
+  "acento": "ES (gemini-3.5-flash, accentcheck_pc exit 0, 24 dic; guion con más palabras con /θ/ y «tío»)",
+  "timbre": 0.952,
+  "duracion_s": 36.6,
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-25_0730_flexiones.mp4",
+  "visuales": [
+   "toni pushup (bg gym3)",
+   "num",
+   "hands",
+   "neq",
+   "toni (bg lab)",
+   "chips",
+   "xray",
+   "cta"
+  ],
+  "estrenos": [
+   "hands"
+  ],
+  "pregunta": "Del 1 al 10, ¿cuánto te cuesta bajar del todo en las flexiones? 👇",
+  "pregunta_tipo": "nota",
+  "estado": "programado vie 25 dic 07:30 en las 5 redes",
+  "metricool": {
+   "instagram": 483878811,
+   "tiktok": 483878842,
+   "youtube": 483878865,
+   "threads": 483878894,
+   "facebook": 483878918
   }
  }
 ]
