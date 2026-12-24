@@ -8,7 +8,7 @@ import json, os, sys, base64, re, time, unicodedata, urllib.request, urllib.erro
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 K = open(os.path.join(HERE, "..", "..", ".repe", "gemini_key")).read().strip()
-MODELS = ["gemini-3.5-flash", "gemini-3.8-flash", "gemini-3.7-flash"]
+MODELS = ["gemini-3.5-flash", "gemini-3.8-flash", "gemini-3.7-flash", "gemini-3-flash-preview"]  # el último, solo cuando los otros dan 429 (24 dic: validado)
 
 
 def norm(s):
