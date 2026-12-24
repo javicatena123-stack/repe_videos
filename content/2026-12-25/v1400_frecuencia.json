@@ -1,0 +1,148 @@
+{
+ "id": "2026-12-25-frecuencia",
+ "publish": "2026-12-25T14:00:00",
+ "familia": "divulgacion",
+ "formato": "mito vs realidad",
+ "documental": true,
+ "categoria": "programación",
+ "gancho_tipo": "curiosidad",
+ "pilar": 3,
+ "ref": "Schoenfeld, Ogborn y Krieger 2016, Sports Med 46(11):1689-1697 (metaanálisis: entrenar cada músculo 2 veces por semana dio más hipertrofia que 1; tamaño del efecto 0,49 frente a 0,30; en varios estudios la frecuencia iba con más volumen). Schoenfeld, Grgic y Krieger 2019, J Sports Sci (25 estudios): con el mismo volumen semanal, sin diferencias significativas entre frecuencias. Grgic, Schoenfeld y Latella 2019, J Sci Med Sport: igual.",
+ "direction_extra": "Acento de Madrid muy marcado, castellano peninsular: la z y la c de «dieciséis» (dieθiséis), «diecinueve» (dieθinueve), «veinticinco» (veintiθinco), «hacían», «haces» (haθes), «series» no, «crecía» (creθía), «once», «empate» no y «cinco» (θinco) siempre con /θ/, nunca con seseo; la s, apical, como en Madrid. Tono de colega de Madrid que te cuenta un estudio como una historia, con chispa, re-ganchos con intriga y ritmo ágil.\n",
+ "scenes": [
+  {
+   "say": "Tu día de pecho, una vez a la semana, tiene truco.",
+   "sub": "Tu *día de pecho*, una vez a la semana, *tiene truco*.",
+   "kind": "toni",
+   "action": "bench",
+   "props": "bench",
+   "bg": "gym",
+   "title": "1 DÍA DE *PECHO*",
+   "titleSize": 130,
+   "trans": "punch"
+  },
+  {
+   "say": "En dos mil dieciséis, Schoenfeld juntó los estudios que comparaban entrenar cada músculo una o dos veces por semana.",
+   "sub": "En *2016*, *Schoenfeld* juntó los estudios que comparaban entrenar cada músculo *una o dos veces* por semana.",
+   "kind": "paper",
+   "title": "METAANÁLISIS",
+   "source": "Schoenfeld y cols. · Sports Med",
+   "stamp": "2016",
+   "stampAt": 0.8,
+   "rows": [
+    {
+     "v": "1×",
+     "l": "por semana",
+     "at": 3.6
+    },
+    {
+     "v": "2×",
+     "l": "por semana",
+     "at": 4.4
+    }
+   ]
+  },
+  {
+   "say": "Y con dos días, el músculo crecía más.",
+   "sub": "Y con *dos días*, el músculo *crecía más*.",
+   "kind": "bars",
+   "caption": "CRECIMIENTO (EFECTO)",
+   "items": [
+    {
+     "label": "1 DÍA",
+     "value": 30,
+     "top": "0,30"
+    },
+    {
+     "label": "2 DÍAS",
+     "value": 49,
+     "top": "0,49",
+     "coral": true,
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "say": "Pero había trampa.",
+   "sub": "Pero había *trampa*.",
+   "kind": "invert",
+   "lines": [
+    "PERO HABÍA",
+    "*TRAMPA*"
+   ],
+   "size": 200
+  },
+  {
+   "say": "En varios de esos estudios, entrenar más días también significaba hacer más series.",
+   "sub": "En varios de esos estudios, entrenar más días también significaba *hacer más series*.",
+   "kind": "toni",
+   "action": "think",
+   "bg": "lab",
+   "title": "¿MÁS DÍAS O *MÁS SERIES*?",
+   "titleSize": 96
+  },
+  {
+   "say": "En dos mil diecinueve repitieron la cuenta con veinticinco estudios, igualando las series.",
+   "sub": "En *2019* repitieron la cuenta con *25 estudios*, igualando las series.",
+   "kind": "num",
+   "icon": "calendar",
+   "value": 25,
+   "unit": "ESTUDIOS",
+   "label": "MISMAS SERIES A LA SEMANA"
+  },
+  {
+   "say": "Y salió empate.",
+   "sub": "Y salió *empate*.",
+   "kind": "stamp",
+   "text": "EMPATE",
+   "size": 190
+  },
+  {
+   "say": "Lo que manda son las series que haces a la semana, no en cuántos días.",
+   "sub": "Lo que manda son las *series que haces a la semana*, no en cuántos días.",
+   "kind": "head",
+   "lines": [
+    "MANDAN LAS",
+    "SERIES SEMANALES"
+   ],
+   "coral": [
+    1
+   ],
+   "size": 112,
+   "mark": "check"
+  },
+  {
+   "say": "Entonces, ¿para qué repartir? Porque diez series de pecho seguidas cuesta hacerlas igual de bien.",
+   "sub": "Entonces, ¿para qué repartir? Porque *diez series de pecho seguidas* cuesta hacerlas igual de bien.",
+   "kind": "split",
+   "a": {
+    "label": "10 SERIES, 1 DÍA",
+    "toni": "shrug"
+   },
+   "b": {
+    "label": "5 + 5, 2 DÍAS",
+    "toni": "flexDouble"
+   },
+   "bdelay": 1.6,
+   "verdict": 3.4
+  },
+  {
+   "say": "Lo tuyo: si haces mucho volumen por músculo, pártelo en dos días.",
+   "sub": "Lo tuyo: si haces *mucho volumen* por músculo, *pártelo en dos días*.",
+   "kind": "toni",
+   "action": "thumbsUp",
+   "bg": "gym2",
+   "title": "PÁRTELO EN *2 DÍAS*",
+   "titleSize": 120
+  },
+  {
+   "say": "Guárdalo para cuando montes tu rutina.",
+   "sub": "*Guárdalo* para cuando montes tu rutina.",
+   "kind": "cta",
+   "l1": "GUÁRDALO",
+   "l2": "PARA CUANDO MONTES TU RUTINA",
+   "size1": 140,
+   "size2": 70
+  }
+ ]
+}
