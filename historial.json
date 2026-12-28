@@ -3364,5 +3364,201 @@
    "threads": 484389965,
    "facebook": 484389984
   }
+ },
+ {
+  "id": "2026-12-28-piano",
+  "publish": "2026-12-28T20:30:00",
+  "familia": "olla",
+  "formato": "ida de olla",
+  "categoria": "idas de olla",
+  "documental": false,
+  "gancho_tipo": "absurdo",
+  "pilar": 8,
+  "ref": "Piano de cola de concierto (Steinway D-274, ficha del fabricante): 274 cm de largo y 480 kg; hasta 20 toneladas de tensión en las cuerdas, que aguanta el arpa de hierro fundido; unas 12.000 piezas.",
+  "variante": "epica",
+  "eje": "con_que",
+  "tema": "Ida de olla: hip thrust con un piano de cola de concierto encima (480 kg, 20 t de tensión en las cuerdas, más de 12.000 piezas) y, encima, sin apretar el glúteo arriba",
+  "metricool": {
+   "facebook": 490185856,
+   "instagram": 490185426,
+   "threads": 490185695,
+   "tiktok": 490185459,
+   "youtube": 490185613
+  },
+  "voz": "gemini-3.8-flash-tts/Achird (toma 1; recortadas las instrucciones leídas)",
+  "acento": "ES (gemini-3.5-flash)",
+  "timbre": 0.954,
+  "duracion_s": 23.97,
+  "visuales": [
+   "ollaPiano (bg auditorio)",
+   "ollaPiano (bg auditorio)",
+   "ollaPiano (bg auditorio)",
+   "ollaPiano (bg auditorio)",
+   "ollaPiano (bg auditorio)",
+   "ollaCta"
+  ],
+  "estrenos": [
+   "hipthrust",
+   "auditorio",
+   "ollaPiano"
+  ],
+  "estado": "programado lun 28 dic 20:30 en las 5 redes",
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-28_2030_piano.mp4",
+  "pregunta": "¿Qué es lo más raro que has visto cargar en el gym? 👇",
+  "pregunta_tipo": "absurda"
+ },
+ {
+  "id": "2026-12-29-remo",
+  "publish": "2026-12-29T07:30:00",
+  "familia": "divulgacion",
+  "formato": "análisis de un ejercicio",
+  "categoria": "técnica / espalda",
+  "documental": true,
+  "gancho_tipo": "contradiccion",
+  "pilar": 2,
+  "ref": "Fenwick, Brown y McGill (2009, J Strength Cond Res 23(2):350-358): el remo inclinado de pie activa mucho y por igual toda la espalda, pero es el que más carga la zona lumbar de los tres remos medidos. Lehman y cols. (2004, Dynamic Medicine 3:4): dorsal, trapecio medio y romboides en los remos.",
+  "tema": "Técnica: remo con barra, qué trabaja (dorsal, trapecio, romboides; lumbar en isométrico) y 3 claves (45°, barra al ombligo, sin tirones)",
+  "metricool": {
+   "facebook": 490200607,
+   "instagram": 490200457,
+   "threads": 490200565,
+   "tiktok": 490200489,
+   "youtube": 490200528
+  },
+  "voz": "gemini-3.8-flash-tts/Achird (toma 1)",
+  "acento": "ES (gemini-3-flash-preview: los demás modelos, sin cupo o sin respuesta)",
+  "timbre": 0.959,
+  "duracion_s": 30.23,
+  "visuales": [
+   "toni row (bg gym2)",
+   "xray",
+   "paper",
+   "toni row (bg gym3)",
+   "toni row (bg gym)",
+   "split",
+   "cta"
+  ],
+  "estrenos": [],
+  "estado": "programado mar 29 dic 07:30 en las 5 redes",
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-29_0730_remo.mp4",
+  "pregunta": "¿Te han corregido alguna vez la técnica del remo? 👇",
+  "pregunta_tipo": "experiencia"
+ },
+ {
+  "id": "2026-12-29-legcurl",
+  "publish": "2026-12-29T14:00:00",
+  "familia": "divulgacion",
+  "formato": "¿cuál trabaja más?",
+  "categoria": "máquinas / femoral",
+  "documental": true,
+  "gancho_tipo": "cifra",
+  "pilar": 1,
+  "ref": "Maeo y cols. (2021, Med Sci Sports Exerc 53(4):825-837): 20 adultos sin entrenar, una pierna en curl femoral sentado y la otra tumbado, 5 × 10 al 70 %, 2 días por semana, 12 semanas, resonancia magnética: volumen del femoral entero +14 % sentado contra +9 % tumbado (14/9 = 1,56: un 50 % más). Explicación de los autores: sentado, con la cadera flexionada, el femoral trabaja más estirado.",
+  "tema": "Curl femoral sentado o tumbado (Maeo 2021): +14 % sentado contra +9 % tumbado; sentado, el femoral trabaja más estirado",
+  "metricool": {
+   "facebook": 490261293,
+   "instagram": 490261143,
+   "threads": 490261248,
+   "tiktok": 490261179,
+   "youtube": 490261219
+  },
+  "voz": "gemini-3.8-flash-tts/Achird (toma 3; la 1 con el modelo bueno y la 2 lite salieron LATAM)",
+  "acento": "ES (gemini-3-flash-preview)",
+  "timbre": 0.945,
+  "duracion_s": 33.73,
+  "visuales": [
+   "legcurl",
+   "num",
+   "timeline",
+   "legcurl",
+   "toni think (bg lab)",
+   "head",
+   "toni point (bg gym3)",
+   "stamp"
+  ],
+  "estrenos": [
+   "legcurl"
+  ],
+  "estado": "programado mar 29 dic 14:00 en las 5 redes",
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-29_1400_legcurl.mp4",
+  "pregunta": "¿Tú el curl femoral sentado o tumbado? 👇",
+  "pregunta_tipo": "eleccion"
+ },
+ {
+  "id": "2026-12-30-campanadas",
+  "publish": "2026-12-30T14:00:00",
+  "familia": "olla",
+  "formato": "ida de olla",
+  "categoria": "idas de olla",
+  "documental": false,
+  "gancho_tipo": "absurdo",
+  "pilar": 8,
+  "ref": "Reloj de la Puerta del Sol (José Rodríguez Losada), inaugurado el 19 nov 1866 (Comunidad de Madrid); los relojeros sueltan a mano la bola 28 s antes de las 12 campanadas (El Debate, 21 dic 2025); a la hora en punto, los cuartos dan 8 toques antes de la hora (Relojería Losada a Maldita.es, oct 2026); péndulo de unos 3 m (plan de la tanda).",
+  "variante": "epica",
+  "eje": "momento+donde",
+  "tema": "Ida de olla: una sentadilla por campanada en la Puerta del Sol (bola soltada a mano 28 s antes, 8 toques de cuartos, péndulo de 3 m desde 1866) y, encima, media sentadilla",
+  "metricool": {
+   "facebook": 490293646,
+   "instagram": 490293420,
+   "threads": 490293597,
+   "tiktok": 490293497,
+   "youtube": 490293539
+  },
+  "voz": "gemini-3.8-flash-tts/Achird (toma 1; recortadas las instrucciones leídas)",
+  "acento": "ES (gemini-3-flash-preview)",
+  "timbre": 0.949,
+  "duracion_s": 24.47,
+  "visuales": [
+   "ollaCampanas (bg plazaNoche)",
+   "ollaCampanas (bg plazaNoche)",
+   "ollaCampanas (bg plazaNoche)",
+   "ollaCampanas (bg plazaNoche)",
+   "ollaCampanas (bg plazaNoche)",
+   "ollaCta"
+  ],
+  "estrenos": [
+   "plazaNoche",
+   "ollaCampanas"
+  ],
+  "estado": "programado mié 30 dic 14:00 en las 5 redes; verify_pc pendiente (sin cupo de Gemini el 28 dic), se repite el 29 por la mañana",
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-30_1400_campanadas.mp4",
+  "pregunta": "¿Entrenas el día 31 o te lo tomas libre? 👇",
+  "pregunta_tipo": "habito"
+ },
+ {
+  "id": "2026-12-30-dominadas",
+  "publish": "2026-12-30T20:30:00",
+  "familia": "curiosidad",
+  "formato": "curiosidad",
+  "categoria": "curiosidad",
+  "documental": false,
+  "gancho_tipo": "cifra",
+  "pilar": 8,
+  "ref": "Guinness World Records, «Most pull ups in 24 hours (male)»: 12.345, Enrique Zapata (México), Querétaro, 31 ene 2026, tras más de cinco años de práctica. Cuentas: 12.345/24 = 514 por hora; 86.400 s/12.345 = 7,0 s; con el supuesto de 60 cm por dominada, 7.407 m (Aconcagua, 6.961 m).",
+  "tema": "Curiosidad: el récord de dominadas en 24 horas (12.345, Enrique Zapata, 2026): 514 por hora, una cada 7 s, más de 7 km de subida; detrás, 5 años de sobrecarga progresiva",
+  "metricool": {
+   "facebook": 490213569,
+   "instagram": 490213391,
+   "threads": 490213531,
+   "tiktok": 490213439,
+   "youtube": 490213497
+  },
+  "voz": "gemini-3.8-flash-lite-tts/Achird (toma 3; las 1-2 con el modelo bueno salieron LATAM)",
+  "acento": "ES (gemini-3.5-flash)",
+  "timbre": 0.954,
+  "duracion_s": 23.54,
+  "visuales": [
+   "toni pullup (bg park2)",
+   "clock",
+   "toni pullup (bg himalaya)",
+   "timeline",
+   "toni hips (bg spotlight)",
+   "cta"
+  ],
+  "estrenos": [],
+  "estado": "programado mié 30 dic 20:30 en las 5 redes (iba el lun 28 a las 14:00; el PC no respondió)",
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-30_2030_dominadas.mp4",
+  "pregunta": "¿Cuál es tu récord de dominadas en un día? 👇",
+  "pregunta_tipo": "cifra"
  }
 ]
