@@ -1,0 +1,80 @@
+{
+ "id": "2026-12-30-campanadas",
+ "publish": "2026-12-30T14:00:00",
+ "familia": "olla",
+ "formato": "ida de olla",
+ "variante": "epica",
+ "eje": "momento+donde",
+ "gancho_tipo": "absurdo",
+ "pilar": 8,
+ "documental": false,
+ "categoria": "idas de olla",
+ "ref": "Reloj de la Puerta del Sol (José Rodríguez Losada), inaugurado el 19 nov 1866 (Comunidad de Madrid); los relojeros sueltan a mano la bola 28 s antes de las 12 campanadas (El Debate, 21 dic 2025); a la hora en punto, los cuartos dan 8 toques antes de la hora (Relojería Losada a Maldita.es, oct 2026); péndulo de unos 3 m (plan de la tanda).",
+ "direction_extra": "Acento de Madrid muy marcado, castellano peninsular: la z y la c de «hacer» (haθer), «doce» no aparece, «sueltan» no, «once» no, «cansa» no, «cien» no, «empiezas» (empieθas), «sentadilla» no, «cero» no y «Sol» con s apical; «cuartos», «péndulo». Siempre /θ/ en z y ce/ci, nunca seseo; la s, apical, como en Madrid. Tono de documental serio y muy seguro, como un experto explicando algo importantísimo. Medio segundo de silencio antes de «Pero lo peor es otro».",
+ "scenes": [
+  {
+   "say": "Por qué no deberías hacer una sentadilla por campanada en Sol.",
+   "sub": "Por qué no deberías hacer *una sentadilla por campanada* en *Sol*.",
+   "kind": "ollaCampanas",
+   "bg": "plazaNoche",
+   "title": "1 SENTADILLA = *1 CAMPANADA*",
+   "titleSize": 86,
+   "trans": "punch"
+  },
+  {
+   "say": "Primero: la bola la sueltan a mano veintiocho segundos antes. Ya vas bajando.",
+   "sub": "Primero: la bola la sueltan *a mano* *28 segundos antes*. Ya vas bajando.",
+   "kind": "ollaCampanas",
+   "bg": "plazaNoche",
+   "ball": {
+    "at": 0.5
+   },
+   "drop": false
+  },
+  {
+   "say": "Segundo: los cuartos. Ocho toques que no cuentan. Tú ya llevas ocho.",
+   "sub": "Segundo: los cuartos. *Ocho toques* que *no cuentan*. Tú ya llevas *ocho*.",
+   "kind": "ollaCampanas",
+   "bg": "plazaNoche",
+   "ballDown": true,
+   "cuartos": {
+    "at": 0.9,
+    "gap": 0.36
+   },
+   "drop": false
+  },
+  {
+   "say": "Tercero: su péndulo mide tres metros y funciona desde 1866. Él no se cansa.",
+   "sub": "Tercero: su péndulo mide *tres metros* y funciona *desde 1866*. Él *no se cansa*.",
+   "kind": "ollaCampanas",
+   "bg": "plazaNoche",
+   "ballDown": true,
+   "pendulo": {
+    "at": 0.5
+   },
+   "drop": false
+  },
+  {
+   "say": "Pero lo peor es otro: empiezas el año con media sentadilla.",
+   "sub": "Pero lo peor es otro: empiezas el año con *media sentadilla*.",
+   "kind": "ollaCampanas",
+   "bg": "plazaNoche",
+   "ballDown": true,
+   "bad": {
+    "at": 1.4,
+    "y": 200
+   },
+   "chime": 0.2,
+   "drop": false
+  },
+  {
+   "say": "¿Delante de quién no harías tú sentadillas? Os leo.",
+   "sub": "¿Delante de quién no harías tú sentadillas? *Os leo*.",
+   "kind": "ollaCta",
+   "l1": "OS LEO",
+   "l2": "¿DELANTE DE QUIÉN NO HARÍAS SENTADILLAS?",
+   "size1": 150,
+   "size2": 56
+  }
+ ]
+}

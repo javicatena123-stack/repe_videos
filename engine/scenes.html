@@ -1474,6 +1474,78 @@ KINDS.ollaAbyss=(p)=>{const S=p.scale||1.3,tx=p.tx??540,ty=p.ty??(p.title?760:74
     if(p.bathy){const k=clamp(t/(D||3));q("sub").setAttribute("transform",`translate(${(tx+250).toFixed(0)} ${(-160+k*520).toFixed(1)})`);const mins=Math.round(288*clamp(t/(D*.85||2.5)));q("clt").textContent=`${Math.floor(mins/60)} H ${String(mins%60).padStart(2,"0")}`;}
   };};
 
+/* ================================================================ OLLA · campanadas (28 dic 2026)
+   «Una sentadilla por campanada» · bg "plazaNoche" · kind ollaCampanas
+   Fachada y torre de reloj genéricas (sin escudos, banderas ni nombres), bola en el mástil, campana, confeti.
+   p.ball{at}: panel «LA BOLA SE SUELTA A MANO / 28 S ANTES» y la bola baja.
+   p.cuartos{at,gap}: 8 toques de campana, panel que cuenta los toques y contador de repes de Toni.
+   p.pendulo{at}: panel con un péndulo que oscila (2 s por recorrido), «PÉNDULO DE 3 M / DESDE 1866».
+   p.bad{at,y}: media sentadilla, flecha a la cadera y sello «MEDIA SENTADILLA».
+   p.phase (1.0): desfase del ciclo para que el fotograma 0 ya pille a Toni abajo. */
+BGS.plazaNoche=()=>({far:`<defs><linearGradient id="pnSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1330"/><stop offset="1" stop-color="#2b2457"/></linearGradient></defs>${bR(-60,-60,1200,BGHZ+60,"url(#pnSky)")}
+   ${[...Array(40)].map((_,i)=>bC((i*137)%1100,(i*89)%700+20,i%5?2:3.5,"#fff",`opacity="${.35+(i%4)*.15}"`)).join("")}
+   ${[...Array(9)].map((_,i)=>`<path d="M${-60+i*150} ${BGHZ-90} q75 40 150 0" stroke="#ffd98a" stroke-width="3" fill="none" opacity=".55"/>${[0,1,2,3,4].map(j=>bC(-60+i*150+15+j*30,BGHZ-90+16*Math.sin((j+.5)/5*Math.PI),6,j%2?"#ffd98a":"#ff8f7a")).join("")}`).join("")}`,
+  mid:"",near:"",
+  floor:`<path d="M-60 ${BGHZ-20} H1140 V1980 H-60 Z" fill="#4b4a5e"/>${[...Array(14)].map((_,i)=>`<path d="M${540+(i-6.5)*60} ${BGHZ-20} L${540+(i-6.5)*230} 1980" stroke="#3c3b4d" stroke-width="5"/>`).join("")}
+   ${[0,1,2,3].map(i=>`<path d="M-60 ${BGHZ+20+i*i*40+i*30} H1140" stroke="#3c3b4d" stroke-width="4" opacity=".7"/>`).join("")}
+   <path d="M-60 1640 H1140 V1980 H-60 Z" fill="#0b0a14"/>${[...Array(13)].map((_,i)=>`<ellipse cx="${-30+i*95}" cy="${1660+(i%2)*14}" rx="40" ry="48" fill="#17152a"/><path d="M${-85+i*95} ${1760+(i%2)*14} q55 -60 110 0" fill="#17152a"/>`).join("")}`});
+KINDS.ollaCampanas=(p)=>{const T=window.RepeToni,K="#1A1419",G="#d9a93a";const S=p.scale||0.8,per=p.period||1.8,tx=p.tx??300,ty=p.ty??860,ph=p.phase??1.0;
+  const TX=730;
+  const win=(x,y)=>`<g transform="translate(${x} ${y})"><rect x="-26" y="-40" width="52" height="80" rx="4" fill="#ffd98a" stroke="#f4efe6" stroke-width="7"/><path d="M0 -40 V40 M-26 0 H26" stroke="#c89a4a" stroke-width="3"/><rect x="-34" y="40" width="68" height="10" fill="#f4efe6"/></g>`;
+  const ticks=[...Array(12)].map((_,i)=>{const a=i*30*Math.PI/180;return `<path d="M${(58*Math.sin(a)).toFixed(1)} ${(-58*Math.cos(a)).toFixed(1)} L${(68*Math.sin(a)).toFixed(1)} ${(-68*Math.cos(a)).toFixed(1)}" stroke="#111013" stroke-width="${i%3?4:8}" stroke-linecap="round"/>`;}).join("");
+  const CF=[...Array(46)].map((_,i)=>({x:(i*97)%1080,s:.6+((i*37)%10)/10,c:["#ff5a4e","#ffd98a","#7fd3ff","#fff","#c8f135"][i%5],ph:(i*0.37)%1,r:(i*53)%360}));
+  const box=el(`<svg width="1080" height="1300" viewBox="0 0 1080 1300" overflow="visible">
+    <g data-r="fac"><rect x="-60" y="560" width="1200" height="300" fill="#d9b98a" stroke="${K}" stroke-width="8"/><rect x="-60" y="548" width="1200" height="22" fill="#f4efe6" stroke="${K}" stroke-width="6"/>
+      ${[...Array(10)].map((_,i)=>win(20+i*115,640)).join("")}${[...Array(10)].map((_,i)=>win(20+i*115,770)).join("")}
+      <rect x="-60" y="700" width="1200" height="12" fill="#c9a676"/></g>
+    <g data-r="tower"><rect x="${TX-110}" y="330" width="220" height="230" fill="#e3c79b" stroke="${K}" stroke-width="8"/><rect x="${TX-130}" y="320" width="260" height="22" fill="#f4efe6" stroke="${K}" stroke-width="6"/>
+      <circle cx="${TX}" cy="445" r="80" fill="#f8f5ee" stroke="${K}" stroke-width="9"/><circle cx="${TX}" cy="445" r="72" fill="none" stroke="${G}" stroke-width="4"/>
+      <g transform="translate(${TX} 445)">${ticks}<path data-r="hh" d="M0 8 V-40" stroke="#111013" stroke-width="10" stroke-linecap="round"/><path data-r="mh" d="M0 10 V-60" stroke="#111013" stroke-width="6" stroke-linecap="round"/><circle r="8" fill="${CORAL}"/></g>
+      <path d="M${TX-80} 320 L${TX-60} 240 M${TX+80} 320 L${TX+60} 240 M${TX-60} 240 Q${TX} 190 ${TX+60} 240" stroke="#2d2932" stroke-width="10" fill="none" stroke-linecap="round"/>
+      <g data-r="bell" transform="translate(${TX} 232)"><path d="M-34 70 Q-34 6 0 4 Q34 6 34 70 Z" fill="${G}" stroke="${K}" stroke-width="7"/><rect x="-42" y="64" width="84" height="12" rx="6" fill="#b8862c" stroke="${K}" stroke-width="5"/><circle cy="82" r="9" fill="#8a6420"/></g>
+      <path d="M${TX} 200 V60" stroke="#2d2932" stroke-width="12" stroke-linecap="round"/><path d="M${TX} 200 V60" stroke="#8d8794" stroke-width="4"/>
+      <g data-r="ball"><circle cx="${TX}" cy="0" r="30" fill="#e9e4ef" stroke="${K}" stroke-width="7"/><path d="M${TX-30} 0 H${TX+30} M${TX} -30 Q${TX-16} 0 ${TX} 30 Q${TX+16} 0 ${TX} -30" stroke="#8d8794" stroke-width="4" fill="none"/></g>
+      <text data-r="dong" x="${TX+70}" y="250" font-family="Anton" font-size="64" fill="${CORAL}" opacity="0" style="paint-order:stroke" stroke="#111013" stroke-width="8">¡DONG!</text></g>
+    <g data-r="tn"></g>
+    <g data-r="cf">${CF.map((c,i)=>`<rect data-c="${i}" x="-8" y="-4" width="16" height="9" rx="2" fill="${c.c}"/>`).join("")}</g>
+    <g data-r="ar" opacity="0"><path d="M0 0 L-60 -70" stroke="${CORAL}" stroke-width="16" stroke-linecap="round"/><path d="M0 0 L-46 -8 M0 0 L-6 -46" stroke="${CORAL}" stroke-width="16" stroke-linecap="round"/></g>
+    <g data-r="st" opacity="0"><rect x="-330" y="-80" width="660" height="160" rx="26" fill="#111013" stroke="${CORAL}" stroke-width="12"/><text x="0" y="34" font-family="Anton" font-size="88" text-anchor="middle" fill="${CORAL}">MEDIA SENTADILLA</text></g>
+  </svg>`,"left:0;top:0;width:1080px;height:1300px;pointer-events:none");
+  const q=k=>box.querySelector(`[data-r=${k}]`);const it=T.create({view:"side",standalone:false});q("tn").appendChild(it.g);
+  const ttl=p.title?el(`<div class="anton" style="font-size:${p.titleSize||88}px;text-align:center;width:1040px;text-shadow:0 5px 0 rgba(17,16,19,.9),0 0 26px rgba(17,16,19,.85)">${p.title.split("*").map((x,i)=>i%2?`<span class="coral">${chars(x)}</span>`:chars(x)).join("")}</div>`,"left:20px;top:-14px;width:1040px"):null;const tc=ttl?[...ttl.querySelectorAll(".ch")]:[];
+  const pn=(lab,val,vs)=>el(`<div style="background:#111013;border:6px solid #fff;border-radius:26px;padding:6px 32px 12px;text-align:center"><div class="lbl" style="font-size:34px;color:#cfcad5;white-space:nowrap">${esc(lab)}</div><div class="anton coral" data-r="v" style="font-size:${vs||88}px;line-height:1.05;white-space:nowrap">${esc(val)}</div></div>`,`left:36px;top:${p.panelTop??150}px;transform-origin:0 50%`);
+  const pb=p.ball?pn("LA BOLA SE SUELTA A MANO","28 S ANTES"):null,pc=p.cuartos?pn("CUARTOS: NO CUENTAN","0 TOQUES",84):null;
+  let pp=null;if(p.pendulo){pp=el(`<div style="background:#111013;border:6px solid #fff;border-radius:26px;padding:10px 28px 12px;display:flex;align-items:center;gap:18px"><svg width="150" height="230" viewBox="-75 -10 150 230" overflow="visible"><rect x="-40" y="-10" width="80" height="16" rx="6" fill="#8d8794"/><g data-r="pd"><path d="M0 0 V170" stroke="${G}" stroke-width="7"/><circle cy="182" r="28" fill="${G}" stroke="${K}" stroke-width="6"/></g></svg><div style="text-align:left"><div class="lbl" style="font-size:34px;color:#cfcad5;white-space:nowrap">PÉNDULO</div><div class="anton coral" style="font-size:96px;line-height:1">3 M</div><div class="anton" style="font-size:52px;color:#fff;white-space:nowrap">DESDE 1866</div></div></div>`,`left:36px;top:${p.panelTop??150}px;transform-origin:0 50%`);}
+  const reps=p.cuartos?el(`<div class="anton" style="font-size:58px;background:${CORAL};color:#111013;border:6px solid #111013;border-radius:20px;padding:0 22px;white-space:nowrap">TÚ: <span data-r="n">0</span></div>`,`left:${tx-90}px;top:${ty-470}px;transform-origin:50% 50%`):null;
+  if(p.drop!==false)shake(.05,.35,14);if(p.bad)shake(p.bad.at+.2,.35,14);if(p.cuartos)shake(p.cuartos.at,.25,8);
+  const gap=p.cuartos?.gap??.36;
+  return t=>{if(ttl)popChars(tc,t,.02,.018,.25);
+    const tt=t+ph;const badOn=p.bad&&t>p.bad.at;let pose=T.pose("squat",tt,{period:per,sweat:true});
+    if(badOn){const f=.4;pose.legNear.hip*=f;pose.legNear.kn*=f;pose.legNear.an=pose.legNear.kn-pose.legNear.hip;pose.legFar.hip*=f;pose.legFar.kn*=f;pose.legFar.an=pose.legFar.kn-pose.legFar.hip;
+      pose.torso*=f;pose.head*=f;pose.armNear.sh=4+(pose.armNear.sh-4)*f;pose.armFar.sh=2+(pose.armFar.sh-2)*f;pose=T.ground(pose,0,"near",0);}
+    it.set(pose);q("tn").setAttribute("transform",`translate(${tx} ${ty}) scale(${S})`);
+    // reloj: 11:59 -> 12:00
+    const ma=-6+6*clamp(t/3.5);q("mh").setAttribute("transform",`rotate(${ma.toFixed(2)})`);q("hh").setAttribute("transform",`rotate(${(-0.5+0.5*clamp(t/3.5)).toFixed(2)})`);
+    // bola: baja por el mástil
+    let by=74;if(p.ball){by=74+120*easeOut((t-p.ball.at-.2)/2.6);}else if(p.ballDown){by=194;}else{by=74+40*clamp(t/6);}
+    q("ball").setAttribute("transform",`translate(0 ${by.toFixed(1)})`);
+    // campana y toques
+    let sw=0,dg=0;if(p.cuartos){const a=p.cuartos.at;const n=Math.max(0,Math.min(8,Math.floor((t-a)/gap)+1));const ph2=(t-a)/gap;
+      if(t>=a&&n<=8&&ph2<8){const fr=ph2%1;sw=16*Math.sin(fr*Math.PI*2)*(1-fr);dg=1-fr;}
+      pc.querySelector("[data-r=v]").textContent=`${t<a?0:n} TOQUE${n===1?"":"S"}`;pc.style.transform=`scale(${Math.max(0,pop(t,a-.25,.3))})`;
+      reps.querySelector("[data-r=n]").textContent=String(t<a?0:n);reps.style.transform=`scale(${Math.max(0,pop(t,a,.3))*(1+.06*dg)})`;}
+    if(p.chime){const ph2=(t-p.chime)/.9;if(t>p.chime){const fr=ph2%1;sw=14*Math.sin(fr*Math.PI*2)*(1-fr);dg=1-fr;}}
+    q("bell").setAttribute("transform",`translate(${TX} 232) rotate(${sw.toFixed(2)})`);q("dong").setAttribute("opacity",(dg*.95).toFixed(2));
+    if(pb)pb.style.transform=`scale(${Math.max(0,pop(t,p.ball.at,.3))})`;
+    if(pp){pp.style.transform=`scale(${Math.max(0,pop(t,p.pendulo.at,.3))})`;pp.querySelector("[data-r=pd]").setAttribute("transform",`rotate(${(18*Math.sin(t*Math.PI/2)).toFixed(2)})`);}
+    // confeti
+    const cfOn=p.confetti!==false;q("cf").setAttribute("opacity",cfOn?1:0);
+    if(cfOn)CF.forEach((c,i)=>{const y=((t*(170+c.s*120)+c.ph*1300)%1300)-60;const x=c.x+30*Math.sin(t*2+i);box.querySelector(`[data-c="${i}"]`).setAttribute("transform",`translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${(c.r+t*200*c.s).toFixed(0)}) scale(${c.s.toFixed(2)})`);});
+    if(p.bad){const a=p.bad.at;const hp=T.worldPoint("side",pose,"pelvis",[0,0]);const hx=tx+hp[0]*S,hy=ty+hp[1]*S;
+      q("ar").setAttribute("opacity",t>a?1:0);q("ar").setAttribute("transform",`translate(${(hx+30).toFixed(0)} ${(hy+70).toFixed(0)}) rotate(160) scale(${Math.max(.001,pop(t,a,.3))})`);
+      q("st").setAttribute("opacity",t>a+.2?1:0);q("st").setAttribute("transform",`translate(540 ${p.bad.y??190}) rotate(-6) scale(${Math.max(.001,pop(t,a+.2,.3))*(1+.03*Math.sin(t*7))})`);}
+  };};
+
 /* ================================================================ CURIOSIDADES · deporte
    F1 (30 nov 2026): kind curF1 — Toni en un monoplaza genérico (sin escuderías, números ni marcas)
    params: tx, ty, action (idle), sweat, temp {to,at}, g {at} (cabeza que «pesa» 35 kg), hr {at}, kgloss {at}, shake */
