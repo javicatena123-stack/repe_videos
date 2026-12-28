@@ -1,0 +1,96 @@
+{
+ "id": "2026-12-29-remo",
+ "publish": "2026-12-29T07:30:00",
+ "familia": "divulgacion",
+ "formato": "análisis de un ejercicio",
+ "documental": true,
+ "categoria": "técnica / espalda",
+ "gancho_tipo": "contradiccion",
+ "pilar": 2,
+ "ref": "Fenwick, Brown y McGill (2009, J Strength Cond Res 23(2):350-358): el remo inclinado de pie activa mucho y por igual toda la espalda, pero es el que más carga la zona lumbar de los tres remos medidos. Lehman y cols. (2004, Dynamic Medicine 3:4): dorsal, trapecio medio y romboides en los remos.",
+ "direction_extra": "Acento de Madrid muy marcado, castellano peninsular: z, ce y ci siempre con /θ/ («haces» = «haθes», «cinco» = «θinco», «cuarenta» no, «canadiense» = «canadiense», «balancearte» = «balanθearte», «inclinada» no), nunca con seseo; la s, apical, como en Madrid. Tono de colega de gimnasio que explica la técnica con seguridad y energía.\n",
+ "scenes": [
+  {
+   "kind": "toni",
+   "action": "row",
+   "bg": "gym2",
+   "title": "REMO CON *BARRA*",
+   "titleSize": 120,
+   "trans": "punch",
+   "say": "Tu remo con barra trabaja casi toda la espalda. Si lo haces así.",
+   "sub": "Tu remo con barra trabaja *casi toda la espalda*. Si lo haces así."
+  },
+  {
+   "kind": "xray",
+   "mark": "lats",
+   "title": "TRABAJA LA *ESPALDA*",
+   "titleSize": 104,
+   "label": "ESPALDA",
+   "say": "Tiran el dorsal, el trapecio y los romboides, con ayuda del hombro de atrás y del bíceps.",
+   "sub": "Tiran el *dorsal*, el *trapecio* y los *romboides*, con ayuda del hombro de atrás y del bíceps."
+  },
+  {
+   "kind": "paper",
+   "title": "ESTUDIO",
+   "source": "Fenwick, Brown y McGill · J Strength Cond Res",
+   "stamp": "2009",
+   "stampAt": 0.8,
+   "rows": [
+    {
+     "v": "3",
+     "l": "remos medidos",
+     "at": 2.4
+    },
+    {
+     "v": "1.º",
+     "l": "en carga lumbar: el de barra",
+     "at": 4.4
+    }
+   ],
+   "say": "Y la lumbar aguanta sin moverse: en un estudio canadiense de 2009, fue el remo que más la cargó de los tres que midieron.",
+   "sub": "Y la lumbar aguanta *sin moverse*: en un estudio canadiense de 2009, fue el remo que *más la cargó* de los tres que midieron."
+  },
+  {
+   "kind": "toni",
+   "action": "row",
+   "bg": "gym3",
+   "title": "1. ESPALDA *RECTA*",
+   "titleSize": 120,
+   "say": "Uno: espalda recta, inclinada unos cuarenta y cinco grados, sin redondear.",
+   "sub": "Uno: *espalda recta*, inclinada unos *45 grados*, sin redondear."
+  },
+  {
+   "kind": "toni",
+   "action": "row",
+   "bg": "gym",
+   "title": "2. AL *OMBLIGO*",
+   "titleSize": 130,
+   "say": "Dos: la barra sube al ombligo, no al pecho, con los codos pegados.",
+   "sub": "Dos: la barra sube *al ombligo*, no al pecho, con los *codos pegados*."
+  },
+  {
+   "kind": "split",
+   "a": {
+    "label": "CON TIRONES",
+    "toni": "nope"
+   },
+   "b": {
+    "label": "CONTROLADO",
+    "toni": "thumbsUp"
+   },
+   "bdelay": 1.0,
+   "verdict": 2.2,
+   "say": "Tres: sin tirones. Si tienes que balancearte, sobra peso.",
+   "sub": "Tres: *sin tirones*. Si tienes que balancearte, *sobra peso*."
+  },
+  {
+   "kind": "cta",
+   "l1": "GUÁRDALO",
+   "l2": "PARA TU DÍA DE ESPALDA",
+   "size1": 140,
+   "size2": 74,
+   "say": "Guárdalo para tu próximo día de espalda.",
+   "sub": "*Guárdalo* para tu próximo día de espalda."
+  }
+ ]
+}
