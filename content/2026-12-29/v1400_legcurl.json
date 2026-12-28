@@ -1,0 +1,121 @@
+{
+ "id": "2026-12-29-legcurl",
+ "publish": "2026-12-29T14:00:00",
+ "familia": "divulgacion",
+ "formato": "¿cuál trabaja más?",
+ "documental": true,
+ "categoria": "máquinas / femoral",
+ "gancho_tipo": "cifra",
+ "pilar": 1,
+ "ref": "Maeo y cols. (2021, Med Sci Sports Exerc 53(4):825-837): 20 adultos sin entrenar, una pierna en curl femoral sentado y la otra tumbado, 5 × 10 al 70 %, 2 días por semana, 12 semanas, resonancia magnética: volumen del femoral entero +14 % sentado contra +9 % tumbado (14/9 = 1,56: un 50 % más). Explicación de los autores: sentado, con la cadera flexionada, el femoral trabaja más estirado.",
+ "direction_extra": "Acento de Madrid muy marcado, castellano peninsular: la z y la c de «crece» (creθe), «cincuenta» (θincuenta), «ciento» (θiento), «doce» (doθe), «catorce» (catorθe), «resonancia» (resonanθia), «hace» (haθe) y «cruza» (cruθa) siempre con /θ/, nunca con seseo; la s, apical, como en Madrid. Tono de colega de Madrid que te cuenta un estudio con chispa y ritmo ágil.",
+ "scenes": [
+  {
+   "say": "Sentado, tu femoral crece un cincuenta por ciento más.",
+   "sub": "*Sentado*, tu femoral crece *un 50 % más*.",
+   "kind": "legcurl",
+   "mode": "duo",
+   "title": "¿SENTADO O *TUMBADO*?",
+   "titleSize": 88,
+   "trans": "punch",
+   "y": -60,
+   "titleTop": -24
+  },
+  {
+   "say": "Un estudio japonés de 2021 lo midió con resonancia magnética en veinte personas.",
+   "sub": "Un estudio japonés de *2021* lo midió con *resonancia magnética* en *20 personas*.",
+   "kind": "num",
+   "value": 20,
+   "unit": "PERSONAS",
+   "label": "MAEO Y COLS. · 2021",
+   "icon": "legs",
+   "at": 0.6
+  },
+  {
+   "say": "Cada una entrenó una pierna sentada y la otra tumbada: doce semanas, dos días por semana.",
+   "sub": "Cada una entrenó *una pierna sentada* y *la otra tumbada*: *12 semanas*, dos días por semana.",
+   "kind": "timeline",
+   "max": 12,
+   "ticks": [
+    0,
+    4,
+    8,
+    12
+   ],
+   "tlabels": [
+    "SEM 0",
+    "4",
+    "8",
+    "12"
+   ],
+   "marks": [
+    {
+     "from": 0,
+     "to": 12,
+     "label": "5 × 10 · 2 DÍAS/SEMANA",
+     "coral": true
+    }
+   ]
+  },
+  {
+   "say": "Resultado: el femoral creció un catorce por ciento sentado y solo un nueve tumbado.",
+   "sub": "Resultado: el femoral creció *un 14 %* sentado y solo *un 9 %* tumbado.",
+   "kind": "legcurl",
+   "mode": "duo",
+   "title": "12 SEMANAS *DESPUÉS*",
+   "titleSize": 88,
+   "pct": {
+    "at": 1.0,
+    "a": "+14 %",
+    "b": "+9 %"
+   },
+   "win": {
+    "at": 3.0
+   },
+   "y": -60,
+   "titleTop": -24
+  },
+  {
+   "say": "¿Por qué? Porque sentado tienes la cadera doblada.",
+   "sub": "¿Por qué? Porque sentado tienes la *cadera doblada*.",
+   "kind": "toni",
+   "action": "think",
+   "bg": "lab",
+   "title": "¿POR *QUÉ*?",
+   "titleSize": 130
+  },
+  {
+   "say": "Y el femoral, que cruza cadera y rodilla, trabaja más estirado. Y estirado, crece más.",
+   "sub": "Y el femoral, que cruza *cadera y rodilla*, trabaja *más estirado*. Y estirado, *crece más*.",
+   "kind": "head",
+   "lines": [
+    "MÁS ESTIRADO,",
+    "MÁS CRECE"
+   ],
+   "coral": [
+    1
+   ],
+   "size": 140,
+   "icon": "legs"
+  },
+  {
+   "say": "Así que, si tu gimnasio tiene las dos máquinas, elige la sentada.",
+   "sub": "Así que, si tu gimnasio tiene *las dos máquinas*, elige *la sentada*.",
+   "kind": "toni",
+   "action": "point",
+   "bg": "gym3",
+   "title": "ELIGE *SENTADO*",
+   "titleSize": 130
+  },
+  {
+   "say": "Guárdalo para tu próximo día de pierna.",
+   "sub": "*Guárdalo* para tu próximo día de pierna.",
+   "kind": "stamp",
+   "text": "GUÁRDALO",
+   "size": 180,
+   "pre": "PARA TU DÍA|DE PIERNA",
+   "presize": 120,
+   "at": 0.8
+  }
+ ]
+}

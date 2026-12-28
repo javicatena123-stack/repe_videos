@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-29-fallo",
+ "publish": "2026-12-29T20:30:00",
+ "familia": "divulgacion",
+ "formato": "mito vs realidad",
+ "documental": true,
+ "categoria": "variables de entrenamiento",
+ "gancho_tipo": "contradiccion",
+ "pilar": 3,
+ "ref": "Refalo y cols. (2023, Sports Med 53:649-665): metaanálisis, ventaja trivial de ir al fallo frente a no ir (tamaño del efecto 0,19). Robinson y cols. (2024, Sports Med 54:2209-2231): metarregresiones, el músculo crece más cuanto más cerca del fallo acaba la serie (la fuerza no). Refalo y cols. (2024, J Sports Sci): 8 semanas en entrenados, fallo frente a 1-2 repeticiones en recámara: crecimiento parecido.",
+ "direction_extra": "Acento de Madrid muy marcado, castellano peninsular: la z y la c de «hace» (haθe), «cerca» (θerca), «creces» (creθes), «ventaja» no, «análisis» no, «hacía» (haθía) y «recámara» no siempre con /θ/, nunca con seseo; la s, apical, como en Madrid. Tono de colega de Madrid que te desmonta un mito del gym con estudios, con chispa y ritmo ágil.",
+ "scenes": [
+  {
+   "say": "Ir al fallo casi no te da más músculo.",
+   "sub": "Ir al *fallo* casi no te da *más músculo*.",
+   "kind": "toni",
+   "action": "bench",
+   "bg": "gym3",
+   "title": "¿IR AL *FALLO*?",
+   "titleSize": 120,
+   "trans": "punch",
+   "ty": 800
+  },
+  {
+   "say": "Pero quedarte lejos, sí te lo quita.",
+   "sub": "Pero quedarte *lejos*, sí te lo *quita*.",
+   "kind": "toni",
+   "action": "shock",
+   "bg": "gym",
+   "title": "LEJOS: *TE QUITA*",
+   "titleSize": 120
+  },
+  {
+   "say": "Un metaanálisis de 2023 lo midió: la ventaja de ir al fallo es trivial.",
+   "sub": "Un metaanálisis de *2023* lo midió: la ventaja de ir al fallo es *trivial*.",
+   "kind": "meter",
+   "title": "¿VENTAJA DEL *FALLO*?",
+   "value": 2,
+   "max": 10,
+   "at": 2.4,
+   "label": "VENTAJA",
+   "stamp": "TRIVIAL",
+   "titleSize": 104
+  },
+  {
+   "say": "Pero otro de 2024 vio que, cuanto más cerca del fallo acabas la serie, más creces.",
+   "sub": "Pero otro de *2024* vio que, cuanto *más cerca del fallo* acabas la serie, *más creces*.",
+   "kind": "split",
+   "a": {
+    "label": "LEJOS",
+    "toni": "sleepy"
+   },
+   "b": {
+    "label": "CERCA",
+    "toni": "flexDouble"
+   },
+   "bdelay": 1.4,
+   "verdict": 3.0
+  },
+  {
+   "say": "Y en gente que ya entrenaba, ir al fallo o parar a una o dos repes dio el mismo músculo.",
+   "sub": "Y en gente que ya entrenaba, ir al fallo o parar *a una o dos repes* dio *el mismo músculo*.",
+   "kind": "head",
+   "lines": [
+    "MISMO",
+    "MÚSCULO"
+   ],
+   "coral": [
+    1
+   ],
+   "size": 180,
+   "mark": "check"
+  },
+  {
+   "say": "Lo tuyo: acaba cada serie con una o dos repes en la recámara.",
+   "sub": "Lo tuyo: acaba cada serie con *una o dos repes* en la recámara.",
+   "kind": "toni",
+   "action": "bench",
+   "bg": "gym2",
+   "title": "1-2 REPES *EN RECÁMARA*",
+   "titleSize": 100,
+   "ty": 800
+  },
+  {
+   "say": "Guárdalo para tu próxima rutina.",
+   "sub": "*Guárdalo* para tu próxima rutina.",
+   "kind": "cta",
+   "l1": "GUÁRDALO",
+   "l2": "PARA TU PRÓXIMA RUTINA",
+   "size1": 140,
+   "size2": 72
+  }
+ ]
+}
