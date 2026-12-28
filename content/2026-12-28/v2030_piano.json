@@ -1,0 +1,72 @@
+{
+ "id": "2026-12-28-piano",
+ "publish": "2026-12-28T20:30:00",
+ "familia": "olla",
+ "formato": "ida de olla",
+ "variante": "epica",
+ "eje": "con_que",
+ "gancho_tipo": "absurdo",
+ "pilar": 8,
+ "documental": false,
+ "categoria": "idas de olla",
+ "ref": "Piano de cola de concierto (Steinway D-274, ficha del fabricante): 274 cm de largo y 480 kg; hasta 20 toneladas de tensión en las cuerdas, que aguanta el arpa de hierro fundido; unas 12.000 piezas.",
+ "direction_extra": "Acento de Madrid muy marcado, castellano peninsular: z, ce y ci siempre con /θ/ («hacer» = «haθer», «concierto» = «conθierto», «cuatrocientos» = «cuatroθientos», «doce» = «doθe», «piezas» = «pieθas», «Tercero» = «Terθero», «hip thrust» se dice «jip zrast»), nunca con seseo; la s, apical, como en Madrid. Tono de documental serio y muy seguro, como un experto explicando algo importantísimo, con energía y ritmo ágil. Medio segundo de silencio antes de «Pero lo peor».\n",
+ "scenes": [
+  {
+   "kind": "ollaPiano",
+   "bg": "auditorio",
+   "say": "Por qué no deberías hacer hip thrust con un piano de cola encima.",
+   "sub": "Por qué no deberías hacer *hip thrust* con un *piano de cola* encima.",
+   "title": "HIP THRUST + *PIANO*",
+   "titleSize": 110,
+   "drop": true,
+   "trans": "punch"
+  },
+  {
+   "kind": "ollaPiano",
+   "bg": "auditorio",
+   "say": "Primero: un piano de concierto pesa unos cuatrocientos ochenta kilos.",
+   "sub": "Primero: un piano de concierto pesa *unos 480 kilos*.",
+   "kg": {
+    "at": 0.6
+   }
+  },
+  {
+   "kind": "ollaPiano",
+   "bg": "auditorio",
+   "say": "Segundo: sus cuerdas tiran del arpa de hierro con unas veinte toneladas.",
+   "sub": "Segundo: sus cuerdas tiran del arpa de hierro con *unas 20 toneladas*.",
+   "tension": {
+    "at": 0.6
+   }
+  },
+  {
+   "kind": "ollaPiano",
+   "bg": "auditorio",
+   "say": "Tercero: tiene más de doce mil piezas. Y en cada repe, suena un acorde.",
+   "sub": "Tercero: tiene *más de 12.000 piezas*. Y en cada repe, *suena un acorde*.",
+   "parts": {
+    "at": 0.5
+   }
+  },
+  {
+   "kind": "ollaPiano",
+   "bg": "auditorio",
+   "say": "Pero lo peor es otro: no aprietas el glúteo arriba.",
+   "sub": "Pero lo peor es otro: *no aprietas el glúteo arriba*.",
+   "bad": {
+    "at": 1.3
+   },
+   "notes": true
+  },
+  {
+   "kind": "ollaCta",
+   "say": "¿Con qué no harías tú hip thrust? Os leo.",
+   "sub": "¿Con qué no harías tú hip thrust? *Os leo*.",
+   "l1": "OS LEO",
+   "l2": "¿CON QUÉ NO HARÍAS HIP THRUST?",
+   "size1": 150,
+   "size2": 60
+  }
+ ]
+}

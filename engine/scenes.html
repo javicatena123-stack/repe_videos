@@ -2138,6 +2138,119 @@ KINDS.ollaBurj=(p)=>{const T=window.RepeToni,K="#1A1419";const S=p.scale||0.82,p
     if(pt)pt.style.transform=`translateX(-50%) scale(${Math.max(0,pop(t,p.tour.at,.3))})`;
   };};
 
+/* ================================================================ Toni hipthrust (28 dic 2026)
+   Hip thrust de perfil: la parte alta de la espalda apoyada en el borde de un banco y los pies fijos en el suelo.
+   o.x = x del punto de apoyo de la espalda (borde del banco), o.ground = suelo (0), o.period (2,2 s), o.bad (no extiende del todo arriba),
+   o.bot (ángulo abajo, −50), o.mark (lima en glúteo). Devuelve además pose._bar (sitio de la barra sobre la cadera, en coordenadas del grupo de Toni),
+   pose._pel (pelvis) y pose._up (0 abajo, 1 arriba). 1 = arriba, cadera extendida */
+(function(){const T=window.RepeToni;const D2R=Math.PI/180;
+  const rot=(a,x,y)=>{const c=Math.cos(a*D2R),s=Math.sin(a*D2R);return [c*x-s*y,s*x+c*y];};
+  const add=(a,b)=>[a[0]+b[0],a[1]+b[1]];
+  function ik2(J,A,L1,L2,bendSign){let dx=A[0]-J[0],dy=A[1]-J[1],D=Math.hypot(dx,dy);const Dm=L1+L2-.5;if(D>Dm){dx*=Dm/D;dy*=Dm/D;D=Dm;}
+    const base=Math.atan2(dy,dx),a=Math.acos(Math.max(-1,Math.min(1,(L1*L1+D*D-L2*L2)/(2*L1*D))));const ang=base+bendSign*a;
+    return [J[0]+L1*Math.cos(ang),J[1]+L1*Math.sin(ang)];}
+  const wAng=(v)=>Math.atan2(-v[0],v[1])/D2R;        // ángulo "ang" del rig que hace apuntar (0,1) en la dirección v
+  function solve(th,sx,sy,A){
+    const P=add([sx,sy],rot(th,-4,198));              // pelvis a partir del hombro (el hombro está en (4,−198) del torso)
+    const J=add(P,rot(th,4,36));                       // cadera (pierna de cerca)
+    const K=ik2(J,A,100,88,-1);                        // rodilla hacia arriba
+    const phi=wAng([K[0]-J[0],K[1]-J[1]]),psi=wAng([A[0]-K[0],A[1]-K[1]]);
+    return {P,J,K,phi,psi};}
+  T.actions.hipthrust=(t,o)=>{o=o||{};const per=o.period||2.2;const up=o.hold!=null?o.hold:T.cycle(t,per,.42,.18);
+    const top=o.bad?-74:-90,bot=o.bot??-64;const th=bot+(top-bot)*up;
+    const g=o.ground||0,sx=o.x||0;
+    // tobillo fijo: el de la postura de arriba ideal (muslo horizontal y tibia vertical)
+    const P0=add([sx,0],rot(-90,-4,198)),J0=add(P0,rot(-90,4,36));const A0=[J0[0]+100,J0[1]+88];
+    const sy=g-38-A0[1];const A=[A0[0],A0[1]+sy];
+    const s=solve(th,sx,sy,A);const H=th;
+    const legN={hip:H-s.phi,kn:s.psi-s.phi,an:0};
+    // pie plano: ángulo del pie en el mundo = H − hip + kn − an = 0
+    legN.an=H-legN.hip+legN.kn;
+    const legF={hip:legN.hip-2,kn:legN.kn-2,an:0};legF.an=H-legF.hip+legF.kn;
+    // barra sobre la cadera y brazos que la sujetan
+    const bar=add(s.P,rot(th,40,6-62));
+    const Sh=add(s.P,rot(th,4,-198));
+    const E=ik2(Sh,[bar[0]-6,bar[1]+10],122,104,1);
+    const upW=wAng([E[0]-Sh[0],E[1]-Sh[1]]),foW=wAng([bar[0]-6-E[0],bar[1]+10-E[1]]);
+    const arm={sh:H-upW,el:upW-foW,hand:"fist"};
+    const pose={view:"side",x:s.P[0],y:s.P[1]+250,hips:H,torso:0,head:o.bad?30:40+12*up,
+      legNear:legN,legFar:legF,armNear:arm,armFar:Object.assign({},arm,{sh:arm.sh-3}),
+      breath:.4+.6*up,
+      hl:{glutes:o.mark===false?0:(o.bad?.3:.35+.65*up),hams:o.mark===false?0:.25*up},
+      face:Object.assign({mouth:up>.45?"effort":"smile",brows:up>.45?"angry":"focus",look:[0.6,-0.4]},o.face||{}),
+      sweat:o.sweat?1:0,sweatT:t};
+    pose._bar=bar;pose._pel=s.P;pose._up=up;pose._sh=[sx,sy];pose._ank=A;
+    return pose;};
+  if(typeof TONI_EXTRA_VIEW!=="undefined")TONI_EXTRA_VIEW.hipthrust="side";
+})();
+
+/* ================================================================ IDAS DE OLLA · Épica 13 (28 dic 2026)
+   Hip thrust con un piano de cola encima. Fondo `auditorio` (sala de conciertos genérica: pared de listones de madera, foco, escenario y
+   siluetas del público abajo). `olPiano()`: piano de cola de concierto genérico (negro, sin marca), de perfil, sin patas (las de mudanzas
+   se las quitan), con la tapa abierta y la varilla, arpa dorada y cuerdas. kind `ollaPiano`: Toni (`hipthrust`) con el piano sobre la cadera.
+   Params: title, titleSize, scale (0,62), tx (310, apoyo de la espalda), ty (880, suelo), period (2,2), kg{at} (panel 0 → 480 KG),
+   tension{at} (las cuerdas vibran y panel «20 TONELADAS»), parts{at} (panel «12.000 PIEZAS» y notas en cada repe), bad{at,y} (no extiende
+   arriba, flecha al glúteo y sello «APRIETA ARRIBA»), notes (notas desde el principio). */
+BGS.auditorio=()=>({far:`${bR(-60,-60,1200,BGHZ+60,"#24150f")}${[...Array(22)].map((_,i)=>bR(-60+i*56,-60,40,BGHZ+60,i%2?"#3b2417":"#33201a")).join("")}
+   ${[...Array(22)].map((_,i)=>`<path d="M${-20+i*56} -60 V${BGHZ}" stroke="#1c100b" stroke-width="6" opacity=".6"/>`).join("")}
+   <path d="M-60 ${BGHZ-320} H1140" stroke="#5a3a24" stroke-width="10"/><path d="M-60 ${BGHZ-300} H1140" stroke="#1c100b" stroke-width="4" opacity=".7"/>
+   <path d="M420 -60 L660 -60 L960 ${BGHZ} L120 ${BGHZ} Z" fill="#fff4d6" opacity=".07"/><path d="M470 -60 L610 -60 L820 ${BGHZ} L260 ${BGHZ} Z" fill="#fff4d6" opacity=".07"/>
+   <ellipse cx="540" cy="${BGHZ+40}" rx="420" ry="80" fill="#fff4d6" opacity=".10"/>`,
+  mid:`${[[150,1],[930,0]].map(([x,f])=>`<g transform="translate(${x} ${BGHZ-150}) scale(${f?1:-1} 1)"><path d="M0 150 V20 M-40 150 L0 110 L40 150" stroke="#14100e" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M-60 20 L60 0 L60 -60 L-60 -40 Z" fill="#14100e"/></g>`).join("")}`,
+  near:"",
+  floor:`<path d="M-60 ${BGHZ-20} H1140 V1980 H-60 Z" fill="#7a4e2c"/>${[...Array(14)].map((_,i)=>`<path d="M${540+(i-6.5)*60} ${BGHZ-20} L${540+(i-6.5)*230} 1980" stroke="#5c3a21" stroke-width="5"/>`).join("")}
+   ${[0,1,2,3].map(i=>`<path d="M-60 ${BGHZ+20+i*i*40+i*30} H1140" stroke="#5c3a21" stroke-width="4" opacity=".6"/>`).join("")}<path d="M-60 ${BGHZ-20} H1140" stroke="#d9a93a" stroke-width="8"/>
+   <path d="M-60 1640 H1140 V1980 H-60 Z" fill="#110b09"/>${[...Array(13)].map((_,i)=>`<ellipse cx="${-30+i*95}" cy="${1660+(i%2)*14}" rx="40" ry="48" fill="#1c1310"/><path d="M${-85+i*95} ${1760+(i%2)*14} q55 -60 110 0" fill="#1c1310"/>`).join("")}`});
+function olPiano(){const K="#1A1419",G="#d9a93a";
+  const keys=[...Array(16)].map((_,i)=>`<path d="M${-236+i*3} -64 h3" stroke="#fff"/>`).join("");
+  return `<g data-r="pn">
+    <path data-r="lid" d="M-70 -128 L650 -128 L520 -390 L-40 -168 Z" fill="#111013" stroke="${K}" stroke-width="9" stroke-linejoin="round"/>
+    <path d="M-40 -168 L520 -390" stroke="#3a3846" stroke-width="7"/>
+    <path d="M330 -124 L372 -262" stroke="${G}" stroke-width="10" stroke-linecap="round"/>
+    <g data-r="str">${[...Array(9)].map((_,i)=>`<path data-s="${i}" d="M-30 ${-118-i*0} L640 ${-118}" stroke="${G}" stroke-width="3" opacity=".9" transform="translate(0 ${-i*0.1})"/>`).join("")}</g>
+    <path d="M-10 -124 C120 -150 380 -150 600 -126" stroke="${G}" stroke-width="16" fill="none" stroke-linecap="round"/>
+    <path d="M-180 -118 H600 C700 -118 730 -60 700 -20 C690 -6 670 0 640 0 H-180 Z" fill="#111013" stroke="${K}" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M-160 -96 H560" stroke="#3a3846" stroke-width="8" stroke-linecap="round"/>
+    <rect x="-250" y="-82" width="80" height="34" rx="4" fill="#111013" stroke="${K}" stroke-width="7"/>
+    <rect x="-246" y="-78" width="70" height="12" fill="#fff" stroke="${K}" stroke-width="3"/>${[0,1,2,3,4].map(i=>`<rect x="${-242+i*13}" y="-78" width="6" height="7" fill="${K}"/>`).join("")}
+    <path d="M-190 -118 L-150 -178 L-136 -172 L-170 -118" fill="#111013" stroke="${K}" stroke-width="6" stroke-linejoin="round"/>
+  </g>`;}
+KINDS.ollaPiano=(p)=>{const T=window.RepeToni,K="#1A1419";const S=p.scale||0.8,per=p.period||2.2,tx=p.tx??250,ty=p.ty??850;
+  const box=el(`<svg width="1080" height="1300" viewBox="0 0 1080 1300" overflow="visible">
+    <g data-r="bench"><rect x="${tx-215*S}" y="${ty-150*S}" width="${235*S}" height="${44*S}" rx="${10*S}" fill="#4A4857" stroke="${K}" stroke-width="7"/>
+      <rect x="${tx-200*S}" y="${ty-112*S}" width="${22*S}" height="${112*S}" fill="#3a3846" stroke="${K}" stroke-width="6"/><rect x="${tx-30*S}" y="${ty-112*S}" width="${22*S}" height="${112*S}" fill="#3a3846" stroke="${K}" stroke-width="6"/>
+      <rect x="${tx-215*S}" y="${ty-150*S}" width="${235*S}" height="${14*S}" rx="${6*S}" fill="${CORAL}"/></g>
+    <g data-r="pg">${olPiano()}</g><g data-r="tn"></g><g data-r="dust" opacity="0">${[-1,1].map(k=>[0,1,2].map(i=>`<circle cx="${k*(120+i*70)}" cy="${-10-i*14}" r="${36-i*8}" fill="#e8d9c4" opacity=".75"/>`).join("")).join("")}</g><g data-r="nt"></g>
+    <g data-r="ar" opacity="0"><path d="M0 0 L-60 -70" stroke="${CORAL}" stroke-width="16" stroke-linecap="round"/><path d="M0 0 L-46 -8 M0 0 L-6 -46" stroke="${CORAL}" stroke-width="16" stroke-linecap="round"/></g>
+    <g data-r="st" opacity="0"><rect x="-300" y="-80" width="600" height="160" rx="26" fill="#111013" stroke="${CORAL}" stroke-width="12"/><text x="0" y="36" font-family="Anton" font-size="96" text-anchor="middle" fill="${CORAL}">APRIETA ARRIBA</text></g>
+  </svg>`,"left:0;top:0;width:1080px;height:1300px;pointer-events:none");
+  const q=k=>box.querySelector(`[data-r=${k}]`);const it=T.create({view:"side",standalone:false});q("tn").appendChild(it.g);
+  const ttl=p.title?el(`<div class="anton" style="font-size:${p.titleSize||110}px;text-align:center;width:1040px;text-shadow:0 5px 0 rgba(17,16,19,.9),0 0 26px rgba(17,16,19,.85)">${p.title.split("*").map((x,i)=>i%2?`<span class="coral">${chars(x)}</span>`:chars(x)).join("")}</div>`,"left:20px;top:-14px;width:1040px"):null;const tc=ttl?[...ttl.querySelectorAll(".ch")]:[];
+  const pn=(lab,val,top,vs)=>el(`<div style="background:#111013;border:6px solid #fff;border-radius:26px;padding:6px 36px 12px;text-align:center"><div class="lbl" style="font-size:36px;color:#cfcad5;white-space:nowrap">${esc(lab)}</div><div class="anton coral" data-r="v" style="font-size:${vs||92}px;line-height:1.05;white-space:nowrap">${esc(val)}</div></div>`,`left:50%;top:${top??150}px;transform-origin:50% 50%`);
+  const pk=p.kg?pn("TU PIANO PESA","0 KG"):null,pt=p.tension?pn("SUS CUERDAS TIRAN CON","20 TONELADAS",150,84):null,pp=p.parts?pn("TIENE MÁS DE","12.000 PIEZAS",150,88):null;
+  if(p.drop)shake(.32,.35,18);if(p.kg)shake(p.kg.at+.9,.3,12);if(p.tension)shake(p.tension.at+.2,.3,8);if(p.bad)shake(p.bad.at+.2,.35,14);
+  const STR=[...box.querySelectorAll("[data-s]")];let lastRep=-1;const NOTES=[];
+  return t=>{if(ttl)popChars(tc,t,.02,.018,.25);
+    const badOn=p.bad&&t>p.bad.at;const pose=T.actions.hipthrust(t,{period:per,bad:badOn,sweat:true,x:0});it.set(pose);
+    q("tn").setAttribute("transform",`translate(${tx} ${ty}) scale(${S})`);
+    const b=pose._bar;const bx=tx+b[0]*S,by=ty+b[1]*S;const tilt=(pose.hips+90)*.35;
+    const dy=p.drop?-420*Math.pow(1-clamp(t/.32),2):0;const bo=p.drop&&t>.32&&t<.7?14*Math.sin((t-.32)*40)*(1-(t-.32)/.38):0;
+    q("pg").setAttribute("transform",`translate(${(bx).toFixed(1)} ${(by+dy+bo).toFixed(1)}) rotate(${tilt.toFixed(2)}) scale(${S})`);
+    q("dust").setAttribute("opacity",p.drop&&t>.3&&t<1?(1-(t-.3)/.7).toFixed(2):0);q("dust").setAttribute("transform",`translate(${bx.toFixed(0)} ${(by+8).toFixed(0)}) scale(${p.drop?(1+2*clamp((t-.3)/.7)).toFixed(2):1})`);
+    const tOn=p.tension&&t>p.tension.at;STR.forEach((s,i)=>{const a=tOn?6*Math.sin(t*38+i*1.7):0;s.setAttribute("d",`M-30 ${-116-i*1.2} Q300 ${-116-i*1.2+a} 640 ${-120-i*0.4}`);});
+    // notas en cada repe arriba
+    const notesOn=p.notes||(p.parts&&t>p.parts.at);const rep=Math.floor((t+per*.1)/per);
+    const g=q("nt");let html="";if(notesOn){for(let r=Math.max(0,rep-1);r<=rep;r++){const t0=r*per+per*.5;const dt=t-t0;if(dt<0||dt>1.4)continue;
+      ["♪","♫","♪"].forEach((n,j)=>{const x=bx+(120+j*140)*S,y=by-(200+j*40)*S-dt*160;html+=`<text x="${x.toFixed(0)}" y="${y.toFixed(0)}" font-size="${70+j*8}" fill="${j===1?CORAL:"#fff"}" stroke="#1A1419" stroke-width="4" paint-order="stroke" opacity="${Math.max(0,1-dt/1.4).toFixed(2)}" font-family="Poppins">${n}</text>`;});}}
+    g.innerHTML=html;
+    if(pk){const a=p.kg.at,n=Math.round(480*clamp((t-a-.1)/.8));pk.querySelector("[data-r=v]").textContent=`${t<a?0:n} KG`;pk.style.transform=`translateX(-50%) scale(${Math.max(0,pop(t,a,.3))})`;}
+    if(pt)pt.style.transform=`translateX(-50%) scale(${Math.max(0,pop(t,p.tension.at,.3))})`;
+    if(pp)pp.style.transform=`translateX(-50%) scale(${Math.max(0,pop(t,p.parts.at,.3))})`;
+    if(p.bad){const a=p.bad.at;const W=pose._pel;const gx=tx+(W[0]-10)*S,gy=ty+(W[1]+95)*S;q("ar").setAttribute("opacity",t>a?1:0);
+      q("ar").setAttribute("transform",`translate(${(gx).toFixed(0)} ${(gy).toFixed(0)}) rotate(160) scale(${Math.max(.001,pop(t,a,.3))})`);
+      q("st").setAttribute("opacity",t>a+.25?1:0);q("st").setAttribute("transform",`translate(540 ${p.bad.y??330}) rotate(-6) scale(${Math.max(.001,pop(t,a+.25,.3))*(1+.03*Math.sin(t*7))})`);}
+  };};
+
 /* ================================================================ CURIOSIDADES · Papá Noel (17 dic 2026)
    bg "salon" (salón de noche con árbol, ventana con nieve) · kind curSanta: Toni atascado en la chimenea; caen galletas y sube el contador. Solo gorro rojo genérico.
    p: count {at,to,unit}, title, mode ("chimney" | "hat": Toni de pie con gorro), action, o */
