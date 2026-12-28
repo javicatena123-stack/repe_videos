@@ -2251,6 +2251,60 @@ KINDS.ollaPiano=(p)=>{const T=window.RepeToni,K="#1A1419";const S=p.scale||0.8,p
       q("st").setAttribute("opacity",t>a+.25?1:0);q("st").setAttribute("transform",`translate(540 ${p.bad.y??330}) rotate(-6) scale(${Math.max(.001,pop(t,a+.25,.3))*(1+.03*Math.sin(t*7))})`);}
   };};
 
+/* ================================================================ Toni legcurl (28 dic 2026)
+   Curl femoral en máquina, de perfil. T.actions.legcurlSeat (sentado, cadera flexionada: el femoral trabaja estirado) y
+   T.actions.legcurlProne (tumbado boca abajo, cadera estirada). o.x, o.y = cadera (pelvis) en coordenadas del grupo; o.period (2,4 s).
+   pose._up (0 pierna estirada, 1 rodilla doblada). La máquina la dibuja el kind `legcurl`. */
+(function(){const T=window.RepeToni;
+  T.actions.legcurlSeat=(t,o)=>{o=o||{};const up=T.cycle(t,o.period||2.4,.42,.14);const kn=8+112*up;
+    const p={view:"side",pivot:"pelvis",x:o.x||0,y:o.y||0,rot:0,hips:0,torso:-6,head:2,
+      legNear:{hip:92,kn,an:-30+20*up},legFar:{hip:90,kn:kn-3,an:-30+20*up},
+      armNear:{sh:30,el:40,hand:"fist"},armFar:{sh:28,el:44,hand:"fist"},breath:.4+.6*up,
+      hl:{hams:o.mark===false?0:.45+.55*up},face:Object.assign({mouth:up>.45?"effort":"smile",brows:up>.45?"angry":"focus"},o.face||{}),sweat:o.sweat?1:0,sweatT:t};
+    p._up=up;return p;};
+  T.actions.legcurlProne=(t,o)=>{o=o||{};const up=T.cycle(t,o.period||2.4,.42,.14);const kn=8+108*up;
+    const p={view:"side",pivot:"pelvis",x:o.x||0,y:o.y||0,rot:90,hips:-6,torso:6,head:-30,
+      legNear:{hip:-4,kn,an:-30+20*up},legFar:{hip:-6,kn:kn-3,an:-30+20*up},
+      armNear:{sh:150,el:40,hand:"fist"},armFar:{sh:146,el:44,hand:"fist"},breath:.4+.6*up,
+      hl:{hams:o.mark===false?0:.35+.45*up},face:Object.assign({mouth:up>.45?"effort":"smile",brows:up>.45?"angry":"focus",look:[0.4,0.6]},o.face||{}),sweat:o.sweat?1:0,sweatT:t};
+    p._up=up;return p;};
+  if(typeof TONI_EXTRA_VIEW!=="undefined"){TONI_EXTRA_VIEW.legcurlSeat="side";TONI_EXTRA_VIEW.legcurlProne="side";}
+})();
+/* kind `legcurl`: una o dos máquinas de curl femoral genéricas con Toni. Params: mode ("seat", "prone" o "duo"), title, period,
+   labels (["SENTADO","TUMBADO"]), pct {at, a, b} (barras de crecimiento, p. ej. a "+14 %", b "+9 %"), win {at} (corona y borde coral en la de arriba),
+   y (desplazamiento vertical), scale. */
+KINDS.legcurl=(p)=>{const T=window.RepeToni,K="#1A1419";const mode=p.mode||"duo",S=p.scale||(mode==="duo"?0.66:0.85),per=p.period||2.4;
+  const rows=mode==="duo"?[["seat",470],["prone",880]]:[[mode,mode==="seat"?640:720]];const y0=p.y||0;
+  const box=el(`<svg width="1080" height="1300" viewBox="0 0 1080 1300" overflow="visible">${rows.map(([m,yy],i)=>`<g data-m="${i}" transform="translate(0 ${yy+y0})"><g data-r="mach${i}"></g><g data-r="tn${i}"></g><g data-r="fr${i}"></g></g>`).join("")}</svg>`,"left:0;top:0;width:1080px;height:1300px;pointer-events:none");
+  const q=k=>box.querySelector(`[data-r=${k}]`);
+  const tonis=rows.map((r,i)=>{const it=T.create({view:"side",standalone:false});q("tn"+i).appendChild(it.g);return it;});
+  const ttl=p.title?el(`<div class="anton" style="font-size:${p.titleSize||100}px;text-align:center;width:1040px;text-shadow:0 5px 0 rgba(17,16,19,.9)">${p.title.split("*").map((x,i)=>i%2?`<span class="coral">${chars(x)}</span>`:chars(x)).join("")}</div>`,"left:20px;top:-14px;width:1040px"):null;const tc=ttl?[...ttl.querySelectorAll(".ch")]:[];
+  const labs=p.labels||["SENTADO","TUMBADO"];
+  const pills=rows.map(([m,yy],i)=>el(`<div class="anton" style="font-size:60px;background:${i===0?CORAL:"#fff"};color:#111013;border:6px solid #111013;border-radius:22px;padding:0 26px;white-space:nowrap">${esc(mode==="duo"?labs[i]:(m==="seat"?labs[0]:labs[1]))}</div>`,`left:50px;top:${yy+y0-(m==="seat"?330:250)}px`));
+  const bars=p.pct?rows.map(([m,yy],i)=>el(`<div style="display:flex;align-items:center;gap:16px"><div data-r="bar" style="height:54px;width:0;background:${i===0?CORAL:"#cfcad5"};border:5px solid #111013;border-radius:14px"></div><div class="anton" data-r="v" style="font-size:78px;color:${i===0?CORAL:"#fff"};text-shadow:0 4px 0 #111013;white-space:nowrap">${esc(i===0?p.pct.a:p.pct.b)}</div></div>`,`left:${mode==="duo"?400:560}px;top:${yy+y0-(m==="seat"?322:242)}px`)):[];
+  const crown=p.win?el(`<div class="anton" style="font-size:70px;color:${CORAL};text-shadow:0 4px 0 #111013">👑</div>`,`left:${mode==="duo"?300:470}px;top:${rows[0][1]+y0-345}px;transform-origin:50% 50%`):null;
+  return t=>{if(ttl)popChars(tc,t,.02,.018,.25);
+    rows.forEach(([m,yy],i)=>{const x0=m==="seat"?470:540;const pose=m==="seat"?T.actions.legcurlSeat(t+i*.3,{period:per,x:0,y:0}):T.actions.legcurlProne(t+i*.3,{period:per,x:0,y:0});
+      tonis[i].set(pose);q("tn"+i).setAttribute("transform",`translate(${x0} 0) scale(${S})`);
+      const A=T.worldPoint("side",pose,"ankleNear",[0,0]),Kn=T.worldPoint("side",pose,"kneeNear",[0,0]);
+      const ax=x0+A[0]*S,ay=A[1]*S,kx=x0+Kn[0]*S,ky=Kn[1]*S;
+      let mh="";
+      if(m==="seat"){mh+=`<rect x="${x0-150*S}" y="${30*S}" width="${260*S}" height="${50*S}" rx="${12*S}" fill="#6b6880" stroke="${K}" stroke-width="7"/>`+
+        `<rect x="${x0-175*S}" y="${-260*S}" width="${44*S}" height="${300*S}" rx="${14*S}" fill="#6b6880" stroke="${K}" stroke-width="7"/>`+
+        `<rect x="${x0-60*S}" y="${80*S}" width="${30*S}" height="${170*S}" fill="#3a3846" stroke="${K}" stroke-width="6"/><rect x="${x0-160*S}" y="${240*S}" width="${360*S}" height="${24*S}" fill="#3a3846" stroke="${K}" stroke-width="6"/>`+
+        "";}
+      else {mh+=`<path d="M${x0-330*S} ${10*S} L${x0+330*S} ${-14*S} L${x0+330*S} ${30*S} L${x0-330*S} ${54*S} Z" fill="#6b6880" stroke="${K}" stroke-width="7" stroke-linejoin="round"/>`+
+        `<rect x="${x0-20*S}" y="${50*S}" width="${30*S}" height="${190*S}" fill="#3a3846" stroke="${K}" stroke-width="6"/><rect x="${x0-300*S}" y="${230*S}" width="${620*S}" height="${24*S}" fill="#3a3846" stroke="${K}" stroke-width="6"/>`;}
+      // brazo de la máquina desde el eje (a la altura de la rodilla) al rodillo del tobillo
+      mh+=`<path d="M${kx} ${ky} L${ax} ${ay}" stroke="#8A8E99" stroke-width="${16*S}" stroke-linecap="round"/><circle cx="${kx}" cy="${ky}" r="${14*S}" fill="#C9CCD4" stroke="${K}" stroke-width="5"/>`;
+      q("mach"+i).innerHTML=mh;
+      q("fr"+i).innerHTML=(m==="seat"?`<rect x="${kx-80*S}" y="${ky-64*S}" width="${96*S}" height="${36*S}" rx="${18*S}" fill="${CORAL}" stroke="${K}" stroke-width="6"/>`:"")+`<rect x="${ax-34*S}" y="${ay-22*S}" width="${68*S}" height="${44*S}" rx="${22*S}" fill="${CORAL}" stroke="${K}" stroke-width="6" transform="rotate(0 ${ax} ${ay})"/>`;
+      pills[i].style.transform=`scale(${Math.max(0,pop(t,.15+i*.25,.3))})`;
+      if(p.pct){const a=p.pct.at+(i?.35:0);const w=(i===0?300:190)*easeOut((t-a)/.7);bars[i].querySelector("[data-r=bar]").style.width=`${Math.max(0,w)}px`;bars[i].style.opacity=t>a?1:0;}
+    });
+    if(crown)crown.style.transform=`scale(${Math.max(0,pop(t,p.win.at,.3))}) rotate(-10deg)`;
+  };};
+
 /* ================================================================ CURIOSIDADES · Papá Noel (17 dic 2026)
    bg "salon" (salón de noche con árbol, ventana con nieve) · kind curSanta: Toni atascado en la chimenea; caen galletas y sube el contador. Solo gorro rojo genérico.
    p: count {at,to,unit}, title, mode ("chimney" | "hat": Toni de pie con gorro), action, o */

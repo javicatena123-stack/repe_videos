@@ -1,0 +1,96 @@
+{
+ "id": "2026-12-28-dominadas",
+ "publish": "2026-12-28T14:00:00",
+ "familia": "curiosidad",
+ "formato": "curiosidad",
+ "documental": false,
+ "categoria": "curiosidad",
+ "gancho_tipo": "cifra",
+ "pilar": 8,
+ "ref": "Guinness World Records, «Most pull ups in 24 hours (male)»: 12.345, Enrique Zapata (México), Querétaro, 31 ene 2026, tras más de cinco años de práctica. Cuentas: 12.345/24 = 514 por hora; 86.400 s/12.345 = 7,0 s; con el supuesto de 60 cm por dominada, 7.407 m (Aconcagua, 6.961 m).",
+ "direction_extra": "Acento de Madrid muy marcado, castellano peninsular: z, ce y ci siempre con /θ/ («doce» = «doθe», «trescientas» = «tresθientas», «cinco» = «θinco», «hizo» = «iθo», «catorce» = «catorθe», «centímetros» = «θentímetros», «hacer» = «haθer»), nunca con seseo; la s, apical, como en Madrid. Tono de colega que cuenta algo increíble, con energía y ritmo ágil. Medio segundo de silencio antes de «Pero lo que hizo».\n",
+ "scenes": [
+  {
+   "kind": "toni",
+   "action": "pullup",
+   "bg": "park2",
+   "title": "*12.345* DOMINADAS",
+   "titleSize": 124,
+   "tshadow": true,
+   "trans": "punch",
+   "say": "Un mexicano hizo doce mil trescientas cuarenta y cinco dominadas en un día.",
+   "sub": "Un mexicano hizo *12.345 dominadas* en un día.",
+   "scale": 0.8,
+   "ty": 945
+  },
+  {
+   "kind": "clock",
+   "hours": 24,
+   "full": 24,
+   "text": "514 / HORA",
+   "label": "UNA CADA 7 SEGUNDOS",
+   "say": "Son quinientas catorce por hora. Una cada siete segundos, durante veinticuatro horas.",
+   "sub": "Son *514 por hora*. Una cada *7 segundos*, durante 24 horas."
+  },
+  {
+   "kind": "toni",
+   "action": "pullup",
+   "bg": "himalaya",
+   "title": "MÁS QUE EL *ACONCAGUA*",
+   "titleSize": 110,
+   "tshadow": true,
+   "say": "Si cada una sube sesenta centímetros, trepó más de siete kilómetros: más que el Aconcagua.",
+   "sub": "Si cada una sube 60 centímetros, trepó *más de 7 kilómetros*: más que el *Aconcagua*.",
+   "scale": 0.8,
+   "ty": 945
+  },
+  {
+   "kind": "timeline",
+   "max": 5,
+   "ticks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "tlabels": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "marks": [
+    {
+     "from": 0,
+     "to": 5,
+     "label": "5 AÑOS ENTRENANDO",
+     "coral": true
+    }
+   ],
+   "say": "Pero lo que hizo de verdad fue otra cosa: más de cinco años entrenando para ello.",
+   "sub": "Pero lo que hizo de verdad fue otra cosa: *más de 5 años entrenando* para ello."
+  },
+  {
+   "kind": "toni",
+   "action": "hips",
+   "bg": "spotlight",
+   "title": "SOBRECARGA *PROGRESIVA*",
+   "titleSize": 104,
+   "say": "Eso se llama sobrecarga progresiva.",
+   "sub": "Eso se llama *sobrecarga progresiva*."
+  },
+  {
+   "kind": "cta",
+   "l1": "OS LEO",
+   "l2": "¿CUÁNTAS DOMINADAS SEGUIDAS HACES?",
+   "size1": 150,
+   "size2": 64,
+   "say": "¿Cuántas dominadas seguidas haces tú? Os leo.",
+   "sub": "¿Cuántas dominadas seguidas haces tú? *Os leo*."
+  }
+ ]
+}
