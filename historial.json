@@ -3485,6 +3485,43 @@
   "pregunta_tipo": "eleccion"
  },
  {
+  "id": "2026-12-29-fallo",
+  "publish": "2026-12-29T20:30:00",
+  "familia": "divulgacion",
+  "formato": "mito vs realidad",
+  "categoria": "variables de entrenamiento",
+  "documental": true,
+  "gancho_tipo": "contradiccion",
+  "pilar": 3,
+  "ref": "Refalo y cols. (2023, Sports Med 53:649-665): metaanálisis, ventaja trivial de ir al fallo frente a no ir (tamaño del efecto 0,19). Robinson y cols. (2024, Sports Med 54:2209-2231): metarregresiones, el músculo crece más cuanto más cerca del fallo acaba la serie (la fuerza no). Refalo y cols. (2024, J Sports Sci): 8 semanas en entrenados, fallo frente a 1-2 repeticiones en recámara: crecimiento parecido.",
+  "tema": "Ir al fallo: ventaja trivial (Refalo 2023), más cerca del fallo más crecimiento (Robinson 2024), fallo y 1-2 repes en recámara igual en entrenados (Refalo 2024); quédate a 1-2 repes",
+  "metricool": {
+   "facebook": 491644620,
+   "instagram": 491644542,
+   "threads": 491644603,
+   "tiktok": 491644569,
+   "youtube": 491644589
+  },
+  "voz": "gemini-3.8-flash-tts/Achird (toma 5 del 29 dic; las 4 del 28 dic salieron LATAM)",
+  "acento": "ES (gemini-3.5-flash)",
+  "timbre": 0.972,
+  "duracion_s": 24.6,
+  "visuales": [
+   "toni bench (bg gym3)",
+   "toni shock (bg gym)",
+   "meter",
+   "split",
+   "head",
+   "toni bench (bg gym2)",
+   "cta"
+  ],
+  "estrenos": [],
+  "estado": "programado mar 29 dic 20:30 en las 5 redes (hecho el 29 por la mañana)",
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-29_2030_fallo.mp4",
+  "pregunta": "Sé sincero: ¿cuántas series llevas al fallo en cada entreno? 😅👇",
+  "pregunta_tipo": "confesion"
+ },
+ {
   "id": "2026-12-30-campanadas",
   "publish": "2026-12-30T14:00:00",
   "familia": "olla",
@@ -3498,11 +3535,11 @@
   "eje": "momento+donde",
   "tema": "Ida de olla: una sentadilla por campanada en la Puerta del Sol (bola soltada a mano 28 s antes, 8 toques de cuartos, péndulo de 3 m desde 1866) y, encima, media sentadilla",
   "metricool": {
-   "facebook": 490293646,
-   "instagram": 490293420,
-   "threads": 490293597,
-   "tiktok": 490293497,
-   "youtube": 490293539
+   "facebook": 491645201,
+   "instagram": 491645109,
+   "threads": 491645183,
+   "tiktok": 491645142,
+   "youtube": 491645164
   },
   "voz": "gemini-3.8-flash-tts/Achird (toma 1; recortadas las instrucciones leídas)",
   "acento": "ES (gemini-3-flash-preview)",
@@ -3520,8 +3557,8 @@
    "plazaNoche",
    "ollaCampanas"
   ],
-  "estado": "programado mié 30 dic 14:00 en las 5 redes; verify_pc pendiente (sin cupo de Gemini el 28 dic), se repite el 29 por la mañana",
-  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-30_1400_campanadas.mp4",
+  "estado": "programado mié 30 dic 14:00 en las 5 redes; verify_pc el 29 dic: 3 cortes corregidos (cada «Primero/Segundo/Tercero» caía en la escena anterior), vídeo v2 y posts actualizados",
+  "url": "https://raw.githubusercontent.com/javicatena123-stack/repe_videos/main/videos/2026-12-30_1400_campanadas_v2.mp4",
   "pregunta": "¿Entrenas el día 31 o te lo tomas libre? 👇",
   "pregunta_tipo": "habito"
  },
