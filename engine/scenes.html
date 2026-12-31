@@ -1546,6 +1546,61 @@ KINDS.ollaCampanas=(p)=>{const T=window.RepeToni,K="#1A1419",G="#d9a93a";const S
       q("st").setAttribute("opacity",t>a+.2?1:0);q("st").setAttribute("transform",`translate(540 ${p.bad.y??190}) rotate(-6) scale(${Math.max(.001,pop(t,a+.2,.3))*(1+.03*Math.sin(t*7))})`);}
   };};
 
+/* ================================================================ OLLA · uranio (31 dic 2026)
+   «Press de banca con una barra de uranio empobrecido» · kind ollaUranio (fondo recomendado: lab)
+   Toni de perfil en press de banca con su propio disco de uranio (gris oscuro, aro gris y símbolo genérico de radiactividad).
+   p.kg{at}: panel «TU BARRA PESA» 20 → 49 KG; Toni sube más lento y le tiemblan los brazos.
+   p.glow{at,dur}: el disco se pone verde y brilla como en una película; sello «EFECTO DE PELÍCULA» y vuelve al gris.
+   p.jumbo{at}: recuadro con un avión jumbo genérico (sin aerolínea) y la cola marcada: «HASTA 480 KG EN LA COLA».
+   p.bad{at,y}: la barra rebota en el pecho («BOING»), flecha al pecho y sello «SIN REBOTE».
+   p.drop (por defecto sí): la barra cae al pecho en el primer tercio de segundo con sacudida. */
+KINDS.ollaUranio=(p)=>{const T=window.RepeToni,K="#1A1419";const S=p.scale||1.22,tx=p.tx??560,ty=p.ty??870;
+  const heavy=!!(p.kg||p.heavy),per=p.period||(heavy?3.4:2.4);
+  const UR="#5b5e68",UR2="#8a8e99",GL="#8dff5a";
+  const plate=`<g data-r="pl"><circle data-r="pc" r="84" fill="${UR}" stroke="${K}" stroke-width="9"/><circle r="62" fill="none" stroke="${UR2}" stroke-width="8"/>
+    <g data-r="tf"><circle r="34" fill="#ffd23a" stroke="${K}" stroke-width="5"/>${[0,120,240].map(a=>`<path d="M0 0 L${(30*Math.cos((a-30)*Math.PI/180)).toFixed(1)} ${(30*Math.sin((a-30)*Math.PI/180)).toFixed(1)} A30 30 0 0 1 ${(30*Math.cos((a+30)*Math.PI/180)).toFixed(1)} ${(30*Math.sin((a+30)*Math.PI/180)).toFixed(1)} Z" fill="${K}"/>`).join("")}<circle r="9" fill="#ffd23a" stroke="${K}" stroke-width="4"/></g></g>`;
+  const jet=`<g data-r="jet" transform="translate(540 300)"><rect x="-330" y="-120" width="660" height="250" rx="26" fill="#111013" stroke="#fff" stroke-width="7"/>
+    <g transform="translate(-20 10)"><path d="M-250 10 Q-262 -14 -230 -22 L170 -22 Q215 -22 250 10 Q215 28 170 30 L-230 30 Q-262 30 -250 10 Z" fill="#f4f1f7" stroke="${K}" stroke-width="6"/>
+      <path d="M-210 -22 Q-190 -52 -120 -52 L-40 -52 Q-20 -40 -10 -22 Z" fill="#f4f1f7" stroke="${K}" stroke-width="6"/>
+      <path d="M-40 18 L-120 80 L-80 80 L40 20 Z" fill="#dcd7e3" stroke="${K}" stroke-width="5"/><rect x="-110" y="40" width="40" height="16" rx="7" fill="#8d8794" stroke="${K}" stroke-width="4"/><rect x="-60" y="52" width="40" height="16" rx="7" fill="#8d8794" stroke="${K}" stroke-width="4"/>
+      <path d="M170 -20 L225 -96 L252 -96 L240 -18 Z" fill="#f4f1f7" stroke="${K}" stroke-width="6"/><path d="M195 14 L250 38 L262 30 L230 6 Z" fill="#dcd7e3" stroke="${K}" stroke-width="4"/>
+      ${[...Array(9)].map((_,i)=>`<circle cx="${-200+i*36}" cy="-4" r="5" fill="#7cc4ff"/>`).join("")}
+      <circle data-r="tailc" cx="226" cy="-40" r="62" fill="none" stroke="${CORAL}" stroke-width="9"/></g>
+    <text x="0" y="112" text-anchor="middle" font-family="Anton" font-size="48" fill="#fff">JUMBO: HASTA <tspan fill="${CORAL}">480 KG</tspan> EN LA COLA</text></g>`;
+  const box=el(`<svg width="1080" height="1300" viewBox="0 0 1080 1300" overflow="visible">
+    <g data-r="gb"></g><g data-r="tn"></g><g data-r="plw"><g data-r="glo" opacity="0"><circle r="150" fill="${GL}" opacity=".22"/><circle r="115" fill="${GL}" opacity=".3"/></g>${plate}</g>
+    <g data-r="boing" opacity="0"><text x="0" y="0" font-family="Anton" font-size="80" fill="${CORAL}" text-anchor="middle" style="paint-order:stroke" stroke="#111013" stroke-width="9">¡BOING!</text></g>
+    ${p.jumbo?jet:""}
+    <g data-r="ar" opacity="0"><path d="M0 0 L-60 -70" stroke="${CORAL}" stroke-width="16" stroke-linecap="round"/><path d="M0 0 L-46 -8 M0 0 L-6 -46" stroke="${CORAL}" stroke-width="16" stroke-linecap="round"/></g>
+    <g data-r="st" opacity="0"><rect x="-290" y="-80" width="580" height="160" rx="26" fill="#111013" stroke="${CORAL}" stroke-width="12"/><text x="0" y="34" font-family="Anton" font-size="96" text-anchor="middle" fill="${CORAL}">SIN REBOTE</text></g>
+    <g data-r="gst" opacity="0"><rect x="-370" y="-74" width="740" height="148" rx="26" fill="#111013" stroke="${GL}" stroke-width="12"/><text x="0" y="32" font-family="Anton" font-size="84" text-anchor="middle" fill="${GL}">EFECTO DE PELÍCULA</text></g>
+  </svg>`,"left:0;top:0;width:1080px;height:1300px;pointer-events:none");
+  const q=k=>box.querySelector(`[data-r=${k}]`);const it=T.create({view:"side",standalone:false});q("tn").appendChild(it.g);
+  const oy=ty-92*S;q("gb").innerHTML=`<g transform="translate(${tx} ${oy}) scale(${S})">${T.props.bench(0,0,380,92)}</g>`;
+  const ttl=p.title?el(`<div class="anton" style="font-size:${p.titleSize||104}px;text-align:center;width:1040px;text-shadow:0 5px 0 rgba(17,16,19,.9),0 0 26px rgba(17,16,19,.85)">${p.title.split("*").map((x,i)=>i%2?`<span class="coral">${chars(x)}</span>`:chars(x)).join("")}</div>`,"left:20px;top:-14px;width:1040px"):null;const tc=ttl?[...ttl.querySelectorAll(".ch")]:[];
+  const pk=p.kg?el(`<div style="background:#111013;border:6px solid #fff;border-radius:26px;padding:6px 36px 12px;text-align:center"><div class="lbl" style="font-size:36px;color:#cfcad5;white-space:nowrap">TU BARRA PESA</div><div class="anton coral" data-r="v" style="font-size:96px;line-height:1.05;white-space:nowrap">20 KG</div></div>`,`left:50%;top:${p.panelTop??150}px;transform-origin:50% 50%`):null;
+  if(p.drop!==false)shake(.28,.35,16);if(p.bad)shake(p.bad.at+.05,.25,10);
+  return t=>{if(ttl)popChars(tc,t,.02,.018,.25);
+    let tt=t+(p.phase??0.6);let pose=T.pose("bench",tt,{period:per,sweat:heavy||!!p.bad});pose.bar=false;
+    if(heavy){const tr=2.2*Math.sin(t*38);pose.armNear.sh+=tr;pose.armFar.sh+=tr;pose.armNear.el-=tr;pose.armFar.el-=tr;}
+    let bump=0;if(p.bad&&t>p.bad.at){const k=((tt%per)+per)%per/per;if(k>0.42&&k<0.6){const u=(k-0.42)/0.18;bump=Math.sin(u*Math.PI)*(u<0.5?1:0.6);}pose.armNear.el-=26*bump;pose.armFar.el-=26*bump;pose.armNear.sh+=16*bump;pose.armFar.sh+=16*bump;}
+    if(p.drop!==false&&t<.3){const k=easeOut(t/.3);pose.armNear.sh=10+(pose.armNear.sh-10)*k;pose.armFar.sh=10+(pose.armFar.sh-10)*k;pose.armNear.el=4+(pose.armNear.el-4)*k;pose.armFar.el=4+(pose.armFar.el-4)*k;}
+    it.set(pose);q("tn").setAttribute("transform",`translate(${tx} ${oy}) scale(${S})`);
+    const a=T.worldPoint("side",pose,"wristNear",[0,26]),b=T.worldPoint("side",pose,"wristFar",[0,26]);
+    let px=tx+S*(a[0]+b[0])/2,py=oy+S*(a[1]+b[1])/2;if(p.drop!==false&&t<.3)py-=(1-easeOut(t/.3))*360;
+    q("plw").setAttribute("transform",`translate(${px.toFixed(1)} ${py.toFixed(1)}) scale(${(S*0.95).toFixed(3)})`);
+    // brillo verde de película
+    let g=0;if(p.glow){const a0=p.glow.at,d=p.glow.dur??1.5;g=clamp((t-a0)/.3)*(1-clamp((t-a0-d)/.4));}
+    q("pc").setAttribute("fill",g>0.05?GL:UR);q("glo").setAttribute("opacity",(g*(0.75+0.25*Math.sin(t*14))).toFixed(2));
+    if(p.glow){const a0=p.glow.at+(p.glow.dur??1.5)-.2;q("gst").setAttribute("opacity",t>a0?1:0);q("gst").setAttribute("transform",`translate(540 ${p.glow.y??200}) rotate(-5) scale(${Math.max(.001,pop(t,a0,.3))})`);}
+    if(pk){const a0=p.kg.at;pk.style.transform=`translate(-50%,0) scale(${Math.max(0,pop(t,a0-.2,.3))})`;const v=Math.round(20+29*easeOut((t-a0-.2)/1.4));pk.querySelector("[data-r=v]").textContent=`${t<a0?20:v} KG`;}
+    if(p.jumbo){const a0=p.jumbo.at;const k=Math.max(.001,pop(t,a0,.35));q("jet").setAttribute("transform",`translate(540 ${p.jumbo.y??300}) scale(${(k*(p.jumbo.s??1)).toFixed(3)})`);q("tailc").setAttribute("stroke-width",(9+4*Math.sin(t*8)*(t>a0+.6?1:0)).toFixed(1));}
+    if(p.bad){const a0=p.bad.at;q("boing").setAttribute("opacity",(bump>0.15?1:0));q("boing").setAttribute("transform",`translate(${(px+120).toFixed(0)} ${(py-120).toFixed(0)}) scale(${(0.8+0.4*bump).toFixed(2)})`);
+      const ch=T.worldPoint("side",pose,"deltNear",[0,40]);const cx=tx+S*ch[0],cy=oy+S*ch[1];
+      q("ar").setAttribute("opacity",t>a0?1:0);q("ar").setAttribute("transform",`translate(${(cx+20).toFixed(0)} ${(cy-30).toFixed(0)}) rotate(-20) scale(${Math.max(.001,pop(t,a0,.3))})`);
+      q("st").setAttribute("opacity",t>a0+.25?1:0);q("st").setAttribute("transform",`translate(540 ${p.bad.y??200}) rotate(-6) scale(${Math.max(.001,pop(t,a0+.25,.3))*(1+.03*Math.sin(t*7))})`);}
+  };};
+
 /* ================================================================ CURIOSIDADES · deporte
    F1 (30 nov 2026): kind curF1 — Toni en un monoplaza genérico (sin escuderías, números ni marcas)
    params: tx, ty, action (idle), sweat, temp {to,at}, g {at} (cabeza que «pesa» 35 kg), hr {at}, kgloss {at}, shake */
