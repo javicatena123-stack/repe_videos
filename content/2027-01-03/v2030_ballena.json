@@ -1,0 +1,76 @@
+{
+ "id": "2027-01-03-ballena",
+ "publish": "2027-01-03T20:30:00",
+ "familia": "olla",
+ "formato": "ida de olla",
+ "variante": "epica",
+ "eje": "donde",
+ "gancho_tipo": "absurdo",
+ "pilar": 8,
+ "documental": false,
+ "categoria": "idas de olla",
+ "ref": "Ballena azul: el animal más grande que ha existido; en el Antártico, hasta unos 33 m y más de 150 t (NOAA Fisheries); su corazón pesa unos 180 kg (400 libras, «como un piano vertical», NOAA Fisheries); el chorro sube unos 9 m (30 pies; NOAA, AFSC).",
+ "direction_extra": "Acento de Madrid muy marcado, castellano peninsular: la z y la c de «hacer» (haθer), «corazón» (coraθón), «cincuenta» (θincuenta), «hace» (haθe), «cadera» no, «hunde» no, «nueve» no, «ducha» no; siempre /θ/ en z y ce/ci, nunca seseo; la s, apical, como en Madrid. Tono de documental serio y muy seguro, como un experto explicando algo importantísimo. Medio segundo de silencio antes de «Pero lo peor es otro».",
+ "scenes": [
+  {
+   "say": "Por qué no deberías hacer flexiones encima de una ballena azul.",
+   "sub": "Por qué no deberías hacer *flexiones* encima de una *ballena azul*.",
+   "kind": "ollaBallena",
+   "bg": "oceano",
+   "title": "FLEXIONES + *BALLENA AZUL*",
+   "titleSize": 96,
+   "trans": "punch"
+  },
+  {
+   "say": "Primero: es el animal más grande que ha existido. Treinta metros y más de ciento cincuenta toneladas.",
+   "sub": "Primero: es el *animal más grande* que ha existido. *30 metros* y más de *150 toneladas*.",
+   "kind": "ollaBallena",
+   "bg": "oceano",
+   "size": {
+    "at": 0.4
+   },
+   "rise": false
+  },
+  {
+   "say": "Segundo: su corazón pesa unos ciento ochenta kilos. Como un piano.",
+   "sub": "Segundo: su *corazón* pesa unos *180 kilos*. Como un piano.",
+   "kind": "ollaBallena",
+   "bg": "oceano",
+   "heart": {
+    "at": 0.4
+   },
+   "rise": false,
+   "panelLeft": 360
+  },
+  {
+   "say": "Tercero: cuando respira, el chorro sube nueve metros. Te ducha en cada repe.",
+   "sub": "Tercero: cuando respira, el chorro sube *9 metros*. Te ducha *en cada repe*.",
+   "kind": "ollaBallena",
+   "bg": "oceano",
+   "spout": {
+    "at": 0.5
+   },
+   "rise": false
+  },
+  {
+   "say": "Pero lo peor es otro: se te hunde la cadera.",
+   "sub": "Pero lo peor es otro: se te *hunde la cadera*.",
+   "kind": "ollaBallena",
+   "bg": "oceano",
+   "bad": {
+    "at": 1.3,
+    "y": 220
+   },
+   "rise": false
+  },
+  {
+   "say": "¿Con qué no harías tú flexiones? Os leo.",
+   "sub": "¿Con qué no harías tú flexiones? *Os leo*.",
+   "kind": "ollaCta",
+   "l1": "OS LEO",
+   "l2": "¿CON QUÉ NO HARÍAS FLEXIONES?",
+   "size1": 150,
+   "size2": 62
+  }
+ ]
+}

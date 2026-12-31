@@ -1601,6 +1601,70 @@ KINDS.ollaUranio=(p)=>{const T=window.RepeToni,K="#1A1419";const S=p.scale||1.22
       q("st").setAttribute("opacity",t>a0+.25?1:0);q("st").setAttribute("transform",`translate(540 ${p.bad.y??200}) rotate(-6) scale(${Math.max(.001,pop(t,a0+.25,.3))*(1+.03*Math.sin(t*7))})`);}
   };};
 
+/* ================================================================ OLLA · ballena azul (31 dic 2026)
+   «Flexiones encima de una ballena azul» · bg "oceano" · kind ollaBallena
+   Ballena azul genérica de perfil (cabeza a la izquierda) que asoma el lomo en mar abierto; Toni de perfil haciendo flexiones encima.
+   La ballena está tranquila: parpadea y respira; nadie le hace daño y Toni no se cae.
+   p.size{at}: regla de lado a lado «30 M» y panel «MÁS DE 150 TONELADAS».
+   p.heart{at}: panel con un corazón que late, «SU CORAZÓN: 180 KG» / «COMO UN PIANO».
+   p.spout{at}: chorro grande desde el espiráculo (hasta unos 9 m a escala), panel «CHORRO: 9 M» y gotas que caen sobre Toni.
+   p.bad{at,y}: cadera hundida en la flexión, flecha a la cadera y sello «CADERA HUNDIDA».
+   p.rise (por defecto sí): la ballena sale un palmo del agua en el primer medio segundo, con salpicadura y chorro. */
+BGS.oceano=()=>({far:`<defs><linearGradient id="ocSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7cc6f0"/><stop offset="1" stop-color="#d9f0fb"/></linearGradient></defs>${bR(-60,-60,1200,BGHZ+60,"url(#ocSky)")}
+   ${bC(860,260,70,"#fff3c4")}${[[150,200,1],[560,140,.8],[930,420,.7]].map(([x,y,s])=>`<g transform="translate(${x} ${y}) scale(${s})" opacity=".9"><ellipse cx="0" cy="0" rx="90" ry="34" fill="#fff"/><ellipse cx="-50" cy="8" rx="60" ry="26" fill="#fff"/><ellipse cx="55" cy="10" rx="64" ry="24" fill="#fff"/></g>`).join("")}`,
+  mid:`<path d="M-60 ${BGHZ-6} H1140" stroke="#3b7fb0" stroke-width="6"/>`,near:"",
+  floor:`<defs><linearGradient id="ocSea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f78ad"/><stop offset="1" stop-color="#123a5c"/></linearGradient></defs><path d="M-60 ${BGHZ-6} H1140 V1980 H-60 Z" fill="url(#ocSea)"/>
+   ${[...Array(9)].map((_,i)=>`<path d="M${-80+(i%3)*30} ${BGHZ+40+i*95} q60 -16 120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0" stroke="#5fa8d8" stroke-width="${3+i*.4}" fill="none" opacity="${.55-i*.03}"/>`).join("")}`});
+KINDS.ollaBallena=(p)=>{const T=window.RepeToni,K="#1A1419";const S=p.scale||0.8,tx=p.tx??640,ty=p.ty??632;
+  const WB="#5f86b8",WD="#4a6f9f",WL="#c9d8ec";
+  const whale=`<g data-r="wh">
+    <path d="M-60 840 C-70 760 40 690 230 660 C430 628 640 622 820 650 C960 672 1080 730 1180 800 L1180 1000 L-60 1000 Z" fill="${WB}" stroke="${K}" stroke-width="9"/>
+    <path d="M-50 850 C40 830 150 818 260 800" stroke="${K}" stroke-width="7" fill="none"/>
+    ${[0,1,2,3,4].map(i=>`<path d="M${-20+i*10} ${880+i*14} C${80+i*10} ${866+i*14} ${180+i*10} ${856+i*14} ${270+i*6} ${846+i*14}" stroke="${WL}" stroke-width="5" fill="none" opacity=".6"/>`).join("")}
+    ${[...Array(16)].map((_,i)=>`<circle cx="${330+i*52}" cy="${660+((i*37)%40)}" r="${5+(i%3)*3}" fill="${WL}" opacity=".45"/>`).join("")}
+    <path d="M900 664 L948 612 L982 676 Z" fill="${WD}" stroke="${K}" stroke-width="7" stroke-linejoin="round"/>
+    <g data-r="eye"><ellipse cx="190" cy="760" rx="17" ry="13" fill="#111013"/><circle cx="185" cy="755" r="5" fill="#fff"/></g>
+    <path data-r="lid" d="M172 760 Q190 744 208 760" stroke="${K}" stroke-width="6" fill="${WB}" opacity="0"/>
+    <path d="M258 656 q12 -12 26 0" stroke="${K}" stroke-width="7" fill="none"/></g>`;
+  const heart=`<svg width="120" height="110" viewBox="-60 -55 120 110"><path data-r="hp" d="M0 40 C-60 0 -50 -48 -14 -44 C-4 -43 0 -34 0 -30 C0 -34 4 -43 14 -44 C50 -48 60 0 0 40 Z" fill="${CORAL}" stroke="#fff" stroke-width="6"/></svg>`;
+  const box=el(`<svg width="1080" height="1300" viewBox="0 0 1080 1300" overflow="visible">
+    <g data-r="sp" opacity="0">${[...Array(26)].map((_,i)=>`<circle data-s="${i}" r="${10+(i%4)*5}" fill="#eaf6ff" opacity=".9"/>`).join("")}</g>
+    ${whale}<g data-r="tn"></g>
+    <g data-r="dr">${[...Array(16)].map((_,i)=>`<path data-d="${i}" d="M0 -10 Q6 0 0 6 Q-6 0 0 -10 Z" fill="#bfe6ff" stroke="#3b7fb0" stroke-width="2" opacity="0"/>`).join("")}</g>
+    <g data-r="wv"><path d="M-80 935 q60 -22 120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 V1320 H-80 Z" fill="#2a6c9f" stroke="${K}" stroke-width="6"/>
+      <path d="M-80 935 q60 -22 120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0" stroke="#e6f4ff" stroke-width="8" fill="none"/></g>
+    <g data-r="ru" opacity="0"><path d="M30 620 H1050" stroke="#fff" stroke-width="7"/><path d="M30 596 V644 M1050 596 V644" stroke="#fff" stroke-width="7"/><rect x="455" y="576" width="170" height="86" rx="20" fill="#111013" stroke="#fff" stroke-width="6"/><text x="540" y="640" text-anchor="middle" font-family="Anton" font-size="64" fill="${CORAL}">30 M</text></g>
+    <g data-r="ar" opacity="0"><path d="M0 0 L-60 -70" stroke="${CORAL}" stroke-width="16" stroke-linecap="round"/><path d="M0 0 L-46 -8 M0 0 L-6 -46" stroke="${CORAL}" stroke-width="16" stroke-linecap="round"/></g>
+    <g data-r="st" opacity="0"><rect x="-340" y="-80" width="680" height="160" rx="26" fill="#111013" stroke="${CORAL}" stroke-width="12"/><text x="0" y="34" font-family="Anton" font-size="92" text-anchor="middle" fill="${CORAL}">CADERA HUNDIDA</text></g>
+  </svg>`,"left:0;top:0;width:1080px;height:1300px;pointer-events:none");
+  const q=k=>box.querySelector(`[data-r=${k}]`);const it=T.create({view:"side",standalone:false});q("tn").appendChild(it.g);
+  const sp=[...box.querySelectorAll('[data-s]')],dr=[...box.querySelectorAll('[data-d]')];
+  const ttl=p.title?el(`<div class="anton" style="font-size:${p.titleSize||96}px;text-align:center;width:1040px;text-shadow:0 5px 0 rgba(17,16,19,.9),0 0 26px rgba(17,16,19,.85)">${p.title.split("*").map((x,i)=>i%2?`<span class="coral">${chars(x)}</span>`:chars(x)).join("")}</div>`,"left:20px;top:-14px;width:1040px"):null;const tc=ttl?[...ttl.querySelectorAll(".ch")]:[];
+  const pn=(lab,val,vs,extra)=>el(`<div style="background:#111013;border:6px solid #fff;border-radius:26px;padding:6px 30px 12px;display:flex;align-items:center;gap:14px">${extra||""}<div style="text-align:center"><div class="lbl" style="font-size:34px;color:#cfcad5;white-space:nowrap">${esc(lab)}</div><div class="anton coral" style="font-size:${vs||84}px;line-height:1.05;white-space:nowrap">${esc(val)}</div></div></div>`,`left:${p.panelLeft??470}px;top:${p.panelTop??150}px;transform-origin:0 50%`);
+  const ps=p.size?pn("PESA MÁS DE","150 TONELADAS",76):null,ph=p.heart?pn("SU CORAZÓN: 180 KG","COMO UN PIANO",70,heart):null,pc=p.spout?pn("SU CHORRO SUBE","9 METROS",84):null;
+  const spAt=p.spout?p.spout.at:(p.rise!==false?0.35:-9),spBig=!!p.spout;
+  if(p.rise!==false)shake(.05,.4,10);if(p.spout)shake(p.spout.at,.4,8);if(p.bad)shake(p.bad.at+.2,.3,10);
+  return t=>{if(ttl)popChars(tc,t,.02,.018,.25);
+    const rise=p.rise!==false?(1-easeOut(t/.55))*70:0,bob=6*Math.sin(t*1.6);const wy=rise+bob;
+    q("wh").setAttribute("transform",`translate(0 ${wy.toFixed(1)})`);
+    const blink=((t%4.2)>4.0)?1:0;q("lid").setAttribute("opacity",blink);q("eye").setAttribute("opacity",1-blink);
+    let pose=T.pose("pushup",t+(p.phase??0.5),{period:p.period||1.6});
+    if(p.bad&&t>p.bad.at){const k=clamp((t-p.bad.at)/.3)*22;pose.torso=-k;pose.legNear.hip=k;pose.legFar.hip=k-2;}
+    it.set(pose);q("tn").setAttribute("transform",`translate(${tx} ${(ty+wy).toFixed(1)}) scale(${S})`);
+    // chorro
+    const st=t-spAt;let h=0;if(st>0){const dur=spBig?2.2:1.2;h=(spBig?560:300)*Math.min(1,st/.35)*(st<dur?1:Math.max(0,1-(st-dur)/.5));}
+    q("sp").setAttribute("opacity",h>5?1:0);
+    sp.forEach((c,i)=>{const f=(i/sp.length);const y=652+wy-f*h+8*Math.sin(t*9+i);const x=271+(f*f)*((i%2?1:-1)*60)+6*Math.sin(t*7+i*2);c.setAttribute("cx",x.toFixed(1));c.setAttribute("cy",y.toFixed(1));});
+    // gotas sobre Toni
+    const wet=spBig&&st>.5;dr.forEach((d,i)=>{if(!wet){d.setAttribute("opacity",0);return;}const ph2=((t*1.3+i/dr.length)%1);const x=300+(i*53)%520,y=200+ph2*520+wy;d.setAttribute("opacity",(0.9*(1-ph2)).toFixed(2));d.setAttribute("transform",`translate(${x} ${y.toFixed(1)}) scale(1.6)`);});
+    if(ps){ps.style.transform=`scale(${Math.max(0,pop(t,p.size.at+.6,.3))})`;q("ru").setAttribute("opacity",t>p.size.at?1:0);q("ru").setAttribute("transform",`translate(540 0) scale(${clamp((t-p.size.at)/.4).toFixed(3)} 1) translate(-540 0)`);}
+    if(ph){ph.style.transform=`scale(${Math.max(0,pop(t,p.heart.at,.3))})`;const b=1+.12*Math.max(0,Math.sin(t*7.5))**8;ph.querySelector("[data-r=hp]").setAttribute("transform",`scale(${b.toFixed(3)})`);}
+    if(pc)pc.style.transform=`scale(${Math.max(0,pop(t,p.spout.at+.3,.3))})`;
+    if(p.bad){const a=p.bad.at;const hp=T.worldPoint("side",pose,"pelvis",[0,0]);const hx=tx+hp[0]*S,hy=ty+wy+hp[1]*S;
+      q("ar").setAttribute("opacity",t>a?1:0);q("ar").setAttribute("transform",`translate(${(hx+10).toFixed(0)} ${(hy+50).toFixed(0)}) rotate(160) scale(${Math.max(.001,pop(t,a,.3))})`);
+      q("st").setAttribute("opacity",t>a+.25?1:0);q("st").setAttribute("transform",`translate(540 ${p.bad.y??220}) rotate(-6) scale(${Math.max(.001,pop(t,a+.25,.3))*(1+.03*Math.sin(t*7))})`);}
+  };};
+
 /* ================================================================ CURIOSIDADES · deporte
    F1 (30 nov 2026): kind curF1 — Toni en un monoplaza genérico (sin escuderías, números ni marcas)
    params: tx, ty, action (idle), sweat, temp {to,at}, g {at} (cabeza que «pesa» 35 kg), hr {at}, kgloss {at}, shake */
