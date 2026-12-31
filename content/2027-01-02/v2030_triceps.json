@@ -1,0 +1,96 @@
+{
+ "id": "2027-01-02-triceps",
+ "publish": "2027-01-02T20:30:00",
+ "familia": "divulgacion",
+ "formato": "¿cuál trabaja más?",
+ "documental": true,
+ "categoria": "brazos",
+ "gancho_tipo": "cifra",
+ "pilar": 3,
+ "ref": "Maeo y cols. (2023), Eur J Sport Sci 23(7):1240-1250: 21 adultos sin entrenar, un brazo con extensión en polea por encima de la cabeza y el otro con el brazo pegado (polea), 5 × 10 al 70 %, 2 días por semana, 12 semanas, resonancia: tríceps entero +19,9 % frente a +13,9 % (1,4 veces), cabeza larga +28,5 % frente a +19,6 %; con un 34-39 % menos de peso por encima de la cabeza.",
+ "direction_extra": "Acento de Madrid muy marcado, castellano peninsular: siempre /θ/ en z y ce/ci («crece» (creθe), «cabeza» (cabeθa), «catorce» (catorθe), «doce» (doθe), «cien» (θien), «hace» (haθe), «veintiuna» no, «polea» no), nunca seseo; la s, apical, como en Madrid. Tono de colega de Madrid que te cuenta un estudio, con chispa y ritmo ágil.",
+ "scenes": [
+  {
+   "say": "Con el brazo arriba, tu tríceps crece un cuarenta por ciento más.",
+   "sub": "Con el brazo arriba, tu tríceps crece *un 40 % más*.",
+   "kind": "toni",
+   "action": "ohext",
+   "bg": "gym3",
+   "title": "TRÍCEPS: *+40 %*",
+   "titleSize": 130,
+   "tshadow": true,
+   "trans": "punch"
+  },
+  {
+   "say": "Un estudio japonés lo midió con resonancia en veintiuna personas: un brazo, en polea por encima de la cabeza; el otro, con el brazo pegado.",
+   "sub": "Un estudio japonés lo midió con *resonancia* en 21 personas: un brazo, *por encima de la cabeza*; el otro, *con el brazo pegado*.",
+   "kind": "num",
+   "value": 21,
+   "unit": "PERSONAS",
+   "label": "MAEO Y COLS. · 2023",
+   "icon": "muscle",
+   "at": 0.6
+  },
+  {
+   "say": "Doce semanas después, el tríceps entero creció un catorce por ciento con el brazo pegado y un veinte con el brazo arriba.",
+   "sub": "Doce semanas después, el tríceps creció *un 14 %* con el brazo pegado y *un 20 %* con el brazo arriba.",
+   "kind": "vs",
+   "a": {
+    "label": "BRAZO PEGADO",
+    "value": "+14",
+    "unit": "%",
+    "icon": "muscle",
+    "white": true
+   },
+   "b": {
+    "label": "BRAZO ARRIBA",
+    "value": "+20",
+    "unit": "%",
+    "icon": "muscle"
+   },
+   "bdelay": 2.2
+  },
+  {
+   "say": "¿Por qué? Con el brazo arriba, la cabeza larga del tríceps trabaja estirada.",
+   "sub": "¿Por qué? Con el brazo arriba, la *cabeza larga* del tríceps trabaja *estirada*.",
+   "kind": "toni",
+   "action": "ohext",
+   "bg": "lab",
+   "title": "CABEZA LARGA *ESTIRADA*",
+   "titleSize": 96
+  },
+  {
+   "say": "Y eso, con un tercio menos de peso.",
+   "sub": "Y eso, con *un tercio menos* de peso.",
+   "kind": "head",
+   "lines": [
+    "CON UN TERCIO",
+    "MENOS DE PESO"
+   ],
+   "coral": [
+    1
+   ],
+   "size": 140,
+   "icon": "dumbbell"
+  },
+  {
+   "say": "Lo tuyo: no quites la polea, pero mete una extensión por encima de la cabeza.",
+   "sub": "Lo tuyo: no quites la polea, pero mete una *extensión por encima de la cabeza*.",
+   "kind": "toni",
+   "action": "pushdown",
+   "bg": "gym2",
+   "title": "POLEA + *BRAZO ARRIBA*",
+   "titleSize": 110
+  },
+  {
+   "say": "Guárdalo para tu próximo día de brazo.",
+   "sub": "*Guárdalo* para tu próximo día de brazo.",
+   "kind": "stamp",
+   "text": "GUÁRDALO",
+   "size": 180,
+   "pre": "PARA TU DÍA|DE BRAZO",
+   "presize": 120,
+   "at": 0.8
+  }
+ ]
+}

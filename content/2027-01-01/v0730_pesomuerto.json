@@ -1,0 +1,109 @@
+{
+ "id": "2027-01-01-pesomuerto",
+ "publish": "2027-01-01T07:30:00",
+ "familia": "divulgacion",
+ "formato": "análisis de un ejercicio",
+ "documental": true,
+ "categoria": "técnica",
+ "gancho_tipo": "contradiccion",
+ "pilar": 1,
+ "ref": "Técnica estándar del peso muerto convencional (barra sobre la mitad del pie y pegada a las piernas, espalda neutra, empujar el suelo con las piernas y acabar con la cadera sin hiperextender). Músculos: glúteo mayor, isquiotibiales y aductor mayor extienden la cadera; cuádriceps al despegar; erectores de la columna, dorsal, trapecio y antebrazos sostienen la barra.",
+ "direction_extra": "Acento de Madrid muy marcado, castellano peninsular: siempre /θ/ en z y ce/ci («hace» (haθe), «cadera» no, «cierra», «hacia» (haθia), «empuja» con j fuerte, «aguanta» no, «aceleras»), nunca seseo; la s, apical, como en Madrid. Tono de colega de Madrid que te explica la técnica con seguridad y energía, con chispa y ritmo ágil.",
+ "scenes": [
+  {
+   "say": "Tu peso muerto trabaja medio cuerpo. Si lo haces así.",
+   "sub": "Tu peso muerto trabaja *medio cuerpo*. Si lo haces así.",
+   "kind": "toni",
+   "action": "deadlift",
+   "o": {},
+   "bg": "gym2",
+   "title": "*MEDIO* CUERPO",
+   "titleSize": 130,
+   "tshadow": true,
+   "trans": "punch",
+   "scale": 0.92,
+   "ty": 905
+  },
+  {
+   "say": "Glúteo y femoral levantan la cadera; la espalda y el agarre aguantan la barra.",
+   "sub": "*Glúteo y femoral* levantan la cadera; la *espalda* y el *agarre* aguantan la barra.",
+   "kind": "chips",
+   "title": "QUÉ *TRABAJA*",
+   "items": [
+    {
+     "icon": "glute",
+     "label": "GLÚTEO",
+     "at": 0.5
+    },
+    {
+     "icon": "hamstring",
+     "label": "FEMORAL",
+     "at": 1.4
+    },
+    {
+     "icon": "back",
+     "label": "ESPALDA Y AGARRE",
+     "at": 2.6
+    }
+   ],
+   "top": 215,
+   "gap": 275,
+   "fs": 58
+  },
+  {
+   "say": "Uno: la barra, pegada a las piernas y encima de la mitad del pie.",
+   "sub": "Uno: la barra, *pegada a las piernas* y encima de la *mitad del pie*.",
+   "kind": "toni",
+   "action": "deadlift",
+   "o": {
+    "period": 3.0
+   },
+   "bg": "gym3",
+   "title": "1. BARRA *PEGADA*",
+   "titleSize": 120,
+   "tshadow": true,
+   "scale": 0.92,
+   "ty": 905
+  },
+  {
+   "say": "Dos: espalda recta y pecho arriba antes de tirar.",
+   "sub": "Dos: *espalda recta* y pecho arriba antes de tirar.",
+   "kind": "split",
+   "a": {
+    "label": "REDONDA",
+    "toni": "nope"
+   },
+   "b": {
+    "label": "RECTA",
+    "toni": "thumbsUp"
+   },
+   "bdelay": 1.2,
+   "verdict": 2.4
+  },
+  {
+   "say": "Tres: empuja el suelo con las piernas y acaba con la cadera, sin echarte hacia atrás.",
+   "sub": "Tres: *empuja el suelo* con las piernas y acaba con la *cadera*, sin echarte hacia atrás.",
+   "kind": "toni",
+   "action": "deadlift",
+   "o": {
+    "period": 3.4
+   },
+   "bg": "gym",
+   "title": "3. EMPUJA *EL SUELO*",
+   "titleSize": 120,
+   "tshadow": true,
+   "scale": 1.0,
+   "ty": 880
+  },
+  {
+   "say": "Guárdalo para tu próximo día de pierna.",
+   "sub": "*Guárdalo* para tu próximo día de pierna.",
+   "kind": "stamp",
+   "text": "GUÁRDALO",
+   "size": 180,
+   "pre": "PARA TU DÍA|DE PIERNA",
+   "presize": 120,
+   "at": 0.8
+  }
+ ]
+}

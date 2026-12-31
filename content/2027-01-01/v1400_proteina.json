@@ -1,0 +1,102 @@
+{
+ "id": "2027-01-01-proteina",
+ "publish": "2027-01-01T14:00:00",
+ "familia": "divulgacion",
+ "formato": "mito vs realidad",
+ "documental": true,
+ "categoria": "proteína",
+ "gancho_tipo": "contradiccion",
+ "pilar": 4,
+ "ref": "Trommelen y cols. (2023), Cell Rep Med 4(12):101324: 36 personas sanas y activas (18-40 años), 0, 25 o 100 g de proteína después de entrenar; con 100 g la respuesta anabólica fue mayor y duró más de 12 h, y la oxidación de aminoácidos apenas cambió. No mide músculo a largo plazo: es una comida tras entrenar.",
+ "direction_extra": "Acento de Madrid muy marcado, castellano peninsular: siempre /θ/ en z y ce/ci («cien» (θien), «hace» (haθe), «doce» (doθe), «veinticinco» (beintiθinco), «treinta» no, «cero» (θero), «hacía»), nunca seseo; la s, apical, como en Madrid. Tono de colega de Madrid que te desmonta un mito del gym con un estudio, con chispa y ritmo ágil.",
+ "scenes": [
+  {
+   "say": "Tu cuerpo sí aprovecha cien gramos de proteína de golpe.",
+   "sub": "Tu cuerpo *sí aprovecha* 100 gramos de proteína *de golpe*.",
+   "kind": "eggPile",
+   "n": 16,
+   "title": "HUEVOS = *100 G*",
+   "titleSize": 120,
+   "bg": "kitchen2",
+   "trans": "punch",
+   "action": "shock"
+  },
+  {
+   "say": "Un estudio de 2023 dio veinticinco o cien gramos a treinta y seis personas después de entrenar.",
+   "sub": "Un estudio de *2023* dio *25 o 100 gramos* a 36 personas después de entrenar.",
+   "kind": "paper",
+   "title": "PROTEÍNA",
+   "source": "Trommelen y cols. · Cell Rep Med",
+   "stamp": "2023",
+   "rows": [
+    {
+     "v": "36",
+     "l": "PERSONAS",
+     "at": 1.6
+    },
+    {
+     "v": "25 / 100 G",
+     "l": "TRAS ENTRENAR",
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "say": "Con cien gramos, el músculo fabricó más proteína y durante más tiempo: más de doce horas.",
+   "sub": "Con 100 gramos, el músculo fabricó *más proteína* y durante más tiempo: *más de 12 horas*.",
+   "kind": "head",
+   "lines": [
+    "100 G:",
+    "MÁS DE 12 H"
+   ],
+   "coral": [
+    1
+   ],
+   "size": 160,
+   "icon": "egg"
+  },
+  {
+   "say": "¿Y el famoso límite de treinta gramos por comida? No apareció.",
+   "sub": "¿Y el famoso límite de *30 gramos* por comida? *No apareció*.",
+   "kind": "toni",
+   "action": "shock",
+   "bg": "kitchen",
+   "title": "¿LÍMITE DE *30 G*?",
+   "titleSize": 120,
+   "scale": 0.88,
+   "ty": 880
+  },
+  {
+   "say": "Casi nada se quemó como energía: se usó para construir.",
+   "sub": "Casi nada se quemó como energía: se usó para *construir*.",
+   "kind": "invert",
+   "lines": [
+    "NO SE QUEMA:",
+    "*CONSTRUYE*"
+   ],
+   "size": 170,
+   "ats": [
+    0.05,
+    1.4
+   ]
+  },
+  {
+   "say": "Lo tuyo: manda la proteína del día. Si tu comida grande lleva mucha, no pasa nada.",
+   "sub": "Lo tuyo: manda la *proteína del día*. Si tu comida grande lleva mucha, *no pasa nada*.",
+   "kind": "toni",
+   "action": "point",
+   "bg": "gym2",
+   "title": "MANDA *EL TOTAL*",
+   "titleSize": 130
+  },
+  {
+   "say": "Guárdalo y enséñaselo al de los treinta gramos.",
+   "sub": "*Guárdalo* y enséñaselo al de los 30 gramos.",
+   "kind": "cta",
+   "l1": "GUÁRDALO",
+   "l2": "Y ENSÉÑASELO AL DE LOS 30 G",
+   "size1": 140,
+   "size2": 66
+  }
+ ]
+}

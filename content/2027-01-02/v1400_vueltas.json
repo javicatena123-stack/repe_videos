@@ -1,0 +1,78 @@
+{
+ "id": "2027-01-02-vueltas",
+ "publish": "2027-01-02T14:00:00",
+ "familia": "curiosidad",
+ "formato": "curiosidad",
+ "documental": false,
+ "categoria": "curiosidad del deporte",
+ "gancho_tipo": "cifra",
+ "pilar": 7,
+ "ref": "Self-Transcendence 3100 Mile Race (Nueva York, Queens): 3.100 millas = 4.989 km en 5.649 vueltas a una manzana de 883 m; tope de 52 días; se corre de 6:00 a 24:00. Récord: Ashprihanal Aalto, 40 días, 9 h y 6 min (2015): 4.989 / 40,4 = unos 123 km al día.",
+ "direction_extra": "Acento de Madrid muy marcado, castellano peninsular: siempre /θ/ en z y ce/ci («cinco» (θinco), «cuatrocientos» (cuatroθientos), «doce» no, «cincuenta» (θincuenta), «hace» (haθe), «empieza» (empieθa), «nueve» no, «diez» (dieθ)), nunca seseo; la s, apical, como en Madrid. Tono de colega de Madrid que cuenta algo increíble, con chispa y ritmo ágil.",
+ "scenes": [
+  {
+   "say": "Hay una carrera de cinco mil seiscientas cuarenta y nueve vueltas a la misma manzana.",
+   "sub": "Hay una carrera de *5.649 vueltas* a la *misma manzana*.",
+   "kind": "toni",
+   "action": "run",
+   "o": {
+    "sweat": true
+   },
+   "bg": "park2",
+   "title": "*5.649* VUELTAS",
+   "titleSize": 130,
+   "tshadow": true,
+   "trans": "punch"
+  },
+  {
+   "say": "Son cuatro mil novecientos ochenta y nueve kilómetros en Nueva York, con un límite de cincuenta y dos días.",
+   "sub": "Son *4.989 kilómetros* en Nueva York, con un límite de *52 días*.",
+   "kind": "num",
+   "value": 4989,
+   "unit": "KM",
+   "label": "MÁXIMO 52 DÍAS",
+   "icon": "legs",
+   "at": 0.4
+  },
+  {
+   "say": "Se corre de seis de la mañana a medianoche.",
+   "sub": "Se corre de *6 de la mañana* a *medianoche*.",
+   "kind": "clock",
+   "hours": 18,
+   "full": 24,
+   "text": "18 H",
+   "label": "CADA DÍA, DE 6:00 A 24:00"
+  },
+  {
+   "say": "El récord: cuarenta días y nueve horas. Unos ciento veinte kilómetros al día.",
+   "sub": "El récord: *40 días y 9 horas*. Unos *120 kilómetros* al día.",
+   "kind": "toni",
+   "action": "run",
+   "o": {
+    "sweat": true
+   },
+   "bg": "park",
+   "title": "*120 KM* AL DÍA",
+   "titleSize": 130,
+   "tshadow": true
+  },
+  {
+   "say": "Lo útil: nadie empieza así. Empieza por diez minutos y suma un poco cada semana.",
+   "sub": "Lo útil: nadie empieza así. Empieza por *10 minutos* y suma *un poco cada semana*.",
+   "kind": "toni",
+   "action": "hips",
+   "bg": "spotlight",
+   "title": "*10 MIN* PARA EMPEZAR",
+   "titleSize": 110
+  },
+  {
+   "say": "¿Cuántas vueltas a tu manzana aguantas tú? Os leo.",
+   "sub": "¿Cuántas vueltas a tu manzana aguantas tú? *Os leo*.",
+   "kind": "cta",
+   "l1": "OS LEO",
+   "l2": "¿CUÁNTAS VUELTAS A TU MANZANA?",
+   "size1": 140,
+   "size2": 64
+  }
+ ]
+}
